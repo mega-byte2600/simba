@@ -10,7 +10,7 @@ missing what the others have:
 
 - **Compliance-content companies** (SixFifty, ComplianceHR/Littler, Mineral) own
   multi-state law and documents, but treat AI as merge/drafting convenience and
-  publish no accuracy evidence.[1][2][3][4][20]
+  publish no accuracy evidence.[1][4][20]
 - **Legal-AI platforms** (Harvey, CoCounsel, Protégé) reason well over documents
   and are priced for lawyers; they do not own employment-law content, HR
   workflow, or the employee-facing surface.[5][21][22]
@@ -115,8 +115,6 @@ gate and the marketing asset.
 ## Sources
 
 [1] https://www.sixfifty.com — sixfifty-home
-[2] https://www.sixfifty.com/products/research — sixfifty-research
-[3] https://www.littler.com/products-services/compliancehr — compliancehr
 [4] https://mitratech.com/products/mineral-elite — mineral-elite
 [5] https://www.harvey.ai/blog/ai-for-employment-law — harvey-employment
 [7] https://arxiv.org/abs/2401.01301 — large-legal-fictions
