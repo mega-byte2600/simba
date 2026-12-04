@@ -15,7 +15,7 @@ missing what the others have:
   and are priced for lawyers; they do not own employment-law content, HR
   workflow, or the employee-facing surface.[5][21][22]
 - **HRIS/PEO vendors** (Rippling, Gusto, G-P, Workday, ADP) own the system of
-  record and permissions, but not jurisdiction depth.[23][24][25][61][62]
+  record and permissions, but not jurisdiction depth.[23][24][61]
 
 Nobody owns the intersection: **a cited, jurisdiction-scoped answer that is then
 executed as a completed task, for a non-lawyer, with an audit trail.** That is
@@ -76,7 +76,7 @@ prediction, immigration, unionized labor relations.
 | Tools | MCP gateway with allowlists and per-tenant credentials[47] | — |
 | Eval | Inspect AI + RAGAS triage + custom scorers[37][52] | — |
 | Observability | self-hosted Langfuse + OTel GenAI attributes[36] | — |
-| Law sources | eCFR, Federal Register, CourtListener, Congress.gov, Open States[39][40][41][42][43] | — |
+| Law sources | eCFR, Federal Register, CourtListener, Congress.gov, Open States[39][40][41] | — |
 
 Infrastructure cost at pilot: roughly $0–50/month. The real cost is expert
 content review — budget it as a first-class line item, not overhead.
@@ -130,7 +130,6 @@ gate and the marketing asset.
 [22] https://www.lexisnexis.com/en-us/products/protege.page — protege
 [23] https://www.globalization-partners.com/gia — gp-gia
 [24] https://www.rippling.com/platform/ai — rippling-ai
-[25] https://gusto.com/company-news/gus-ai-assistant — gusto-gus
 [29] https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page — nyc-ll144
 [30] https://artificialintelligenceact.eu/annex/3 — eu-ai-act-annex3
 [35] https://github.com/docling-project/docling — docling
@@ -139,8 +138,6 @@ gate and the marketing asset.
 [39] https://www.ecfr.gov/developers/documentation/api/v1 — ecfr-api
 [40] https://www.federalregister.gov/developers/documentation/api/v1 — federalregister-api
 [41] https://www.courtlistener.com — courtlistener
-[42] https://api.congress.gov — congress-api
-[43] https://docs.openstates.org/api-v3 — openstates
 [46] https://docs.litellm.ai/docs/proxy/quick_start — litellm
 [47] https://modelcontextprotocol.io — mcp
 [48] https://www.paradedb.com/blog/hybrid-search-in-postgresql-the-missing-manual — paradedb-hybrid
@@ -149,6 +146,5 @@ gate and the marketing asset.
 [56] https://temporal.io/solutions/ai — temporal
 [57] https://www.langchain.com/langgraph — langgraph
 [61] https://www.adp.com/what-we-offer/ai-solutions/ai-agents — adp-ai-agents
-[62] https://hrtechedge.com/ai-in-hr/workday-introduces-illuminate-ai-agents-to-transform-hr-finance-and-industry-workflows — workday-illuminate
 [70] https://www.cooley.com/news/insight/2025/2025-02-21-gone-but-not-forgotten-federal-laws-still-apply-despite-guidance-disappearance-act — cooley-eeoc
 [72] https://leg.colorado.gov/bills/sb26-189 — co-sb26-189
