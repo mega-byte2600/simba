@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.sixfifty.com",
+      "title": "sixfifty-home",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 2,
+      "url": "https://www.sixfifty.com/products/research",
+      "title": "sixfifty-research",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 3,
+      "url": "https://www.littler.com/products-services/compliancehr",
+      "title": "compliancehr",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 4,
+      "url": "https://mitratech.com/products/mineral-elite",
+      "title": "mineral-elite",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 5,
+      "url": "https://www.harvey.ai/blog/ai-for-employment-law",
+      "title": "harvey-employment",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 6,
+      "url": "https://arxiv.org/abs/2308.11462",
+      "title": "legalbench",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 7,
+      "url": "https://arxiv.org/abs/2401.01301",
+      "title": "large-legal-fictions",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 8,
+      "url": "https://reglab.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools",
+      "title": "stanford-hallucination",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 9,
+      "url": "https://arxiv.org/abs/2408.10343",
+      "title": "legalbench-rag",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 10,
+      "url": "https://www.eeoc.gov/laws/guidance/select-issues-assessing-adverse-impact-software-algorithms-and-artificial-intelligence",
+      "title": "eeoc-ai",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 11,
+      "url": "https://lgst.wharton.upenn.edu/programs/mba/course-descriptions",
+      "title": "wharton-lgst-mba",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 12,
+      "url": "https://tuck.dartmouth.edu/courses/mgmt-mp",
+      "title": "tuck-mp",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 13,
+      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?teaching=205",
+      "title": "hbs-managing-human-capital",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 14,
+      "url": "https://hbsp.harvard.edu/catalog/collections/human-resources",
+      "title": "hbsp-hr-collection",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 15,
+      "url": "https://www.mheducation.com/highered/product/employment-law-for-business-bennett-alexander.html",
+      "title": "mcgraw-employment-law",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 16,
+      "url": "https://www.shrm.org/topics-tools/research/state-of-ai-hr-2026",
+      "title": "shrm-state-ai-hr-2026",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 17,
+      "url": "https://www.ilo.org/sites/default/files/2025-11/wp154_web.pdf",
+      "title": "ilo-ai-hrm",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 18,
+      "url": "https://www.prnewswire.com/news-releases/federal-court-authorizes-notice-in-lawsuit-challenging-ai-hiring-software-for-potential-age-discrimination--act-by-march-7-2026-302688217.html",
+      "title": "mobley-workday",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 19,
+      "url": "https://venpo.com/glossary/colorado-ai-act",
+      "title": "colorado-ai-act",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 20,
+      "url": "https://www.sixfifty.com/products/ai-powered-legal-updates",
+      "title": "sixfifty-legal-updates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 21,
+      "url": "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+      "title": "cocounsel",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 22,
+      "url": "https://www.lexisnexis.com/en-us/products/protege.page",
+      "title": "protege",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 23,
+      "url": "https://www.globalization-partners.com/gia",
+      "title": "gp-gia",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 24,
+      "url": "https://www.rippling.com/platform/ai",
+      "title": "rippling-ai",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 25,
+      "url": "https://gusto.com/company-news/gus-ai-assistant",
+      "title": "gusto-gus",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 26,
+      "url": "https://employmenthero.com/nz/responsible-ai",
+      "title": "employment-hero-rai",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 27,
+      "url": "https://www.brighthr.com/employment-law-services/employment-law-advice",
+      "title": "brighthr-advice",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 28,
+      "url": "https://www.eeoc.gov/sites/default/files/2024-04/20240429_What%20is%20the%20EEOCs%20role%20in%20AI.pdf",
+      "title": "eeoc-ai-role",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 29,
+      "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+      "title": "nyc-ll144",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 30,
+      "url": "https://artificialintelligenceact.eu/annex/3",
+      "title": "eu-ai-act-annex3",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 31,
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "title": "nist-ai-rmf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 32,
+      "url": "https://som.yale.edu/programs/mba/curriculum/year-1-core",
+      "title": "yale-core",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 33,
+      "url": "https://ecornell.cornell.edu/certificates/human-resources/employment-law",
+      "title": "cornell-employment-cert",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 34,
+      "url": "https://en.wikipedia.org/wiki/List_of_Ivy_League_business_schools",
+      "title": "ivy-bschools",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 35,
+      "url": "https://github.com/docling-project/docling",
+      "title": "docling",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 36,
+      "url": "https://langfuse.com/self-hosting",
+      "title": "langfuse",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 37,
+      "url": "https://inspect.aisi.org.uk",
+      "title": "inspect-ai",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 38,
+      "url": "https://docs.vllm.ai",
+      "title": "vllm",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 39,
+      "url": "https://www.ecfr.gov/developers/documentation/api/v1",
+      "title": "ecfr-api",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 40,
+      "url": "https://www.federalregister.gov/developers/documentation/api/v1",
+      "title": "federalregister-api",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 41,
+      "url": "https://www.courtlistener.com",
+      "title": "courtlistener",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 42,
+      "url": "https://api.congress.gov",
+      "title": "congress-api",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 43,
+      "url": "https://docs.openstates.org/api-v3",
+      "title": "openstates",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 44,
+      "url": "https://genai.owasp.org/llm-top-10",
+      "title": "owasp-llm",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 45,
+      "url": "https://github.com/data-privacy-stack/presidio",
+      "title": "presidio",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 46,
+      "url": "https://docs.litellm.ai/docs/proxy/quick_start",
+      "title": "litellm",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 47,
+      "url": "https://modelcontextprotocol.io",
+      "title": "mcp",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 48,
+      "url": "https://www.paradedb.com/blog/hybrid-search-in-postgresql-the-missing-manual",
+      "title": "paradedb-hybrid",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 49,
+      "url": "https://free.law/projects/eyecite",
+      "title": "eyecite",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 50,
+      "url": "https://github.com/lexpredict/lexpredict-lexnlp",
+      "title": "lexnlp",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 51,
+      "url": "https://github.com/Open-Source-Legal/OpenContracts",
+      "title": "opencontracts",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 52,
+      "url": "https://docs.ragas.io/en/stable",
+      "title": "ragas",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 53,
+      "url": "https://kanopylabs.com/blog/guardrails-ai-vs-nemo-guardrails-vs-llm-guard",
+      "title": "guardrails-compare",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 54,
+      "url": "https://supabase.com/pricing",
+      "title": "supabase-pricing",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 55,
+      "url": "https://qdrant.tech/pricing",
+      "title": "qdrant-pricing",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 56,
+      "url": "https://temporal.io/solutions/ai",
+      "title": "temporal",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 57,
+      "url": "https://www.langchain.com/langgraph",
+      "title": "langgraph",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 58,
+      "url": "https://www.lawnext.com/wp-content/uploads/2024/07/aba-formal-opinion-512.pdf",
+      "title": "aba-512",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 59,
+      "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence",
+      "title": "ca-feha-ads",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 60,
+      "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+      "title": "il-aivi",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 61,
+      "url": "https://www.adp.com/what-we-offer/ai-solutions/ai-agents",
+      "title": "adp-ai-agents",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 62,
+      "url": "https://hrtechedge.com/ai-in-hr/workday-introduces-illuminate-ai-agents-to-transform-hr-finance-and-industry-workflows",
+      "title": "workday-illuminate",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 63,
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+      "title": "eu-timeline",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 64,
+      "url": "https://arxiv.org/abs/2611.37706",
+      "title": "legalreasoningbench",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 65,
+      "url": "https://arxiv.org/html/2509.00761v3",
+      "title": "l-mars",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 66,
+      "url": "https://columbialawreview.org/content/on-algorithmic-wage-discrimination",
+      "title": "columbia-wage-discrimination",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 67,
+      "url": "https://huggingface.co/blog/isaacus/legal-rag-bench",
+      "title": "isaacus-rag-bench",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 68,
+      "url": "https://www.mheducation.com/highered/product/human-resource-management-gaining-a-competitive-advantage-noe.html",
+      "title": "noe-hrm",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 69,
+      "url": "https://arxiv.org/html/2505.02164v1",
+      "title": "fairuse-rag",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 70,
+      "url": "https://www.cooley.com/news/insight/2025/2025-02-21-gone-but-not-forgotten-federal-laws-still-apply-despite-guidance-disappearance-act",
+      "title": "cooley-eeoc",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 71,
+      "url": "https://www.harvey.ai/blog/jackson-lewis-deploys-harvey-firmwide",
+      "title": "harvey-jackson-lewis",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 72,
+      "url": "https://leg.colorado.gov/bills/sb26-189",
+      "title": "co-sb26-189",
+      "accessed": "2026-12-03"
+    }
+  ]
+}
