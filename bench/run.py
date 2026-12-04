@@ -18,6 +18,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -131,6 +132,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--provider", choices=sorted(PROVIDERS), default="gold_oracle")
     ap.add_argument("--items", type=Path)
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--model", help="model id for provider=openai_compat")
     ap.add_argument("--out-dir", type=Path, default=RESULTS)
     args = ap.parse_args(argv)
 
@@ -138,6 +140,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.limit:
         items = items[: args.limit]
 
+    if args.model:
+        os.environ["MODEL"] = args.model
     predict = PROVIDERS[args.provider]
     results, errors = [], []
     for item in items:
@@ -153,7 +157,8 @@ def main(argv: list[str] | None = None) -> int:
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     stamp = time.strftime("%Y%m%d-%H%M%S")
-    stem = f"{args.provider}-{stamp}"
+    model_tag = (os.environ.get("MODEL") or "").replace("/", "_")[:40]
+    stem = f"{args.provider}{'-' + model_tag if args.provider == 'openai_compat' and model_tag else ''}-{stamp}"
     (args.out_dir / f"{stem}.json").write_text(json.dumps(summary, indent=2))
 
     lines = [
