@@ -16,6 +16,9 @@ audit:
 verify:
 	python3 -m bench.verify_citations
 
+coverage:
+	python3 -m bench.coverage
+
 clean:
 	find . -name __pycache__ -type d -prune -exec rm -rf {} +
 	rm -f bench/results/*.json bench/results/*.md

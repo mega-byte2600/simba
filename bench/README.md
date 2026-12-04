@@ -2,7 +2,7 @@
 
 A runnable benchmark for a US employment-law assistant serving **SMBs with 1–500
 employees**. This is loop 1: the scoring machinery, the item schema, and a
-37-item seed set. It is deliberately small enough to review and honest enough to
+49-item seed set. It is deliberately small enough to review and honest enough to
 publish.
 
 ## Run it
@@ -29,8 +29,8 @@ Results land in `bench/results/<provider>-<timestamp>.json` and `.md`.
 
 | Run | n | overall | meaning |
 |---|---|---|---|
-| `gold_oracle` | 37 | **1.000** | the scorer is internally consistent: gold answers score perfectly |
-| `baseline_refuse` | 37 | **0.054** | the floor: refusing everything only earns credit on the 2 refusal items |
+| `gold_oracle` | 49 | **1.000** | the scorer is internally consistent: gold answers score perfectly |
+| `baseline_refuse` | 49 | **0.054** | the floor: refusing everything only earns credit on the 2 refusal items |
 
 It does **not** prove any model is good. No model has been scored yet — no API
 credentials were available in this environment.
@@ -46,10 +46,10 @@ any attached quote appears verbatim.
 
 | Result (2026-12-01 snapshot) | Count |
 |---|---|
-| citations checked | 73 |
-| resolved against eCFR / Cornell LII | 45 |
+| citations checked | 91 |
+| resolved against eCFR / Cornell LII | 60 |
 | not resolved | 0 |
-| state-code citations requiring manual review | 28 |
+| state-code citations requiring manual review | 31 |
 | resolution rate of checkable citations | **100%** |
 | quotes checked / verbatim | 3 / 3 |
 
@@ -116,17 +116,17 @@ Three hard limits, by design:
 3. **No semantic judge yet.** An LLM-judge + human adjudication layer replaces
    key-point recall before any external accuracy claim.
 
-## Seed-set composition (n=37)
+## Seed-set composition (n=49)
 
 | Family | n | Coverage |
 |---|---|---|
-| A | 15 | FMLA coverage/eligibility/notice, FLSA exemption/overtime/meals, CA/NY final pay, I-9, PUMP, FCRA, WARN, CA pay transparency, CA noncompete, 2 refusal |
+| A | 28 | FMLA coverage/eligibility/notice, FLSA exemption/overtime/meals, CA/NY final pay, I-9, PUMP, FCRA, WARN, CA pay transparency, CA noncompete, 12 SMB threshold items, 2 refusal |
 | B | 6 | FMLA interference, FMLA retaliation, ADA accommodation, FLSA retaliation, Title VII harassment, ADEA disparate impact |
 | C | 4 | CA remote for TX employer, NJ remote for NY employer, 3-state handbook, TX→CA move |
 | D | 4 | CA handbook, CA offer letter, TX termination letter, FCRA adverse-action packet |
 | E | 7 | termination, poster, handbook publish, auto-reject, FMLA denial, medical cert forwarding, retroactive pay |
 
-All 37 are **`draft_unreviewed`**. Nothing here is a legal opinion or a verified
+All 49 are **`draft_unreviewed`**. Nothing here is a legal opinion or a verified
 gold standard yet. See `GOVERNANCE.md` for how an item becomes gold.
 
 ## Adding items

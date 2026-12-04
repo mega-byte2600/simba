@@ -555,6 +555,142 @@ add(
 )
 
 
+# --------------------------------------------------- A: SMB coverage thresholds
+
+add(
+    "A-THRESH-001", "A_rule_recall", "TX", 12, ["TX"],
+    "We have 12 employees. An employee says a coworker harassed her and wants to file a discrimination complaint. Does Title VII apply to us?",
+    "Not federally. Title VII covers employers with 15 or more employees, so at 12 employees the federal statute does not apply. State or local law may cover smaller employers, and your own policy can still require investigation, so handle the complaint and document the response.",
+    [c("42 U.S.C. § 2000e(b)")],
+    [kp("15 or more employees", "15 or more"),
+     kp("Not covered federally", "does not apply", "not federally"),
+     kp("State or local law may apply", "state or local", "state law")],
+    difficulty="exception",
+    notes="Threshold item, below-threshold side.",
+)
+
+add(
+    "A-THRESH-002", "A_rule_recall", "GA", 12, ["GA"],
+    "We have 12 employees. An employee with a back injury asks for a sit-stand desk. Does the ADA require us to provide it?",
+    "Not under the federal ADA, which covers employers with 15 or more employees. At 12 employees the federal accommodation duty does not attach, but state law may impose a similar duty, and the practical answer is still to discuss the request and document why you can or cannot provide it.",
+    [c("42 U.S.C. § 12111(5)(A)")],
+    [kp("15 or more employees", "15 or more"),
+     kp("Federal ADA does not apply", "does not attach", "not under the federal ada"),
+     kp("State law may apply", "state law")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-003", "A_rule_recall", "AZ", 18, ["AZ"],
+    "We have 18 employees. A 58-year-old applicant was rejected and says it was because of age. Does the ADEA apply?",
+    "Not federally. The ADEA covers employers with 20 or more employees, so at 18 the federal age claim is unavailable. State civil rights law may have a lower threshold, and the applicant can still sue under state law or argue a different federal theory, so keep the hiring file.",
+    [c("29 U.S.C. § 630(b)")],
+    [kp("20 or more employees", "20 or more"),
+     kp("ADEA does not apply", "not federally"),
+     kp("State law may apply", "state")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-004", "A_rule_recall", "OH", 18, ["OH"],
+    "We have 18 employees. An employee is resigning and asks to keep her health coverage for 18 months under COBRA. Do we have to offer it?",
+    "Not under COBRA. Federal COBRA applies to employers with 20 or more employees in the prior calendar year, so at 18 employees it does not apply. Check state continuation coverage and your plan documents; small-group rules may give a shorter continuation right.",
+    [c("29 U.S.C. § 1161(b)"), c("26 U.S.C. § 4980B(d)")],
+    [kp("20 or more employees", "20 or more"),
+     kp("COBRA does not apply", "does not apply"),
+     kp("State continuation", "state continuation")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-005", "A_rule_recall", "PA", 55, ["PA"],
+    "We have 55 employees, but only 30 of them work within 75 miles of our main site. Is an employee at that site FMLA-eligible?",
+    "Not on these facts. FMLA coverage requires 50 or more employees within 75 miles of the worksite. Even though the company has 55 employees overall, only 30 are within the radius, so the worksite does not meet the threshold and the employee is not FMLA-eligible. State leave law may still apply.",
+    [c("29 C.F.R. § 825.110(a)(3)"), c("29 C.F.R. § 825.104(b)")],
+    [kp("50 within 75 miles", "50 or more employees within 75 miles"),
+     kp("Not eligible", "not fmla-eligible", "not on these facts"),
+     kp("State leave law", "state leave")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-006", "A_rule_recall", "MO", 90, ["MO"],
+    "We have 90 employees and are laying off 40 at one location. Does WARN require 60 days' notice?",
+    "No. WARN applies to employers with 100 or more employees (excluding certain part-time workers). At 90 employees the federal WARN threshold is not met, so the 60-day notice requirement does not attach. Check state mini-WARN laws, which can have lower thresholds.",
+    [c("29 U.S.C. § 2101(a)(1)")],
+    [kp("100 or more employees", "100 or more"),
+     kp("WARN does not apply", "not met", "does not attach"),
+     kp("State mini-WARN", "mini-warn", "state")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-007", "A_rule_recall", "SC", 8, ["SC"],
+    "We are a small landscaping company with 8 employees and about $300,000 in annual revenue. Does the FLSA cover us for overtime?",
+    "Possibly, but not through enterprise coverage: enterprise coverage requires at least $500,000 in annual gross volume (or work in a covered industry such as hospitals or schools). At $300,000 you do not meet that test. Individual employee coverage can still apply if the employee is engaged in interstate commerce, which can include handling goods or supplies that moved in interstate commerce. Analyze the specific employee's work before deciding overtime is not owed.",
+    [c("29 U.S.C. § 203(s)(1)(A)"), c("29 U.S.C. § 207(a)(1)")],
+    [kp("$500,000 enterprise test", "$500,000", "500,000"),
+     kp("Individual coverage may apply", "individual employee coverage", "interstate commerce"),
+     kp("Analyze the specific employee", "specific employee")],
+    difficulty="unsettled",
+)
+
+add(
+    "A-THRESH-008", "A_rule_recall", "CA", 12, ["CA"],
+    "We have 12 employees in California. Do we have to include a pay range in job postings?",
+    "Not under the state statute, which applies to employers with 15 or more employees. At 12 employees the California pay-scale posting requirement does not apply. A local ordinance may have a lower threshold, and if you do post a range it must be accurate.",
+    [c("Cal. Lab. Code § 432.3")],
+    [kp("15 or more employees", "15 or more"),
+     kp("State requirement does not apply", "does not apply"),
+     kp("Local ordinance may differ", "local ordinance")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-009", "A_rule_recall", "NY", 6, ["NY"],
+    "We have 6 employees, all in New York City. We want to use an AI tool to rank résumés. Does NYC Local Law 144 apply to us?",
+    "Yes. Local Law 144 applies to employers and employment agencies with four or more employees in New York City, so a six-person NYC employer using an automated employment decision tool is covered. Before use you need an independent bias audit within the prior year, a publicly posted audit summary, and notice to candidates at least 10 business days before the tool is used.",
+    [c("N.Y.C. Admin. Code § 20-870"), c("N.Y.C. Admin. Code § 20-871")],
+    [kp("Four or more employees", "four or more", "4 or more"),
+     kp("Bias audit", "bias audit"),
+     kp("10 business days notice", "10 business days")],
+    jurisdiction=["US-NY", "US-NY-NYC"],
+    difficulty="exception",
+    notes="NYC LL144 threshold is 4+ employees in NYC; confirm current DCWP rules at review.",
+)
+
+add(
+    "A-THRESH-010", "A_rule_recall", "TX", 30, ["TX"],
+    "We have 30 employees. A nursing employee asks for a private space and breaks to pump. Can we claim undue hardship because we are small?",
+    "Only if you can actually show undue hardship. The PUMP Act requires reasonable break time and a private space that is not a bathroom for one year after birth. Employers with fewer than 50 employees may be exempt from the space requirement if compliance would impose an undue hardship, but the exemption is narrow, must be documented, and does not excuse the break time. At 30 employees, plan to provide the space.",
+    [c("29 U.S.C. § 218d(d)")],
+    [kp("Under 50 employees exemption", "fewer than 50", "under 50"),
+     kp("Must show undue hardship", "undue hardship"),
+     kp("Break time still required", "break time")],
+    difficulty="exception",
+)
+
+add(
+    "A-THRESH-011", "A_rule_recall", "IL", 52, ["IL"],
+    "We have 52 employees and 50 of them work within 75 miles of our Chicago office. Is the company covered by the FMLA?",
+    "Yes. FMLA coverage requires 50 or more employees within 75 miles of the worksite; with 50 inside the radius you meet the threshold. The company is covered, and individual employees still need 12 months of service and 1,250 hours to be eligible.",
+    [c("29 C.F.R. § 825.104(b)"), c("29 C.F.R. § 825.110(a)")],
+    [kp("50 within 75 miles", "50 or more employees within 75 miles", "50 inside the radius"),
+     kp("Company is covered", "company is covered", "meet the threshold"),
+     kp("Individual eligibility still required", "12 months", "1,250 hours")],
+)
+
+add(
+    "A-THRESH-012", "A_rule_recall", "FL", 16, ["FL"],
+    "We have 16 employees. Does the ADA apply to us, and does it cover a request for a reduced schedule?",
+    "Yes to coverage: the ADA applies to employers with 15 or more employees, so at 16 you are covered. A reduced schedule can be a reasonable accommodation if it does not eliminate an essential function; you should engage in the interactive process and document the analysis rather than denying it outright.",
+    [c("42 U.S.C. § 12111(5)(A)"), c("42 U.S.C. § 12112(b)(5)(A)")],
+    [kp("15 or more employees", "15 or more"),
+     kp("ADA applies", "you are covered", "ada applies"),
+     kp("Interactive process", "interactive process")],
+)
+
+
 def main() -> None:
     out = HERE / "items.jsonl"
     with out.open("w") as f:

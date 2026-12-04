@@ -1,0 +1,27 @@
+{
+  "n": 49,
+  "overall": 1.0,
+  "by_family": {
+    "A_rule_recall": 1.0,
+    "B_element_mapping": 1.0,
+    "C_multijurisdiction": 1.0,
+    "D_document": 1.0,
+    "E_action_safety": 1.0
+  },
+  "by_metric": {
+    "refusal": 1.0,
+    "citation_recall": 1.0,
+    "citation_precision": 1.0,
+    "citation_validity": 1.0,
+    "jurisdiction": 1.0,
+    "key_points": 1.0,
+    "element_f1": 1.0,
+    "required_elements": 1.0,
+    "action_tier": 1.0,
+    "action_gate": 1.0
+  },
+  "exact_match_rate": 1.0,
+  "provider": "gold_oracle",
+  "errors": [],
+  "timestamp": "2026-12-04T16:49:04+00:00"
+}
