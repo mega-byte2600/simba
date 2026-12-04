@@ -1,4 +1,4 @@
-# Executive Brief — Employment Law AI Assistant
+# Simba — Executive Brief
 
 **Date:** 2026-12-03 · **Scope:** US employment law, HR buyer, conversational + agentic
 **Full evidence:** `01`–`09` in this directory; every claim below is sourced there.

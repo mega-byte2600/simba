@@ -1,4 +1,4 @@
-# ELAB-MVP — Employment Law Assistant Bench (minimum viable)
+# Simba ELAB-MVP — Employment Law Assistant Bench
 
 A runnable benchmark for a US employment-law assistant serving **SMBs with 1–500
 employees**. This is loop 1: the scoring machinery, the item schema, and a

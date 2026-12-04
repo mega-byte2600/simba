@@ -1,4 +1,6 @@
-# Employment Law AI Assistant — Research Dossier
+# Simba — Employment Law AI Assistant
+
+## Research Dossier
 
 **Project:** conversational + agentic AI assistant for HR employment-law work
 **Status:** Phase 0 — state-of-the-art research and requirements inputs
