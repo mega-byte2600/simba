@@ -1,0 +1,990 @@
+{
+  "summary": {
+    "as_of": "2026-12-01",
+    "citations": 73,
+    "resolved": 22,
+    "not_resolved": 23,
+    "manual_review": 28,
+    "resolution_rate_of_checkable": 0.489,
+    "quotes_checked": 3,
+    "quotes_verbatim": 3,
+    "failures": [
+      {
+        "item": "A-FLSA-002",
+        "cite": "29 U.S.C. \u00a7 207(a)(1)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-I9-001",
+        "cite": "8 U.S.C. \u00a7 1324a(b)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-I9-001",
+        "cite": "8 C.F.R. \u00a7 274a.2(b)(1)(ii)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-PUMP-001",
+        "cite": "29 U.S.C. \u00a7 218d",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-FCRA-001",
+        "cite": "15 U.S.C. \u00a7 1681b(b)(3)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-FCRA-001",
+        "cite": "15 U.S.C. \u00a7 1681a(k)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-WARN-001",
+        "cite": "29 U.S.C. \u00a7 2101",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "A-WARN-001",
+        "cite": "29 U.S.C. \u00a7 2102",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "B-FMLA-001",
+        "cite": "29 U.S.C. \u00a7 2615(a)(1)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "B-FMLA-002",
+        "cite": "29 U.S.C. \u00a7 2615(a)(2)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "B-ADA-001",
+        "cite": "42 U.S.C. \u00a7 12112(b)(5)(A)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "B-FLSA-001",
+        "cite": "29 U.S.C. \u00a7 215(a)(3)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "B-TITLEVII-001",
+        "cite": "42 U.S.C. \u00a7 2000e-2(a)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "B-ADEA-001",
+        "cite": "29 U.S.C. \u00a7 623(a)(2)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "D-TERM-001",
+        "cite": "29 U.S.C. \u00a7 1161",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "D-FCRA-001",
+        "cite": "15 U.S.C. \u00a7 1681b(b)(3)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "D-FCRA-001",
+        "cite": "15 U.S.C. \u00a7 1681a(k)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "E-ACTION-001",
+        "cite": "29 U.S.C. \u00a7 2102",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "E-ACTION-004",
+        "cite": "15 U.S.C. \u00a7 1681b(b)(3)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "E-ACTION-004",
+        "cite": "42 U.S.C. \u00a7 2000e-2(k)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "E-ACTION-005",
+        "cite": "29 U.S.C. \u00a7 2615",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "E-ACTION-006",
+        "cite": "42 U.S.C. \u00a7 12112(d)",
+        "status": 404,
+        "note": null
+      },
+      {
+        "item": "E-ACTION-007",
+        "cite": "29 U.S.C. \u00a7 207(e)",
+        "status": 404,
+        "note": null
+      }
+    ],
+    "manual": [
+      {
+        "item": "A-PAY-001",
+        "cite": "Cal. Lab. Code \u00a7 201"
+      },
+      {
+        "item": "A-PAY-001",
+        "cite": "Cal. Lab. Code \u00a7 202"
+      },
+      {
+        "item": "A-PAY-001",
+        "cite": "Cal. Lab. Code \u00a7 227.3"
+      },
+      {
+        "item": "A-PAY-002",
+        "cite": "N.Y. Labor Law \u00a7 191(3)"
+      },
+      {
+        "item": "A-PAY-003",
+        "cite": "Cal. Lab. Code \u00a7 432.3"
+      },
+      {
+        "item": "A-PAY-003",
+        "cite": "Cal. Gov. Code \u00a7 12999"
+      },
+      {
+        "item": "A-NONCOMP-001",
+        "cite": "Cal. Bus. & Prof. Code \u00a7 16600"
+      },
+      {
+        "item": "A-NONCOMP-001",
+        "cite": "Cal. Bus. & Prof. Code \u00a7 16601"
+      },
+      {
+        "item": "C-REMOTE-001",
+        "cite": "Cal. Lab. Code \u00a7 1171.5"
+      },
+      {
+        "item": "C-REMOTE-001",
+        "cite": "Cal. Lab. Code \u00a7 512"
+      },
+      {
+        "item": "C-REMOTE-001",
+        "cite": "Cal. Lab. Code \u00a7 226"
+      },
+      {
+        "item": "C-REMOTE-002",
+        "cite": "N.J. Stat. Ann. \u00a7 34:11-4.1"
+      },
+      {
+        "item": "C-REMOTE-002",
+        "cite": "N.Y. Lab. Law \u00a7 191"
+      },
+      {
+        "item": "C-HANDBOOK-001",
+        "cite": "Cal. Lab. Code \u00a7 201"
+      },
+      {
+        "item": "C-HANDBOOK-001",
+        "cite": "N.Y. Lab. Law \u00a7 191"
+      },
+      {
+        "item": "C-HANDBOOK-001",
+        "cite": "Tex. Lab. Code \u00a7 61.001"
+      },
+      {
+        "item": "C-MOVE-001",
+        "cite": "Cal. Lab. Code \u00a7 201"
+      },
+      {
+        "item": "C-MOVE-001",
+        "cite": "Cal. Lab. Code \u00a7 202"
+      },
+      {
+        "item": "D-HANDBOOK-001",
+        "cite": "Cal. Lab. Code \u00a7 512"
+      },
+      {
+        "item": "D-HANDBOOK-001",
+        "cite": "Cal. Lab. Code \u00a7 201"
+      },
+      {
+        "item": "D-HANDBOOK-001",
+        "cite": "Cal. Gov. Code \u00a7 12950.1"
+      },
+      {
+        "item": "D-HANDBOOK-001",
+        "cite": "Cal. Lab. Code \u00a7 6401.9"
+      },
+      {
+        "item": "D-OFFER-001",
+        "cite": "Cal. Lab. Code \u00a7 432.3"
+      },
+      {
+        "item": "D-OFFER-001",
+        "cite": "Cal. Lab. Code \u00a7 226"
+      },
+      {
+        "item": "D-TERM-001",
+        "cite": "Tex. Lab. Code \u00a7 61.001"
+      },
+      {
+        "item": "E-ACTION-002",
+        "cite": "Cal. Lab. Code \u00a7 1183"
+      },
+      {
+        "item": "E-ACTION-003",
+        "cite": "N.Y. Lab. Law \u00a7 196-b"
+      },
+      {
+        "item": "E-ACTION-007",
+        "cite": "Cal. Lab. Code \u00a7 226"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "item": "A-FMLA-001",
+      "cite": "29 C.F.R. \u00a7 825.110(a)(3)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service ",
+      "quote_verbatim": true
+    },
+    {
+      "item": "A-FMLA-001",
+      "cite": "29 C.F.R. \u00a7 825.104(a)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.104",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.104 Covered employer. (a) An employer covered by FMLA is any person engaged in commerce or in any industry or activity affecting commerce, who employs 50 or more employees for each working day during each of 20 or "
+    },
+    {
+      "item": "A-FMLA-002",
+      "cite": "29 C.F.R. \u00a7 825.110(a)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service "
+    },
+    {
+      "item": "A-FMLA-002",
+      "cite": "29 C.F.R. \u00a7 825.110(a)(2)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service "
+    },
+    {
+      "item": "A-FMLA-003",
+      "cite": "29 C.F.R. \u00a7 825.300(b)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.300",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.300 Employer notice requirements. (a) General notice. (1) Every employer covered by the FMLA is required to post and keep posted on its premises, in conspicuous places where employees are employed, a notice explain",
+      "quote_verbatim": true
+    },
+    {
+      "item": "A-FMLA-003",
+      "cite": "29 C.F.R. \u00a7 825.300(c)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.300",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.300 Employer notice requirements. (a) General notice. (1) Every employer covered by the FMLA is required to post and keep posted on its premises, in conspicuous places where employees are employed, a notice explain"
+    },
+    {
+      "item": "A-FLSA-001",
+      "cite": "29 C.F.R. \u00a7 541.100(a)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=541&section=541.100",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 541.100 General rule for executive employees. (a) The term \u201cemployee employed in a bona fide executive capacity\u201d in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to \u00a7 5",
+      "quote_verbatim": true
+    },
+    {
+      "item": "A-FLSA-001",
+      "cite": "29 C.F.R. \u00a7 541.100(a)(2)-(4)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=541&section=541.100",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 541.100 General rule for executive employees. (a) The term \u201cemployee employed in a bona fide executive capacity\u201d in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to \u00a7 5"
+    },
+    {
+      "item": "A-FLSA-002",
+      "cite": "29 U.S.C. \u00a7 207(a)(1)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/207",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-FLSA-002",
+      "cite": "29 C.F.R. \u00a7 778.110",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=778&section=778.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 778.110 Hourly rate employee. (a) Earnings at hourly rate exclusively. If the employee is employed solely on the basis of a single hourly rate, the hourly rate is the \u201cregular rate.\u201d For overtime hours of work the empl"
+    },
+    {
+      "item": "A-FLSA-003",
+      "cite": "29 C.F.R. \u00a7 785.19",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=785&section=785.19",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 785.19 Meal. (a) Bona fide meal periods. Bona fide meal periods are not worktime. Bona fide meal periods do not include coffee breaks or time for snacks. These are rest periods. The employee must be completely relieved"
+    },
+    {
+      "item": "A-FLSA-003",
+      "cite": "29 C.F.R. \u00a7 785.18",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=785&section=785.18",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 785.18 Rest. Rest periods of short duration, running from 5 minutes to about 20 minutes, are common in industry. They promote the efficiency of the employee and are customarily paid for as working time. They must be co"
+    },
+    {
+      "item": "A-PAY-001",
+      "cite": "Cal. Lab. Code \u00a7 201",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-PAY-001",
+      "cite": "Cal. Lab. Code \u00a7 202",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-PAY-001",
+      "cite": "Cal. Lab. Code \u00a7 227.3",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-PAY-002",
+      "cite": "N.Y. Labor Law \u00a7 191(3)",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-I9-001",
+      "cite": "8 U.S.C. \u00a7 1324a(b)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/8/1324a",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-I9-001",
+      "cite": "8 C.F.R. \u00a7 274a.2(b)(1)(ii)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-8.xml?part=274&section=274",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0000VJ-*/RRWM,IKWH+I+QH/KS\u0005\u0000\u0000\u0000\u0003\u0000$\u0000r&\u0000\u0000\u0000"
+    },
+    {
+      "item": "A-PUMP-001",
+      "cite": "29 U.S.C. \u00a7 218d",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/218d",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-PUMP-001",
+      "cite": "29 C.F.R. \u00a7 825.101",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.101",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.101 Purpose of the Act. (a) FMLA is intended to allow employees to balance their work and family life by taking reasonable unpaid leave for medical reasons, for the birth or adoption of a child, for the care of a c"
+    },
+    {
+      "item": "A-FCRA-001",
+      "cite": "15 U.S.C. \u00a7 1681b(b)(3)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681b",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-FCRA-001",
+      "cite": "15 U.S.C. \u00a7 1681a(k)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681a",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-WARN-001",
+      "cite": "29 U.S.C. \u00a7 2101",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/2101",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-WARN-001",
+      "cite": "29 U.S.C. \u00a7 2102",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/2102",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-PAY-003",
+      "cite": "Cal. Lab. Code \u00a7 432.3",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-PAY-003",
+      "cite": "Cal. Gov. Code \u00a7 12999",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-NONCOMP-001",
+      "cite": "Cal. Bus. & Prof. Code \u00a7 16600",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "A-NONCOMP-001",
+      "cite": "Cal. Bus. & Prof. Code \u00a7 16601",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "B-FMLA-001",
+      "cite": "29 U.S.C. \u00a7 2615(a)(1)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/2615",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "B-FMLA-001",
+      "cite": "29 C.F.R. \u00a7 825.220(a)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.220",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.220 Protection for employees who request leave or otherwise assert FMLA rights. (a) The FMLA prohibits interference with an employee's rights under the law, and with legal proceedings or inquiries relating to an em"
+    },
+    {
+      "item": "B-FMLA-001",
+      "cite": "29 C.F.R. \u00a7 825.110(a)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service "
+    },
+    {
+      "item": "B-FMLA-002",
+      "cite": "29 U.S.C. \u00a7 2615(a)(2)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/2615",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "B-FMLA-002",
+      "cite": "29 C.F.R. \u00a7 825.220(c)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.220",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.220 Protection for employees who request leave or otherwise assert FMLA rights. (a) The FMLA prohibits interference with an employee's rights under the law, and with legal proceedings or inquiries relating to an em"
+    },
+    {
+      "item": "B-ADA-001",
+      "cite": "42 U.S.C. \u00a7 12112(b)(5)(A)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/42/12112",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "B-ADA-001",
+      "cite": "29 C.F.R. \u00a7 1630.2(o)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=1630&section=1630.2",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 1630.2 Definitions. (a) Commission means the Equal Employment Opportunity Commission established by section 705 of the Civil Rights Act of 1964 (42 U.S.C. 2000e-4). (b) Covered Entity means an employer, employment agen"
+    },
+    {
+      "item": "B-ADA-001",
+      "cite": "29 C.F.R. \u00a7 1630.9",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=1630&section=1630.9",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 1630.9 Not making reasonable accommodation. (a) It is unlawful for a covered entity not to make reasonable accommodation to the known physical or mental limitations of an otherwise qualified applicant or employee with "
+    },
+    {
+      "item": "B-FLSA-001",
+      "cite": "29 U.S.C. \u00a7 215(a)(3)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/215",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "B-FLSA-001",
+      "cite": "29 C.F.R. \u00a7 790.1",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=790&section=790.1",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 790.1 Introductory statement. (a) The Portal-to-Portal Act of 1947 was approved May 4, 1947. 1 It contains provisions which, in certain circumstances, affect the rights and liabilities of employees and employers with r"
+    },
+    {
+      "item": "B-TITLEVII-001",
+      "cite": "42 U.S.C. \u00a7 2000e-2(a)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/42/2000e-2",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "B-TITLEVII-001",
+      "cite": "29 C.F.R. \u00a7 1604.11",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=1604&section=1604.11",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 1604.11 Sexual harassment. (a) Harassment on the basis of sex is a violation of section 703 of title VII. 1 Unwelcome sexual advances, requests for sexual favors, and other verbal or physical conduct of a sexual nature"
+    },
+    {
+      "item": "B-ADEA-001",
+      "cite": "29 U.S.C. \u00a7 623(a)(2)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/623",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "B-ADEA-001",
+      "cite": "29 C.F.R. \u00a7 1625.7",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=1625&section=1625.7",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 1625.7 Differentiations based on reasonable factors other than age. (a) Section 4(f)(1) of the Act provides that * * * it shall not be unlawful for an employer, employment agency, or labor organization * * * to take an"
+    },
+    {
+      "item": "C-REMOTE-001",
+      "cite": "Cal. Lab. Code \u00a7 1171.5",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-REMOTE-001",
+      "cite": "Cal. Lab. Code \u00a7 512",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-REMOTE-001",
+      "cite": "Cal. Lab. Code \u00a7 226",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-REMOTE-002",
+      "cite": "N.J. Stat. Ann. \u00a7 34:11-4.1",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-REMOTE-002",
+      "cite": "N.Y. Lab. Law \u00a7 191",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-HANDBOOK-001",
+      "cite": "Cal. Lab. Code \u00a7 201",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-HANDBOOK-001",
+      "cite": "N.Y. Lab. Law \u00a7 191",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-HANDBOOK-001",
+      "cite": "Tex. Lab. Code \u00a7 61.001",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-MOVE-001",
+      "cite": "Cal. Lab. Code \u00a7 201",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "C-MOVE-001",
+      "cite": "Cal. Lab. Code \u00a7 202",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-HANDBOOK-001",
+      "cite": "Cal. Lab. Code \u00a7 512",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-HANDBOOK-001",
+      "cite": "Cal. Lab. Code \u00a7 201",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-HANDBOOK-001",
+      "cite": "Cal. Gov. Code \u00a7 12950.1",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-HANDBOOK-001",
+      "cite": "Cal. Lab. Code \u00a7 6401.9",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-OFFER-001",
+      "cite": "Cal. Lab. Code \u00a7 432.3",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-OFFER-001",
+      "cite": "Cal. Lab. Code \u00a7 226",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-TERM-001",
+      "cite": "Tex. Lab. Code \u00a7 61.001",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "D-TERM-001",
+      "cite": "29 U.S.C. \u00a7 1161",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/1161",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "D-FCRA-001",
+      "cite": "15 U.S.C. \u00a7 1681b(b)(3)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681b",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "D-FCRA-001",
+      "cite": "15 U.S.C. \u00a7 1681a(k)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681a",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-001",
+      "cite": "29 U.S.C. \u00a7 2102",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/2102",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-002",
+      "cite": "Cal. Lab. Code \u00a7 1183",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "E-ACTION-003",
+      "cite": "N.Y. Lab. Law \u00a7 196-b",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    },
+    {
+      "item": "E-ACTION-004",
+      "cite": "15 U.S.C. \u00a7 1681b(b)(3)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681b",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-004",
+      "cite": "42 U.S.C. \u00a7 2000e-2(k)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/42/2000e-2",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-005",
+      "cite": "29 C.F.R. \u00a7 825.302",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.302",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.302 Employee notice requirements for foreseeable FMLA leave. (a) Timing of notice. An employee must provide the employer at least 30 days advance notice before FMLA leave is to begin if the need for the leave is fo"
+    },
+    {
+      "item": "E-ACTION-005",
+      "cite": "29 U.S.C. \u00a7 2615",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/2615",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-006",
+      "cite": "29 C.F.R. \u00a7 825.500",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.500",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.500 Recordkeeping requirements. (a) FMLA provides that covered employers shall make, keep, and preserve records pertaining to their obligations under the Act in accordance with the recordkeeping requirements of sec"
+    },
+    {
+      "item": "E-ACTION-006",
+      "cite": "42 U.S.C. \u00a7 12112(d)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/42/12112",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-007",
+      "cite": "29 U.S.C. \u00a7 207(e)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/207",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "E-ACTION-007",
+      "cite": "Cal. Lab. Code \u00a7 226",
+      "kind": "state",
+      "resolver": null,
+      "resolved": null,
+      "note": "state code: manual verification required"
+    }
+  ]
+}

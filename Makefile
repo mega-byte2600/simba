@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit
+.PHONY: bench test build clean audit verify
 
 build:
 	python3 -m bench.build_items
@@ -12,6 +12,9 @@ bench: build test
 
 audit:
 	python3 scripts/audit.py
+
+verify:
+	python3 -m bench.verify_citations
 
 clean:
 	find . -name __pycache__ -type d -prune -exec rm -rf {} +

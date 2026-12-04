@@ -11,7 +11,7 @@ PATTERNS = [
     re.compile(r"(?i)(api[_-]?key|secret|password)\s*[:=]\s*['\"][^'\"]{16,}['\"]"),
 ]
 SKIP_SUFFIXES = {".pyc", ".png", ".jpg", ".jpeg", ".gif", ".gz", ".zip", ".pdf", ".woff", ".woff2"}
-SKIP_DIRS = {".git", "__pycache__", ".venv", "node_modules"}
+SKIP_DIRS = {".git", "__pycache__", ".venv", "node_modules", ".cache"}
 
 
 def main() -> int:

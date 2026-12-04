@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "as_of": "2026-12-01",
+    "citations": 12,
+    "resolved": 11,
+    "not_resolved": 1,
+    "manual_review": 0,
+    "resolution_rate_of_checkable": 0.917,
+    "quotes_checked": 3,
+    "quotes_verbatim": 3,
+    "failures": [
+      {
+        "item": "A-FLSA-002",
+        "cite": "29 U.S.C. \u00a7 207(a)(1)",
+        "status": 404,
+        "note": null
+      }
+    ],
+    "manual": []
+  },
+  "rows": [
+    {
+      "item": "A-FMLA-001",
+      "cite": "29 C.F.R. \u00a7 825.110(a)(3)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service ",
+      "quote_verbatim": true
+    },
+    {
+      "item": "A-FMLA-001",
+      "cite": "29 C.F.R. \u00a7 825.104(a)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.104",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.104 Covered employer. (a) An employer covered by FMLA is any person engaged in commerce or in any industry or activity affecting commerce, who employs 50 or more employees for each working day during each of 20 or "
+    },
+    {
+      "item": "A-FMLA-002",
+      "cite": "29 C.F.R. \u00a7 825.110(a)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service "
+    },
+    {
+      "item": "A-FMLA-002",
+      "cite": "29 C.F.R. \u00a7 825.110(a)(2)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.110 Eligible employee. (a) An eligible employee is an employee of a covered employer who: (1) Has been employed by the employer for at least 12 months, and (2) Has been employed for at least 1,250 hours of service "
+    },
+    {
+      "item": "A-FMLA-003",
+      "cite": "29 C.F.R. \u00a7 825.300(b)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.300",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.300 Employer notice requirements. (a) General notice. (1) Every employer covered by the FMLA is required to post and keep posted on its premises, in conspicuous places where employees are employed, a notice explain",
+      "quote_verbatim": true
+    },
+    {
+      "item": "A-FMLA-003",
+      "cite": "29 C.F.R. \u00a7 825.300(c)(1)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=825&section=825.300",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 825.300 Employer notice requirements. (a) General notice. (1) Every employer covered by the FMLA is required to post and keep posted on its premises, in conspicuous places where employees are employed, a notice explain"
+    },
+    {
+      "item": "A-FLSA-001",
+      "cite": "29 C.F.R. \u00a7 541.100(a)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=541&section=541.100",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 541.100 General rule for executive employees. (a) The term \u201cemployee employed in a bona fide executive capacity\u201d in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to \u00a7 5",
+      "quote_verbatim": true
+    },
+    {
+      "item": "A-FLSA-001",
+      "cite": "29 C.F.R. \u00a7 541.100(a)(2)-(4)",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=541&section=541.100",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 541.100 General rule for executive employees. (a) The term \u201cemployee employed in a bona fide executive capacity\u201d in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to \u00a7 5"
+    },
+    {
+      "item": "A-FLSA-002",
+      "cite": "29 U.S.C. \u00a7 207(a)(1)",
+      "kind": "usc",
+      "resolver": "usc",
+      "url": "https://www.law.cornell.edu/uscode/text/29/207",
+      "status": 404,
+      "resolved": false,
+      "heading_found": false,
+      "excerpt": "Page Not Found - US Code Home Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available "
+    },
+    {
+      "item": "A-FLSA-002",
+      "cite": "29 C.F.R. \u00a7 778.110",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=778&section=778.110",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 778.110 Hourly rate employee. (a) Earnings at hourly rate exclusively. If the employee is employed solely on the basis of a single hourly rate, the hourly rate is the \u201cregular rate.\u201d For overtime hours of work the empl"
+    },
+    {
+      "item": "A-FLSA-003",
+      "cite": "29 C.F.R. \u00a7 785.19",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=785&section=785.19",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 785.19 Meal. (a) Bona fide meal periods. Bona fide meal periods are not worktime. Bona fide meal periods do not include coffee breaks or time for snacks. These are rest periods. The employee must be completely relieved"
+    },
+    {
+      "item": "A-FLSA-003",
+      "cite": "29 C.F.R. \u00a7 785.18",
+      "kind": "cfr",
+      "resolver": "ecfr",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-29.xml?part=785&section=785.18",
+      "status": 200,
+      "resolved": true,
+      "heading_found": true,
+      "excerpt": "\u00a7 785.18 Rest. Rest periods of short duration, running from 5 minutes to about 20 minutes, are common in industry. They promote the efficiency of the employee and are customarily paid for as working time. They must be co"
+    }
+  ]
+}

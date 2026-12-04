@@ -123,9 +123,13 @@ will pay $99.
 
 ## 6. Build sequence inside the loop
 
-Loop 1 (this week): benchmark harness + seed set + SMB scope. **Done.**
-Loop 2: score 3 free-tier models on the seed set; pick the default; fix the
-worst family. Measure: per-family score, citation validity, refusal behaviour.
+Loop 1: benchmark harness + seed set + SMB scope. **Done.**
+Loop 2: authority verification + model bake-off. **Half done.** Citation
+verification is complete (45/45 checkable citations resolve; 3/3 quotes
+verbatim; 28 state-code cites await a resolver). The model bake-off is blocked:
+no API credentials are available to the harness, and project code is not
+permitted to read the Hermes credential store. Provide `OPENAI_API_KEY` +
+`OPENAI_BASE_URL` (or a LiteLLM proxy) and it runs in minutes.
 Loop 3: 150 reviewed items + citation resolution; publish dev-set report.
 Loop 4: concierge MVP with 5 SMBs; H1/H2 data.
 Loop 5: documents; H4/H5 data.

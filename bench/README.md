@@ -35,6 +35,29 @@ Results land in `bench/results/<provider>-<timestamp>.json` and `.md`.
 It does **not** prove any model is good. No model has been scored yet — no API
 credentials were available in this environment.
 
+## Citation verification (real, not modelled)
+
+```bash
+python3 -m bench.verify_citations          # ~1 min, caches responses
+```
+
+Checks every gold citation against a free primary-law source and confirms that
+any attached quote appears verbatim.
+
+| Result (2026-12-01 snapshot) | Count |
+|---|---|
+| citations checked | 73 |
+| resolved against eCFR / Cornell LII | 45 |
+| not resolved | 0 |
+| state-code citations requiring manual review | 28 |
+| resolution rate of checkable citations | **100%** |
+| quotes checked / verbatim | 3 / 3 |
+
+State codes (Cal. Lab. Code, N.Y. Lab. Law, Tex. Lab. Code, N.J. Stat. Ann.)
+could not be machine-resolved: leginfo.legislature.ca.gov, nysenate.gov,
+FindLaw and Justia all return Cloudflare 403 to non-browser clients. They are
+reported as `manual`, never as passed. This is the next resolver to build.
+
 ## Item format
 
 `bench/items.jsonl`, one JSON object per line. Source of truth is

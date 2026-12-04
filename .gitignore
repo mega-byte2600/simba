@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 research/sources/raw/*.html
 bench/results/nous-*
+bench/.cache/
