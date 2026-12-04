@@ -93,13 +93,14 @@ Not a benchmark score. This sentence, which no competitor can currently say:
 Build the benchmark (ELAB) in parallel with the product; it is both the quality
 gate and the marketing asset.
 
-## Decisions needed this week
+## Decisions
 
-1. Beachhead: SMB HR generalist (recommended) vs employment counsel.
-2. Content ownership: law-firm partnership first, in-house reviewer by month 6.
-3. Jurisdictions: 10 states chosen for regime diversity, not population.
-4. Pricing: company subscription including research; usage for documents/actions.
-5. Channel: direct + HR consultancies.
+**Decided:** beachhead is SMB employers with 1–500 employees, no in-house
+counsel. Employment counsel is a channel and escalation path, not the buyer.
+
+Still open: content ownership (law-firm partnership first, in-house reviewer by
+month 6); the initial 10 states; pricing ($99–$299/month hypothesis); channel
+(direct + HR consultancies).
 
 ## Honest risks
 

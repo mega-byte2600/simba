@@ -29,6 +29,14 @@ each finding into a requirement or an explicit open question.
 | `07-infrastructure-and-middleware.md` | Free-first stack, API middleware, data model, security, scaling |
 | `08-evaluation-and-benchmarking.md` | How we prove accuracy and action safety, and what "good" means numerically |
 | `09-roadmap-and-risks.md` | Phased build plan, risk register, decisions needed |
+| `10-smb-segment.md` | Segment definition for 1–500 employees and what it changes |
+
+## Code
+
+The benchmark lives outside `research/`:
+
+- `bench/` — ELAB-MVP harness, 37-item seed set, scorers, tests
+- `docs/lean/BML-PLAN.md` — build-measure-learn hypotheses and experiments
 
 ## Evidence standard
 

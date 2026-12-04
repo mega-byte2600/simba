@@ -199,8 +199,9 @@ III(4).[30]
 ## 9. Open questions (need a decision)
 
 - **Q1** US-only depth first, or US + UK (BrightHR/Peninsula territory)?
-- **Q2** Is the buyer the HR team (SixFifty's market) or the employment lawyer
-  (Harvey's market)? The product is similar; the packaging is not.
+- **Q2 (decided)** The buyer is the SMB employer with 1–500 employees, no
+  in-house counsel; employment counsel is a channel and escalation path, not
+  the customer. See `10-smb-segment.md`.
 - **Q3** Do we own the content pipeline (attorney reviewers on staff) or license
   from a law firm? Owning it is the moat and the cost.
 - **Q4** Free tier: what is the giveaway — 20 questions/month, or unlimited
