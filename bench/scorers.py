@@ -57,7 +57,7 @@ def norm_cite(cite: str) -> str:
     return cite_tokens(cite).replace(" ", "")
 
 
-_CITE_MARKERS = re.compile(r"\b(cfr|usc|code|law|statute|stat|rule)\b", re.I)
+_CITE_MARKERS = re.compile(r"\b(cfr|usc|code|laws?|statutes?|stat|rule)\b", re.I)
 
 
 def cite_is_wellformed(cite: str) -> bool:
