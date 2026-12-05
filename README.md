@@ -10,13 +10,13 @@ a deterministic coverage check first, then the rule, then the quoted source.
 
 ## What works today
 
-- **Cited answers from primary law.** 10 federal regulations from eCFR and 4
+- **Cited answers from primary law.** 10 federal regulations from eCFR and 8
   U.S. Code sections from GPO; every quote is checked verbatim against the
   source before it is shown.
-- **Coverage check before doctrine.** Five threshold rules — FMLA, Title VII,
-  ADA, ADEA, WARN — answer "does this law apply to me" from the headcount, with
-  the controlling sentence quoted. Missing facts produce "unclear", never a
-  guess.
+- **Coverage check before doctrine.** Six threshold rules — FMLA, Title VII,
+  ADA, ADEA, WARN, FLSA enterprise — answer "does this law apply to me" from the
+  headcount or revenue, with the controlling sentence quoted. Missing facts
+  produce "unclear", never a guess.
 - **Refusal is a designed outcome.** Out-of-scope questions, missing authority,
   and unverified citations end in "I can't verify that," with the reason.
 - **Action policy.** Typed actions carry risk tiers 0–4; tier 4 is refused by
@@ -30,7 +30,8 @@ the current baseline.
 
 ```bash
 make corpus    # fetch federal authorities from eCFR into data/authorities/
-make test      # 53 tests: engine, corpus, ingest, coverage, CLI, bench invariants
+make test      # 66 tests: engine, corpus, ingest, coverage, CLI, bench invariants
+make coverage-check  # 9/9 coverage cases vs bench gold, exits nonzero on drift
 make bench     # gold-oracle 1.000 + refusal floor
 make verify    # citation checks against eCFR / Cornell LII
 make audit     # fail on credential-like strings
@@ -84,7 +85,7 @@ docs/                  architecture, BML plan and loop logs, ecosystem scan
 
 ## Limits, stated plainly
 
-- The corpus is 14 federal authorities. State law is not ingested yet, so a
+- The corpus is 18 federal authorities. State law is not ingested yet, so a
   state-specific question will correctly refuse rather than guess.
 - No model is wired in. The extractive composer quotes real text and cannot
   invent a citation, but it does not reason across authorities: it answers

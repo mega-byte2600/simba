@@ -85,6 +85,19 @@ class TestStatuteRules(unittest.TestCase):
         self.assertEqual(self.finding("warn-employer-coverage", 99).status, "not_covered")
         self.assertEqual(self.finding("warn-employer-coverage", 100).status, "covered")
 
+    def test_flsa_enterprise_threshold_and_money_format(self):
+        f = evaluate_rule(self.rule("flsa-enterprise-coverage"), {"gross_volume": 300_000},
+                          all_rules_store(), ["US"], "2026-12-05")
+        assert f is not None
+        self.assertEqual(f.status, "not_covered")
+        self.assertIn("$300,000", f.sentence)
+        self.assertIn("$500,000", f.sentence)
+        self.assertIn("Individual coverage", f.sentence)
+        ok = evaluate_rule(self.rule("flsa-enterprise-coverage"), {"gross_volume": 750_000},
+                           all_rules_store(), ["US"], "2026-12-05")
+        assert ok is not None
+        self.assertEqual(ok.status, "covered")
+
     def test_every_rule_quote_verifies_against_its_authority(self):
         from simba.contracts import Answer, Citation
         from simba.verify import verify_answer

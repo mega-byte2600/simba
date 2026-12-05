@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit verify corpus ask
+.PHONY: bench test build clean audit verify corpus ask coverage-check
 
 build:
 	python3 -m bench.build_items
@@ -11,10 +11,13 @@ corpus:
 	python3 scripts/fetch_ecfr.py --defaults
 	python3 scripts/fetch_usc.py --defaults
 
+coverage-check:
+	python3 -m bench.coverage_eval
+
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'
 
-bench: build test
+bench: build test coverage-check
 	python3 -m bench.run --provider gold_oracle
 	python3 -m bench.run --provider baseline_refuse
 

@@ -26,6 +26,7 @@ class CoverageRule:
     fallback_fact: str | None   # used as an upper bound when fact is missing
     unit: str
     keywords: tuple[str, ...]
+    money: bool = False         # format the value as dollars
 
 
 FMLA_QUOTE = (
@@ -58,6 +59,12 @@ WARN_QUOTE = (
     "(A) 100 or more employees, excluding part-time employees; or "
     "(B) 100 or more employees who in the aggregate work at least 4,000 hours "
     "per week (exclusive of hours of overtime);"
+)
+
+FLSA_QUOTE = (
+    "(ii) is an enterprise whose annual gross volume of sales made or business "
+    "done is not less than $500,000 (exclusive of excise taxes at the retail "
+    "level that are separately stated)"
 )
 
 RULES: tuple[CoverageRule, ...] = (
@@ -126,6 +133,19 @@ RULES: tuple[CoverageRule, ...] = (
                   "laying off", "lay off", "plant closing", "mass layoff",
                   "reduction in force"),
     ),
+    CoverageRule(
+        id="flsa-enterprise-coverage",
+        law="FLSA",
+        citation="29 U.S.C. § 203(s)(1)(A)(ii)",
+        authority_id="usc-29-203",
+        quote=FLSA_QUOTE,
+        threshold=500_000,
+        fact="gross_volume",
+        fallback_fact=None,
+        unit="in annual gross volume",
+        keywords=("flsa", "overtime", "minimum wage", "enterprise coverage"),
+        money=True,
+    ),
 )
 
 
@@ -158,6 +178,10 @@ def _int(value) -> int | None:
     return None
 
 
+def _value(rule: CoverageRule, n: int) -> str:
+    return f"${n:,}" if rule.money else f"{n:,}"
+
+
 def evaluate_rule(rule: CoverageRule, facts: dict, store: AuthorityStore,
                   footprint: list[str], as_of: str) -> Finding | None:
     """Return a finding, or None when the rule cannot be grounded in the corpus."""
@@ -168,23 +192,27 @@ def evaluate_rule(rule: CoverageRule, facts: dict, store: AuthorityStore,
 
     exact = _int(facts.get(rule.fact))
     upper = _int(facts.get(rule.fallback_fact)) if rule.fallback_fact else None
+    value = _value(rule, exact) if exact is not None else ""
+    line = _value(rule, rule.threshold)
 
     if exact is not None:
         if exact >= rule.threshold:
-            sentence = (f"{rule.law} coverage: yes — you report {exact} {rule.unit}, "
-                        f"at or above the {rule.threshold}-employee threshold.")
+            sentence = (f"{rule.law} coverage: yes — you report {value} {rule.unit}, "
+                        f"at or above the {line} threshold.")
             status = "covered"
         else:
-            sentence = (f"{rule.law} coverage: no — you report {exact} {rule.unit}, "
-                        f"below the {rule.threshold}-employee threshold.")
+            sentence = (f"{rule.law} coverage: no — you report {value} {rule.unit}, "
+                        f"below the {line} threshold.")
             status = "not_covered"
+        if rule.id == "flsa-enterprise-coverage" and status == "not_covered":
+            sentence += " Individual coverage can still apply below that line."
     elif upper is not None and upper < rule.threshold:
-        sentence = (f"{rule.law} coverage: no — you report {upper} employees in total, "
-                    f"and coverage requires {rule.threshold} or more {rule.unit}.")
+        sentence = (f"{rule.law} coverage: no — you report {upper:,} employees in total, "
+                    f"and coverage requires {line} or more {rule.unit}.")
         status = "not_covered"
     elif upper is not None:
-        sentence = (f"{rule.law} coverage: unclear — you report {upper} employees in total, "
-                    f"but coverage depends on how many work {rule.unit}. "
+        sentence = (f"{rule.law} coverage: unclear — you report {upper:,} employees in total, "
+                    f"but coverage depends on the number of {rule.unit}. "
                     f"Check that number before relying on this.")
         status = "unknown"
     else:

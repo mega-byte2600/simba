@@ -28,7 +28,14 @@ OUT_OF_SCOPE = ("germany", "german", "united kingdom", "british", "canada", "can
 GENERIC_TERMS = {"employer", "employee", "employees", "person", "persons", "act",
                  "section", "means", "term", "terms", "require", "requires", "required",
                  "provide", "provides", "applicable", "subchapter", "chapter", "give",
-                 "gives", "need", "needs", "have", "has", "many", "much", "get"}
+                 "gives", "need", "needs", "have", "has", "many", "much", "get",
+                 "must", "may", "shall", "can"}
+
+
+def _citation_family(citation: str) -> str:
+    """'29 C.F.R. § 825.104' -> '29 C.F.R.'; '42 U.S.C. § 2000e(b)' -> '42 U.S.C.'"""
+    head, _, _ = citation.partition("\u00a7")
+    return head.strip()
 
 
 def _draft_on_topic(question: str, draft) -> bool:
@@ -145,6 +152,13 @@ class Engine:
 
         findings = coverage.evaluate(question, facts, self.store, footprint, self.as_of)
         st.coverage = findings
+        # Stay inside the statute the threshold rule named. Retrieval happily crosses
+        # from WARN to FMLA because both talk about "60 days notice".
+        if findings:
+            families = {_citation_family(f.citation) for f in findings if f.citation}
+            scoped = [a for a in eligible if _citation_family(a.citation) in families]
+            if scoped:
+                evidence = scoped
         # A threshold rule names the controlling provision; retrieval may rank it out.
         have = {a.id for a in evidence}
         for f in findings:
@@ -170,9 +184,9 @@ class Engine:
             block = "\n".join(f.sentence for f in findings)
             if all_negative:
                 # No quoted entitlement binds this employer; quoting it would mislead.
-                answer.answer = (block + "\n\nNext step: the federal law(s) above do not "
-                                 "cover you, but state law or your own handbook may still "
-                                 "give a right. Check both before deciding.")
+                answer.answer = (block + "\n\nNext step: the federal threshold(s) above are "
+                                 "not met, but another federal theory, state law, or your "
+                                 "own handbook may still apply. Check before deciding.")
                 answer.rule = ""
                 answer.citations = cov
                 answer.confidence = "high"
@@ -190,8 +204,8 @@ class Engine:
                     answer.rule = ""
                     answer.citations = cov
                     answer.escalate = answer.escalate or (
-                        "Coverage is confirmed. Ask about the specific duty (notice, "
-                        "certification, pay, reinstatement) for the operative rule.")
+                        "Coverage is confirmed. The operative duty for this question is "
+                        "not in the reviewed corpus yet, so I am not quoting one.")
         st.steps += 1
 
         if intent is not None:

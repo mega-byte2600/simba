@@ -20,5 +20,7 @@ jobs:
         run: python3 scripts/audit.py
       - name: Coverage report
         run: python3 -m bench.coverage
+      - name: Coverage rules vs bench threshold items
+        run: python3 -m bench.coverage_eval
       - name: Benchmark sanity (gold oracle must be perfect)
         run: python3 -m bench.run --provider gold_oracle

@@ -47,6 +47,9 @@ SYNONYMS = {
     "boss": {"employer", "supervisor"},
     "sick": {"serious", "health", "illness"},
     "layoff": {"layoff", "layoffs", "termination", "employment loss"},
+    "laying": {"layoff", "layoffs", "plant", "closing", "mass layoff"},
+    "layoffs": {"layoff", "plant", "closing", "mass layoff"},
+    "notice": {"notice", "notification", "notify"},
 }
 
 RULE_MARKERS = ("must", "may not", "may ", "is entitled", "are entitled", "requires",
