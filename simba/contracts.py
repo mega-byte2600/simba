@@ -66,6 +66,7 @@ class TurnState:
     classification: str = "unknown"      # rule | element | document | action | refuse
     plan: list[str] = field(default_factory=list)
     evidence_ids: list[str] = field(default_factory=list)
+    coverage: list = field(default_factory=list)   # deterministic coverage findings
     answer: Answer | None = None
     steps: int = 0
     halted: str | None = None            # budget | policy | no_authority

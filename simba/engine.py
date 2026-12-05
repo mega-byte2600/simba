@@ -15,6 +15,7 @@ from .llm import Composer, ExtractiveComposer
 from .policy import ActionPolicy
 from .retrieval import HybridRetriever
 from .verify import verify_answer
+import simba.coverage as coverage
 
 ACTION_WORDS = ("send", "terminate", "deny", "post", "publish", "update", "email",
                 "delete", "reject", "change the pay", "direct deposit", "forward")
@@ -130,6 +131,9 @@ class Engine:
             return st
         st.evidence_ids = [a.id for a in evidence]
 
+        findings = coverage.evaluate(question, facts, self.store, footprint, self.as_of)
+        st.coverage = findings
+
         draft = self.composer.compose(question, evidence, facts)
         answer = Answer(
             answer=draft.answer, rule=draft.rule,
@@ -137,6 +141,25 @@ class Engine:
             jurisdiction=footprint, confidence=draft.confidence,  # type: ignore[arg-type]
             authorities_as_of=self.as_of,
         )
+        if findings:
+            # A grounded threshold answer outranks a retrieved paragraph: say it first.
+            finding = findings[0]
+            cov = [c for f in findings if (c := f.as_citation()) is not None]
+            seen = {(c.cite, c.quote) for c in cov}
+            if finding.status == "not_covered":
+                # The entitlement does not apply to this employer; quoting it would mislead.
+                answer.answer = (finding.sentence + "\n\nNext step: this federal law does not "
+                                 "cover you, but state law or your own handbook may still give "
+                                 "a right. Check both before deciding.")
+                answer.rule = ""
+                answer.citations = cov
+                answer.confidence = "high"
+                answer.escalate = answer.escalate or (
+                    "Confirm state and local leave law for your footprint.")
+            else:
+                answer.answer = finding.sentence + "\n\n" + answer.answer
+                answer.citations = cov + [c for c in answer.citations
+                                          if (c.cite, c.quote) not in seen]
         st.steps += 1
 
         if intent is not None:

@@ -23,6 +23,7 @@ class Authority:
     effective_to: str | None = None
     source_url: str | None = None
     supersedes_id: str | None = None
+    retrieved_at: str | None = None   # when this copy was fetched (audit, not law date)
 
 
 def _in_window(a: Authority, as_of: str) -> bool:
@@ -52,8 +53,9 @@ class AuthorityStore:
         """Authorities applicable to a footprint on a date.
 
         Jurisdiction matching is prefix-based: footprint "US-CA" sees "US" and
-        "US-CA"; it never sees "US-NY". This is the hard filter that stops a
-        Nevada answer being generated from California text.
+        "US-CA"; it never sees "US-NY". A federal-only footprint ("US") sees
+        federal authority only. This is the hard filter that stops a Nevada
+        answer being generated from California text.
         """
         as_of = as_of or date.today().isoformat()
         out = []
@@ -62,7 +64,7 @@ class AuthorityStore:
                 continue
             if not _in_window(a, as_of):
                 continue
-            if any(a.jurisdiction == f or f.startswith(a.jurisdiction + "-") or
-                   a.jurisdiction.startswith(f + "-") for f in footprint):
+            if any(a.jurisdiction == f or f.startswith(a.jurisdiction + "-")
+                   for f in footprint):
                 out.append(a)
         return out

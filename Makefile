@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit verify
+.PHONY: bench test build clean audit verify corpus ask
 
 build:
 	python3 -m bench.build_items
@@ -6,6 +6,12 @@ build:
 test:
 	python3 -m unittest discover -s bench/tests -t . -v
 	python3 -m unittest discover -s tests -t . -v
+
+corpus:
+	python3 scripts/fetch_ecfr.py --defaults
+
+ask:
+	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'
 
 bench: build test
 	python3 -m bench.run --provider gold_oracle

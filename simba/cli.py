@@ -1,0 +1,189 @@
+"""Command-line surface for the Simba engine.
+
+    python3 -m simba ask "How long must someone work to be FMLA-eligible?" \
+        --state OH --employees 40
+    python3 -m simba ask "..." --json
+    python3 -m simba corpus
+
+Exit codes: 0 answered, 2 refused/halted by design, 3 no verified citation,
+1 bad input or missing corpus.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .authority import AuthorityStore
+from .corpus import load_authorities
+from .engine import Engine
+
+DEFAULT_CORPUS = Path("data/authorities/federal.jsonl")
+
+
+def _footprint(states: list[str]) -> list[str]:
+    out = ["US"]
+    for s in states:
+        s = s.strip().upper()
+        if not s:
+            continue
+        out.append(s if s.startswith("US-") else f"US-{s}")
+    return list(dict.fromkeys(out))
+
+
+def _facts(pairs: list[str], employees: int | None) -> dict:
+    facts: dict = {}
+    if employees is not None:
+        facts["employees"] = employees
+    for pair in pairs:
+        if "=" not in pair:
+            raise ValueError(f"--fact expects key=value, got {pair!r}")
+        key, value = pair.split("=", 1)
+        try:
+            facts[key.strip()] = int(value)
+        except ValueError:
+            low = value.strip().lower()
+            facts[key.strip()] = {"true": True, "false": False}.get(low, value.strip())
+    return facts
+
+
+def _print_answer(question: str, st, store: AuthorityStore) -> None:
+    ans = st.answer
+    assert ans is not None
+    print(f"QUESTION  {question}")
+    print(f"ROUTE     {st.classification}" + (f"  (halted: {st.halted})" if st.halted else ""))
+    print()
+    print(f"ANSWER    [{ans.confidence} confidence, authorities as of {ans.authorities_as_of}]")
+    for line in _wrap(ans.answer, indent=""):
+        print("  " + line)
+    if ans.rule and ans.rule != ans.answer:
+        print()
+        print("RULE")
+        for line in _wrap(ans.rule, indent=""):
+            print("  " + line)
+    print()
+    print("EVIDENCE")
+    if not ans.citations:
+        print("  none verified")
+    for c in ans.citations:
+        auth = store.get(c.authority_id or "")
+        print(f"  [{'verified' if c.verified else 'UNVERIFIED'}] {c.cite}")
+        if auth and auth.source_url:
+            print(f"           source: {auth.source_url}")
+        if c.quote:
+            for line in _wrap('"' + c.quote + '"', width=72, indent="           "):
+                print(line)
+    if ans.escalate:
+        print()
+        print("NEXT")
+        for line in _wrap(ans.escalate, indent=""):
+            print("  " + line)
+    if ans.assumptions:
+        print()
+        print("ASSUMPTIONS")
+        for a in ans.assumptions:
+            print("  - " + a)
+
+
+def _wrap(text: str, width: int = 76, indent: str = "  ") -> list[str]:
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    if cur:
+        lines.append(cur)
+    return [indent + line for line in lines]
+
+
+def _cmd_ask(args) -> int:
+    path = Path(args.corpus)
+    if not path.exists():
+        print(f"corpus not found: {path}\nGenerate it with: make corpus", file=sys.stderr)
+        return 1
+    try:
+        facts = _facts(args.fact, args.employees)
+    except ValueError as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    footprint = _footprint(args.state)
+    facts.setdefault("states", [f[3:] for f in footprint if f.startswith("US-")])
+
+    engine = Engine(AuthorityStore(load_authorities(path)), as_of=args.as_of)
+    st = engine.run(args.question, footprint, facts)
+
+    if args.json:
+        payload = {
+            "question": args.question,
+            "footprint": footprint,
+            "classification": st.classification,
+            "halted": st.halted,
+            "steps": st.steps,
+            "evidence_ids": st.evidence_ids,
+            "coverage": [f.to_dict() for f in st.coverage],
+            "answer": st.answer.to_dict() if st.answer else None,
+        }
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+    else:
+        _print_answer(args.question, st, engine.store)
+
+    if st.halted == "unverified":
+        return 3
+    if st.halted in {"policy", "out_of_scope", "no_authority"}:
+        return 2
+    return 0
+
+
+def _cmd_corpus(args) -> int:
+    path = Path(args.path)
+    if not path.exists():
+        print(f"corpus not found: {path}\nGenerate it with: make corpus", file=sys.stderr)
+        return 1
+    auths = load_authorities(path)
+    print(f"{path}: {len(auths)} authorities")
+    by_j: dict[str, int] = {}
+    by_t: dict[str, int] = {}
+    for a in auths:
+        by_j[a.jurisdiction] = by_j.get(a.jurisdiction, 0) + 1
+        by_t[a.authority_type] = by_t.get(a.authority_type, 0) + 1
+    print("  jurisdiction  " + ", ".join(f"{k}={v}" for k, v in sorted(by_j.items())))
+    print("  type          " + ", ".join(f"{k}={v}" for k, v in sorted(by_t.items())))
+    newest = max((a.retrieved_at or "" for a in auths), default="")
+    if newest:
+        print(f"  retrieved_at  newest {newest}")
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    p = argparse.ArgumentParser(prog="simba", description="Simba employment-law engine (CLI).")
+    sub = p.add_subparsers(dest="command", required=True)
+
+    ask = sub.add_parser("ask", help="ask one question and get a cited answer")
+    ask.add_argument("question")
+    ask.add_argument("--corpus", default=str(DEFAULT_CORPUS),
+                     help=f"authority corpus JSONL (default {DEFAULT_CORPUS})")
+    ask.add_argument("--state", action="append", default=[],
+                     help="work state, repeatable (CA or US-CA)")
+    ask.add_argument("--employees", type=int, default=None, help="headcount (1-500)")
+    ask.add_argument("--fact", action="append", default=[], metavar="KEY=VALUE",
+                     help="extra matter fact, repeatable")
+    ask.add_argument("--as-of", dest="as_of", default=None, help="YYYY-MM-DD (default today)")
+    ask.add_argument("--json", action="store_true", help="emit the answer contract as JSON")
+    ask.set_defaults(func=_cmd_ask)
+
+    corpus = sub.add_parser("corpus", help="summarize an authority corpus")
+    corpus.add_argument("path", nargs="?", default=str(DEFAULT_CORPUS))
+    corpus.set_defaults(func=_cmd_corpus)
+    return p
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = build_parser().parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
