@@ -5,6 +5,7 @@ build:
 
 test:
 	python3 -m unittest discover -s bench/tests -t . -v
+	python3 -m unittest discover -s tests -t . -v
 
 bench: build test
 	python3 -m bench.run --provider gold_oracle

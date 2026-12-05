@@ -1,0 +1,1182 @@
+[
+  {
+    "title": "LLM-Legal-Benchmarking",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.48671/hss.2026.ac18172057",
+    "venue": "Kollektionen Digitale Sammlungen (SLUB Dresden)",
+    "authors": [
+      "Simon Leisser"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "LexEval: A Comprehensive Chinese Legal Benchmark for Evaluating Large Language Models",
+    "year": 2024,
+    "cites": 142,
+    "doi": "https://doi.org/10.52202/079017-0790",
+    "venue": "neural information processing systems",
+    "authors": [
+      "Haitao Li",
+      "You Chen",
+      "Qingyao Ai"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "\u041c\u0415\u0416\u0414\u0423\u041d\u0410\u0420\u041e\u0414\u041d\u042b\u0419 \u041e\u041f\u042b\u0422 \u041f\u0420\u0415\u0414\u0423\u041f\u0420\u0415\u0416\u0414\u0415\u041d\u0418\u042f \u041f\u0420\u0415\u0421\u0422\u0423\u041f\u041d\u041e\u0421\u0422\u0418 \u041d\u0415\u0421\u041e\u0412\u0415\u0420\u0428\u0415\u041d\u041d\u041e\u041b\u0415\u0422\u041d\u0418\u0425: \u0421\u0420\u0410\u0412\u041d\u0418\u0422\u0415\u041b\u042c\u041d\u041e-\u041f\u0420\u0410\u0412\u041e\u0412\u042b\u0415 \u041e\u0420\u0418\u0415\u041d\u0422\u0418\u0420\u042b \u0414\u041b\u042f \u0420\u0415\u0421\u041f\u0423\u0411\u041b\u0418\u041a\u0418 \u041a\u0410\u0417\u0410\u0425\u0421\u0422\u0410\u041d",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.52445/bkeu.2026.82.3.010",
+    "venue": "\u0412\u0435\u0441\u0442\u043d\u0438\u043a \u041a\u0430\u0440\u0430\u0433\u0430\u043d\u0434\u0438\u043d\u0441\u043a\u043e\u0433\u043e \u044d\u043a\u043e\u043d\u043e\u043c\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0430",
+    "authors": [
+      "\u0416. \u0416\u041e\u041b\u0416\u0410\u041a\u0421\u042b\u041d\u041e\u0412"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "NELSR: A Nepali Legal Benchmark for Case-to-Statute Retrieval",
+    "year": 2026,
+    "cites": 1,
+    "doi": "https://doi.org/10.18653/2026.nllp-1.43",
+    "venue": "Natural Legal Language Processing Workshop (NLLP)",
+    "authors": [
+      "Anjan Parajuli",
+      "Darshan Kunwar"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "GOOD FAITH AS LEGAL BENCHMARK FOR THE ALLOCATION OF LOSSES BY MUTUAL COMPANY",
+    "year": 2024,
+    "cites": 1,
+    "doi": "https://doi.org/10.25123/vej.v10i2.8161",
+    "venue": "Veritas et Justitia",
+    "authors": [
+      "Danu Kristian Ira Widodo"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "Uma an\u00e1lise dos argumentos orais do Poder Executivo na audi\u00eancia p\u00fablica sobre o projeto de lei 7.735/2014: o caso do marco legal da Biodiversidade",
+    "year": 2025,
+    "cites": 0,
+    "doi": "https://doi.org/10.1590/2179-8966/2025/80097",
+    "venue": "Revista Direito e Pr\u00e1xis",
+    "authors": [
+      "Thiago Guedes Andrade Ezequiel",
+      "Marcos Vin\u00edcio Chein Feres"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "Leveraging RAG and Mistral 7B for Enhanced Performance on Legal Benchmarks",
+    "year": 2025,
+    "cites": 1,
+    "doi": "https://doi.org/10.1007/978-981-96-6297-5_30",
+    "venue": "Lecture notes in networks and systems",
+    "authors": [
+      "Rajiv Kumar"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "KPMG Law Swiss Legal Benchmarking Report 2023/24",
+    "year": 2024,
+    "cites": 0,
+    "doi": null,
+    "venue": "Alexandria (UniSG) (University of St.Gallen)",
+    "authors": [
+      "Bruno Mascello",
+      "Andreas Bong",
+      "Patrick Dornheim"
+    ],
+    "query": "\"legal benchmark\""
+  },
+  {
+    "title": "LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+    "year": 2023,
+    "cites": 710,
+    "doi": "https://doi.org/10.52202/075280-1915",
+    "venue": "neural information processing systems",
+    "authors": [
+      "Neel Guha",
+      "Julian Nyarko",
+      "Daniel E. Ho"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+    "year": 2023,
+    "cites": 382,
+    "doi": "https://doi.org/10.48550/arxiv.2308.11462",
+    "venue": "arXiv",
+    "authors": [
+      "Neel Guha",
+      "Julian Nyarko",
+      "Daniel E. Ho"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "Legalbench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+    "year": 2023,
+    "cites": 153,
+    "doi": "https://doi.org/10.2139/ssrn.4583531",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Neel Guha",
+      "Julian Nyarko",
+      "Daniel E. Ho"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "SyLeR: A Framework for Explicit Syllogistic Legal Reasoning in Large Language Models",
+    "year": 2025,
+    "cites": 40,
+    "doi": "https://doi.org/10.1145/3746252.3761120",
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "authors": [
+      "Kepu Zhang",
+      "Weijie Yu",
+      "Zhongxiang Sun"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "Dallma: Semi-structured legal reasoning and drafting with large language models",
+    "year": 2024,
+    "cites": 12,
+    "doi": null,
+    "venue": "Research Publications (Maastricht University)",
+    "authors": [
+      "Hannes Westermann"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "Consistency-Constrained Large Language Models for Reliable Legal Reasoning",
+    "year": 2025,
+    "cites": 0,
+    "doi": null,
+    "venue": "Journal of Computer Science and Software Applications",
+    "authors": [
+      "Lyrissa Barnett Lidsky"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "Assessing Large Language Models on Islamic Legal Reasoning: Evidence from Inheritance Law Evaluation",
+    "year": 2025,
+    "cites": 47,
+    "doi": "https://doi.org/10.18653/v1/2025.arabicnlp-main.20",
+    "venue": "Arabic Natural Language Processing Workshop (WANLP)",
+    "authors": [
+      "Abdessalam Bouchekif",
+      "Samer Rashwani",
+      "Heba Sbahi"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "Unilaw-R1: A Large Language Model for Legal Reasoning with Reinforcement Learning and Iterative Inference",
+    "year": 2025,
+    "cites": 29,
+    "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.915",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "authors": [
+      "Hua Cai",
+      "Shuang Zhao",
+      "Liang Zhang"
+    ],
+    "query": "\"legal reasoning\" large language models"
+  },
+  {
+    "title": "LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain",
+    "year": 2024,
+    "cites": 274,
+    "doi": "https://doi.org/10.48550/arxiv.2408.10343",
+    "venue": "arXiv",
+    "authors": [
+      "Nicholas Pipitone",
+      "Ghita Houir Alami"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "Enhancing the Precision and Interpretability of Retrieval-Augmented Generation (RAG) in Legal Technology: A Survey",
+    "year": 2025,
+    "cites": 153,
+    "doi": "https://doi.org/10.1109/access.2025.3550145",
+    "venue": "IEEE Access",
+    "authors": [
+      "Mahd Hindi",
+      "Linda Mohammed",
+      "Ommama Maaz"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "CBR-RAG: Case-Based Reasoning for Retrieval Augmented Generation in LLMs for Legal Question Answering",
+    "year": 2024,
+    "cites": 299,
+    "doi": "https://doi.org/10.1007/978-3-031-63646-2_29",
+    "venue": "Lecture notes in computer science",
+    "authors": [
+      "Nirmalie Wiratunga",
+      "Ramitha Abeyratne",
+      "Lasal Jayawardena"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "LRAGE: Legal Retrieval Augmented Generation Evaluation Tool",
+    "year": 2025,
+    "cites": 24,
+    "doi": "https://doi.org/10.48550/arxiv.2504.01840",
+    "venue": "arXiv",
+    "authors": [
+      "M Park",
+      "Hongseok Oh",
+      "Eunkyung Choi"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "Enhancing legal document building with Retrieval-Augmented Generation",
+    "year": 2025,
+    "cites": 23,
+    "doi": "https://doi.org/10.1016/j.clsr.2025.106229",
+    "venue": "Computer law & security review",
+    "authors": [
+      "Matteo Buffa",
+      "Alfio Ferrara",
+      "Sergio Picascia"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "Legal-DC: Benchmarking Retrieval-Augmented Generation for Legal Documents",
+    "year": 2026,
+    "cites": 4,
+    "doi": "https://doi.org/10.48550/arxiv.2603.11772",
+    "venue": "arXiv",
+    "authors": [
+      "Yaocong Li",
+      "Qiang Lan",
+      "Leihan Zhang"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "Application of Retrieval-Augmented Generation for Legal Documents",
+    "year": 2024,
+    "cites": 0,
+    "doi": null,
+    "venue": "Electronic Kyiv-Mohyla Academy Institutional Repository (National University of Kyiv-Mohyla Academy)",
+    "authors": [
+      "\u0410\u043d\u0442\u043e\u043d \u041c\u0430\u0440\u0438\u043d\u0438\u0447"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "LexRAG: Benchmarking Retrieval-Augmented Generation in Multi-Turn Legal Consultation Conversation",
+    "year": 2025,
+    "cites": 57,
+    "doi": "https://doi.org/10.1145/3726302.3730340",
+    "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "authors": [
+      "Haitao Li",
+      "Yifan Chen",
+      "Yiran Hu"
+    ],
+    "query": "\"retrieval augmented generation\" legal"
+  },
+  {
+    "title": "Contrastive Learning for Legal Judgment Prediction",
+    "year": 2023,
+    "cites": 103,
+    "doi": "https://doi.org/10.1145/3580489",
+    "venue": "ACM Transactions on Information Systems",
+    "authors": [
+      "Han Zhang",
+      "Zhicheng Dou",
+      "Yutao Zhu"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "Legal Judgment Prediction: A Survey of the State of the Art",
+    "year": 2022,
+    "cites": 91,
+    "doi": "https://doi.org/10.24963/ijcai.2022/765",
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "authors": [
+      "Yi Feng",
+      "Chuanyi Li",
+      "Vincent Ng"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "Legal Judgment Prediction via Event Extraction with Constraints",
+    "year": 2022,
+    "cites": 141,
+    "doi": "https://doi.org/10.18653/v1/2022.acl-long.48",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "authors": [
+      "Yi Feng",
+      "Chuanyi Li",
+      "Vincent Ng"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "Legal Judgment Prediction via Relational Learning",
+    "year": 2021,
+    "cites": 80,
+    "doi": "https://doi.org/10.1145/3404835.3462931",
+    "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "authors": [
+      "Dong Qian",
+      "Shuzi Niu"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "A Survey on Legal Judgment Prediction: Datasets, Metrics, Models and Challenges",
+    "year": 2023,
+    "cites": 221,
+    "doi": "https://doi.org/10.1109/access.2023.3317083",
+    "venue": "IEEE Access",
+    "authors": [
+      "Junyun Cui",
+      "Xiaoyu Shen",
+      "Shaochun Wen"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "Swiss-Judgment-Prediction: A Multilingual Legal Judgment Prediction Benchmark",
+    "year": 2021,
+    "cites": 170,
+    "doi": "https://doi.org/10.18653/v1/2021.nllp-1.3",
+    "venue": "Natural Legal Language Processing Workshop (NLLP)",
+    "authors": [
+      "Joel Niklaus",
+      "Ilias Chalkidis",
+      "Matthias Stuermer"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "NeurJudge: A Circumstance-aware Neural Framework for Legal Judgment Prediction",
+    "year": 2021,
+    "cites": 153,
+    "doi": "https://doi.org/10.1145/3404835.3462826",
+    "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "authors": [
+      "Linan Yue",
+      "Qi Liu",
+      "Binbin Jin"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "Precedent-Enhanced Legal Judgment Prediction with LLM and Domain-Model Collaboration",
+    "year": 2023,
+    "cites": 166,
+    "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.740",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "authors": [
+      "Yiquan Wu",
+      "Siying Zhou",
+      "Yifei Liu"
+    ],
+    "query": "\"legal judgment prediction\""
+  },
+  {
+    "title": "Employment Discrimination by Algorithm: Can Anyone Be Held Accountable?",
+    "year": 2022,
+    "cites": 17,
+    "doi": "https://doi.org/10.53637/xtqy4027",
+    "venue": "University of New South Wales law journal",
+    "authors": [
+      "Natalie Sheard"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "AI and Employment Discrimination: AIHR's Algorithmic Bias",
+    "year": 2025,
+    "cites": 1,
+    "doi": "https://doi.org/10.54254/2755-2721/2025.20842",
+    "venue": "Applied and Computational Engineering",
+    "authors": [
+      "Yuzhe Zhu"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "Study on the Regulation of Algorithmic Employment Discrimination in the Era of Digital Intelligence",
+    "year": 2026,
+    "cites": 1,
+    "doi": "https://doi.org/10.54691/jcts9y76",
+    "venue": "Scientific Journal Of Humanities and Social Sciences",
+    "authors": [
+      "Yuhong Ju"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "Diversity in the Digital Age: Cybervetting, Doxxing, and Employment Discrimination",
+    "year": 2022,
+    "cites": 0,
+    "doi": "https://doi.org/10.1108/978-1-64802-826-720251007",
+    "venue": "Emerald Group Publishing Limited eBooks",
+    "authors": [
+      "Arturia T. Melson-Silimon",
+      "Rebecca Harmata",
+      "Rose LeFevre-Levy"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "New Forms of Ethnic Employment Discrimination in the United States Based on Big Data Algorithms and the Supervisory Role of We-Media",
+    "year": 2025,
+    "cites": 0,
+    "doi": "https://doi.org/10.54691/napybf24",
+    "venue": "Frontiers in Humanities and Social Sciences",
+    "authors": [
+      "Yihan Chen",
+      "Xixia Yu"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "The Quest for Algorithmic Justice in the Workplace: The Equal Employment Opportunity Commission and Other Federal Responses to AI, Technology, and Enhanced Dangers of Employment Discrimination",
+    "year": 2025,
+    "cites": 8,
+    "doi": "https://doi.org/10.60095/qyir8109",
+    "venue": "Seton Hall Journal of Legislation and Public Policy",
+    "authors": [
+      "David Lopez"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "The Boundaries of Equality in the Workplace Application of Artificial Intelligence: Focusing on Employment Discrimination",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.54254/2753-7048/2027.39522",
+    "venue": "Lecture Notes in Education Psychology and Public Media",
+    "authors": [
+      "Yutong Wu"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "Algorithmic Monocultures in Hiring",
+    "year": 2026,
+    "cites": 18,
+    "doi": "https://doi.org/10.1145/3805689.3812400",
+    "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+    "authors": [
+      "Rishi Bommasani",
+      "Sarah Bana",
+      "Kathleen Creel"
+    ],
+    "query": "\"employment discrimination\" algorithm"
+  },
+  {
+    "title": "Algorithmic Bias as a Situated Practice: Auditing Signal Penalties in LLM Hiring Recommendations",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.17605/osf.io/fuq87",
+    "venue": null,
+    "authors": [
+      "Linfeng SHEN"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Auditing Work: Exploring the New York City algorithmic bias audit regime",
+    "year": 2024,
+    "cites": 112,
+    "doi": "https://doi.org/10.1145/3630106.3658959",
+    "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+    "authors": [
+      "Lara Groves",
+      "Jacob Metcalf",
+      "Alayna Kennedy"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Auditing Effects on Employment Hiring: Evidence from the New York City Algorithmic Bias Audit Law",
+    "year": 2025,
+    "cites": 2,
+    "doi": "https://doi.org/10.2139/ssrn.5703842",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Daniel Aobdia",
+      "Hao Ma",
+      "Shi\u2019ao Zhang"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Algorithmic Hiring Bias in Applicant Tracking Systems: Evidence from Resume Audit Studies",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.5281/zenodo.24271144",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Leon Howard"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Auditing the Audits: Lessons for Algorithmic Accountability from Local Law 144's Bias Audits",
+    "year": 2025,
+    "cites": 29,
+    "doi": "https://doi.org/10.1145/3715275.3732004",
+    "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+    "authors": [
+      "Marissa Kumar Gerchick",
+      "Ro Encarnaci\u00f3n",
+      "Cole Tanigawa-Lau"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Auditing Algorithmic Interviewers in Ghana: A CBEAT Framework Analysis of Voice-Based AI Hiring Bias and the Imperative for Emotional Data Governance",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.54660/ijaiet.2026.7.2.36-48",
+    "venue": "International Journal of Artificial Intelligence Engineering and Transformation",
+    "authors": [
+      "Oppong Stephen A",
+      "Acheampong William",
+      "Edwina Beverla"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Fairness Audit Playbook: A Four-Phase Operational Framework for Detecting and Diagnosing Algorithmic Bias",
+    "year": 2026,
+    "cites": 1,
+    "doi": "https://doi.org/10.5281/zenodo.19041275",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Hadi Noori"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Mitigating Algorithmic Bias in AI-Based Resume Screening Systems Using Anonymization and Fairness Auditing",
+    "year": 2025,
+    "cites": 0,
+    "doi": "https://doi.org/10.36227/techrxiv.176288180.07809430/v1",
+    "venue": "TechRxiv",
+    "authors": [
+      "Nishant Bansal"
+    ],
+    "query": "\"hiring\" algorithm bias audit"
+  },
+  {
+    "title": "Artificial Intelligence in Tactical Human Resource Management: A Systematic Literature Review",
+    "year": 2021,
+    "cites": 583,
+    "doi": "https://doi.org/10.1016/j.jjimei.2021.100047",
+    "venue": "International Journal of Information Management Data Insights",
+    "authors": [
+      "Alexis Megan Votto",
+      "Rohit Valecha",
+      "Peyman Najafirad"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "Artificial Intelligence and the Future of Human Resource Management",
+    "year": 2024,
+    "cites": 79,
+    "doi": "https://doi.org/10.1109/iscv60512.2024.10620146",
+    "venue": "International Conference on Intelligent Systems and Computer Vision (ISCV)",
+    "authors": [
+      "Adil Benabou",
+      "Fatima Touhami",
+      "Lamiae Demraoui"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "Artificial intelligence, robotics, advanced technologies and human resource management: a systematic review",
+    "year": 2021,
+    "cites": 1900,
+    "doi": "https://doi.org/10.1080/09585192.2020.1871398",
+    "venue": "The International Journal of Human Resource Management",
+    "authors": [
+      "Demetris Vrontis",
+      "Michael Christofi",
+      "Vijay Edward Pereira"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "HR Analytics and Artificial Intelligence-Transforming Human Resource Management",
+    "year": 2021,
+    "cites": 159,
+    "doi": "https://doi.org/10.1109/dasa53625.2021.9682325",
+    "venue": "International Conference on Decision Aid Sciences and Applications (DASA)",
+    "authors": [
+      "Meenal Arora",
+      "Anshika Prakash",
+      "Amit Mittal"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "Artificial Intelligence (AI) in Human Resource Management (HRM)",
+    "year": 2024,
+    "cites": 95,
+    "doi": "https://doi.org/10.1007/978-3-031-52811-8_2",
+    "venue": "Management and industrial engineering",
+    "authors": [
+      "Hafinas Halid",
+      "Kamalesh Ravesangar",
+      "Syaza Lyana Mahadzir"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "YAPAY ZEK\u00c2 TEKNOLOJ\u0130LER\u0130N\u0130N \u0130NSAN KAYNAKLARI Y\u00d6NET\u0130M\u0130NE ETK\u0130S\u0130: FIRSATLAR, ZORLUKLAR VE TEHD\u0130TLER",
+    "year": 2026,
+    "cites": 2,
+    "doi": "https://doi.org/10.17932/iau.iausbd.2021.021/iausbd_v18i1001",
+    "venue": "\u0130stanbul Ayd\u0131n \u00dcniversitesi Sosyal Bilimler Dergisi",
+    "authors": [
+      "Kemal Serbes"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "Artificial Intelligence in Human Resource Management",
+    "year": 2023,
+    "cites": 29,
+    "doi": "https://doi.org/10.57240/dujmbk04",
+    "venue": null,
+    "authors": [
+      "Mohammad Thoufiqul Islam",
+      "Mohammad Tamzid"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT",
+    "year": 2023,
+    "cites": 1532,
+    "doi": "https://doi.org/10.1111/1748-8583.12524",
+    "venue": "Human Resource Management Journal",
+    "authors": [
+      "Pawan S Budhwar",
+      "Soumyadeb Chowdhury",
+      "Geoffrey Wood"
+    ],
+    "query": "\"artificial intelligence\" \"human resource management\""
+  },
+  {
+    "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+    "year": 2024,
+    "cites": 964,
+    "doi": "https://doi.org/10.1093/jla/laae003",
+    "venue": "The Journal of Legal Analysis",
+    "authors": [
+      "Matthew Dahl",
+      "Varun Magesh",
+      "Mirac S\u00fczg\u00fcn"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "Legal Hallucinations and the Adoption of Artificial Intelligence in the Judiciary",
+    "year": 2025,
+    "cites": 15,
+    "doi": "https://doi.org/10.1016/j.procs.2025.03.158",
+    "venue": "Procedia Computer Science",
+    "authors": [
+      "Beli\u00f1a Annery Herrera-Tapias",
+      "Diego Hern\u00e1ndez Guzm\u00e1n"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "Who Checks the Citations? Benchmarking Legal Hallucination Detection",
+    "year": 2026,
+    "cites": 8,
+    "doi": "https://doi.org/10.48550/arxiv.2606.21155",
+    "venue": "arXiv",
+    "authors": [
+      "Patty Liu",
+      "Dominik Stammbach",
+      "Peter Henderson"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "Mitigating Legal Hallucinations via Symbolic Constraints and Analogical Precedents",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.18653/v1/2026.acl-long.633",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "authors": [
+      "Zixuan Huang",
+      "Yanxiang Ma",
+      "Luhan Wang"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "Mitigating Legal Hallucinations via Symbolic Constraints and Analogical Precedents",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.48448/18c8-q402",
+    "venue": "Underline Science Inc.",
+    "authors": [
+      "Association for Computational Linguistics 2026",
+      "Zixuan Huang",
+      "Yanxiang Ma"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "RAG Is Judgment: Why Grounding Does Not Solve the Legal Hallucination Problem",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.2139/ssrn.6945200",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "David Garsia"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "When Citations Mislead? A Claim-Level Benchmark for Legal Hallucination Detection",
+    "year": 2026,
+    "cites": 1,
+    "doi": "https://doi.org/10.48550/arxiv.2610.10971",
+    "venue": "arXiv",
+    "authors": [
+      "M. Mikail Demir",
+      "Muhammed Abdullah Canbaz"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "Legal Hallucinations in Arabic Legal NLP: An Empirical Study Toward a Diagnostic and Mitigation Framework",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.47852/bonviewjcllt620210837",
+    "venue": "Journal of Computational Law and Legal Technology",
+    "authors": [
+      "Hossam  Mostafa Fawzy"
+    ],
+    "query": "\"legal hallucination\""
+  },
+  {
+    "title": "On Verifiable Legal Reasoning: A Multi-Agent Framework with Formalized Knowledge Representations",
+    "year": 2025,
+    "cites": 39,
+    "doi": "https://doi.org/10.1145/3746252.3761057",
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "authors": [
+      "Albert Sadowski",
+      "Jaros\u0142aw A. Chudziak"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "Multi-Agent Legal Document Reasoning with Multimodal Evidence",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.71097/ijsat.v17.i2.10961",
+    "venue": "International Journal on Science and Technology",
+    "authors": [
+      "Varalakshmi Madda",
+      "vijitha Katroth",
+      "Imran Mohammed"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "LexAI: Multi-Agent Legal Reasoning Platform Using RAG",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.5281/zenodo.20302639",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Akarshana S",
+      "Benazir T A"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning",
+    "year": 2026,
+    "cites": 11,
+    "doi": "https://doi.org/10.18653/v1/2026.acl-long.1738",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "authors": [
+      "Zerui Chen",
+      "Qinggang Zhang",
+      "Zhiyi Xiang"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "A Hierarchical Multi-Agent Judicial Reasoning Framework for Legal Judgment Prediction",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.1109/iccste71669.2026.11778318",
+    "venue": "International Conference on Computer Science, Technology and Engineering (ICCSTE)",
+    "authors": [
+      "Ruixin Guo",
+      "Yushen Guo",
+      "Hongjun Zheng"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "Can Large Language Models Grasp Legal Theories? Enhance Legal Reasoning with Insights from Multi-Agent Collaboration",
+    "year": 2024,
+    "cites": 34,
+    "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.445",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+    "authors": [
+      "Weikang Yuan",
+      "Junjie Cao",
+      "Zhuoren Jiang"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning",
+    "year": 2026,
+    "cites": 4,
+    "doi": "https://doi.org/10.48550/arxiv.2605.28120",
+    "venue": "arXiv",
+    "authors": [
+      "Zerui Chen",
+      "Qinggang Zhang",
+      "Zhiyi Xiang"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning",
+    "year": 2026,
+    "cites": 4,
+    "doi": "https://doi.org/10.2139/ssrn.6824558",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Zerui Chen",
+      "Q.X. Zhang",
+      "Zhiyi Xiang"
+    ],
+    "query": "\"multi-agent\" legal reasoning"
+  },
+  {
+    "title": "Automating construction contract review using knowledge graph-enhanced large language models",
+    "year": 2025,
+    "cites": 94,
+    "doi": "https://doi.org/10.1016/j.autcon.2025.106179",
+    "venue": "Automation in Construction",
+    "authors": [
+      "Chunmo Zheng",
+      "Saika Wong",
+      "Xing Su"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Large Language Models for Legal and Contract Review in Transactions",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.5281/zenodo.24386630",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "CK Adya"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Development of an Automated Construction Contract Review Framework Using Large Language Model and Domain Knowledge",
+    "year": 2025,
+    "cites": 31,
+    "doi": "https://doi.org/10.3390/buildings15060923",
+    "venue": "Buildings",
+    "authors": [
+      "Eu Wang Kim",
+      "Yeon Ju Shin",
+      "Kyong Ju Kim"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Research on an Intelligent Trust Contract Review Framework Based on Large Language Models and Neural Symbolic Reasoning",
+    "year": 2026,
+    "cites": 0,
+    "doi": null,
+    "venue": "CPS Digital Library - Series of Conferences",
+    "authors": [
+      "Haoyang Fan"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Better Call GPT, Comparing Large Language Models Against Lawyers",
+    "year": 2024,
+    "cites": 108,
+    "doi": "https://doi.org/10.48550/arxiv.2401.16212",
+    "venue": "arXiv",
+    "authors": [
+      "Lauren Martin",
+      "Nick Whitehouse",
+      "Stephanie Yiu"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Metadata Extraction Leveraging Large Language Models",
+    "year": 2025,
+    "cites": 7,
+    "doi": "https://doi.org/10.48550/arxiv.2510.19334",
+    "venue": "arXiv",
+    "authors": [
+      "Cuize Han",
+      "Sesh Jalagam"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "The unreasonable effectiveness of large language models in zero-shot semantic annotation of legal texts",
+    "year": 2023,
+    "cites": 138,
+    "doi": "https://doi.org/10.3389/frai.2023.1279794",
+    "venue": "Frontiers in Artificial Intelligence",
+    "authors": [
+      "Jarom\u00edr \u0160avelka",
+      "Kevin D. Ashley"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Legal Text Analysis Using Large Language Models",
+    "year": 2024,
+    "cites": 5,
+    "doi": "https://doi.org/10.1007/978-3-031-70242-6_25",
+    "venue": "Lecture notes in computer science",
+    "authors": [
+      "Yasir Arfat",
+      "Marco Colella",
+      "Enrico Marello"
+    ],
+    "query": "\"contract review\" large language model"
+  },
+  {
+    "title": "Towards Automated Regulatory Compliance Verification in Financial Auditing with Large Language Models",
+    "year": 2023,
+    "cites": 70,
+    "doi": "https://doi.org/10.1109/bigdata59044.2023.10386518",
+    "venue": "IEEE International Conference on Big Data (BigData)",
+    "authors": [
+      "Armin Berger",
+      "Lars Hillebrand",
+      "David Leonhard"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "From COBIT to ISO 42001: Evaluating cybersecurity frameworks for opportunities, risks, and regulatory compliance in commercializing large language models",
+    "year": 2024,
+    "cites": 219,
+    "doi": "https://doi.org/10.1016/j.cose.2024.103964",
+    "venue": "Computers & Security",
+    "authors": [
+      "Timothy R. McIntosh",
+      "Teo Su\u0161njak",
+      "Tong Liu"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "Comparative Evaluation of Large Language Models for Regulatory Compliance Interpretation in Hydrogen Manufacturing",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.1016/j.procir.2026.03.307",
+    "venue": "Procedia CIRP",
+    "authors": [
+      "Seval Eroglu Tanay",
+      "John Patsavellas",
+      "Konstantinos Salonitis"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "AI Governance Framework for Large Language Models in Healthcare: Ensuring Trust, Privacy, Security and Regulatory Compliance",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.2139/ssrn.7009698",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Mudassir Ali Mohammed",
+      "Yohannes Tadesse"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "A Petri Net-Based Framework for Automated Regulatory Compliance in Autonomous Systems Using Large Language Models",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.1109/codit70676.2026.11630744",
+    "venue": "International Conference on Control, Decision and Information Technologies (CoDIT)",
+    "authors": [
+      "Aziz Amari"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "Automated Regulatory Compliance and Readability Assessment of Clinical Informed Consent Documents Using Local Large Language Models",
+    "year": 2026,
+    "cites": 0,
+    "doi": null,
+    "venue": "Dip\u00f2sit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+    "authors": [
+      "Ana Valentina Hern\u00e1ndez Castilla"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "Large Language Models in Healthcare and Medical Applications: A Review",
+    "year": 2025,
+    "cites": 374,
+    "doi": "https://doi.org/10.3390/bioengineering12060631",
+    "venue": "Bioengineering",
+    "authors": [
+      "Subhankar Maity",
+      "Manob Jyoti Saikia"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "Behavioural Divergence of Large Language Models in Regulatory Compliance Tasks: A Case Study of UK Intellectual Property Office Patent Filing",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.2139/ssrn.6557404",
+    "venue": "SSRN Electronic Journal",
+    "authors": [
+      "Alexandr Pavlenko"
+    ],
+    "query": "\"regulatory compliance\" large language model"
+  },
+  {
+    "title": "Chinese Labor Law Large Language Model Benchmark",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.48550/arxiv.2601.09972",
+    "venue": "arXiv",
+    "authors": [
+      "Zixun Lan",
+      "Maochun Xu",
+      "Yifan Ren"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "\"Labor Law Bench\"",
+    "year": 2025,
+    "cites": 0,
+    "doi": "https://doi.org/10.21227/jc8k-yt12",
+    "venue": "IEEE DataPort",
+    "authors": [
+      "Fei Ma"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "Can AI Build a Legal Staff Schedule? Labor-Law Compliance of Nine Language Models on Small-Business Weekly Scheduling",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.5281/zenodo.23909613",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "BriAnna Pischke"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "A Corpus-Based Approach to Developing Processing Algorithms for an Uzbek Labor Law Chatbot System",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.1109/usbereit70063.2026.11580420",
+    "venue": "Ural Symposium on Biomedical Engineering, Radioelectronics and Information Technology (USBEREIT)",
+    "authors": [
+      "Khamroeva Shahlo Mirdjonovna",
+      "Umarova Nozimakhon Kobil Kizi",
+      "Abuzalova Mehriniso Kadirovna"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "Intelligent Legal Query System for Mexican Labor Law Based on Retrieval-Augmented Generation (RAG)",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.1007/978-3-032-17930-2_13",
+    "venue": "Lecture notes in computer science",
+    "authors": [
+      "Germ\u00e1n Ulises Estrada Alquicira",
+      "Jos\u00e9 Ismael Ojeda Campa\u00f1a",
+      "Alberto Ochoa Zezzatti"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "Utilizing AI and Industrial Engineering Tools in Legal Systems: A Case Study on Oman\u2019s Labor Law",
+    "year": 2024,
+    "cites": 0,
+    "doi": "https://doi.org/10.46254/gc02.20240037",
+    "venue": "International Conference on Industrial Engineering and Operations Management (IEOM)",
+    "authors": [
+      "Mahmood Al Kindi"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "CLTBench: A multiple-choice question dataset on Brazilian labor law (CLT) from official examinations",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.5281/zenodo.23084597",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Caio Davi Pereira da Silva Cord\u00e3o",
+      "Jo\u00e9liton J\u00fanior",
+      "Ailton J\u00fanior"
+    ],
+    "query": "\"labor law\" language model"
+  },
+  {
+    "title": "An Empirical Evaluation of Open-Source LLMs for Philippine Labor Law Question Answering Using Retrieval-Augmented Generation",
+    "year": 2026,
+    "cites": 0,
+    "doi": "https://doi.org/10.1109/cspa68262.2026.11517829",
+    "venue": "IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+    "authors": [
+      "Cedric Isaiah D. Bautista",
+      "Alisandro N. Domingo",
+      "John Paul Benedict R. Monteon"
+    ],
+    "query": "\"labor law\" language model"
+  }
+]

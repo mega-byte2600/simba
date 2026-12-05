@@ -1,0 +1,3296 @@
+[
+  {
+    "description": "ClearClause: A Legal AI Assistant using Google Gemini API for QnA, summaries, translations, and semantic search across your legal documents.",
+    "forksCount": 5,
+    "fullName": "sanketjadhav09/ClearClause-Legal-AI-Assistant",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-06-06T01:55:17Z",
+    "stargazersCount": 10,
+    "updatedAt": "2026-09-30T15:15:02Z",
+    "url": "https://github.com/sanketjadhav09/ClearClause-Legal-AI-Assistant"
+  },
+  {
+    "description": "Open Source Legal AI assistant for MS Word as Plugin - contract review, playbooks, drafting, and legal research task-pane add-in.",
+    "forksCount": 21,
+    "fullName": "Vaquill-AI/ms-word-addin",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2026-10-01T12:47:17Z",
+    "stargazersCount": 83,
+    "updatedAt": "2026-12-04T02:15:25Z",
+    "url": "https://github.com/Vaquill-AI/ms-word-addin"
+  },
+  {
+    "description": "A free open source RAG based legal AI assistant.",
+    "forksCount": 5,
+    "fullName": "niyam-sahaai/niyam-sahaai",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2024-10-10T17:19:53Z",
+    "stargazersCount": 17,
+    "updatedAt": "2026-11-07T15:17:50Z",
+    "url": "https://github.com/niyam-sahaai/niyam-sahaai"
+  },
+  {
+    "description": "\u4e00\u4e2a\u57fa\u4e8e Claude AI \u7684\u667a\u80fd\u6cd5\u5f8b\u6848\u4f8b\u5206\u6790\u7cfb\u7edf\uff0c\u63d0\u4f9b\u53cc\u89c6\u89d2\u89e3\u8bfb\uff08\u4e13\u4e1a\u7248 + \u666e\u901a\u4eba\u7248\uff09+RAG\uff0c\u8ba9\u6cd5\u5f8b\u5224\u51b3\u4e66\u4eba\u4eba\u90fd\u80fd\u770b\u61c2\u3002",
+    "forksCount": 2,
+    "fullName": "hacker4257/legal-ai-assistant",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-02-09T14:32:20Z",
+    "stargazersCount": 22,
+    "updatedAt": "2026-06-27T06:35:31Z",
+    "url": "https://github.com/hacker4257/legal-ai-assistant"
+  },
+  {
+    "description": "An open source legal AI assistant ",
+    "forksCount": 4,
+    "fullName": "jalalhaider550/Law-OSS",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-06-23T20:55:02Z",
+    "stargazersCount": 10,
+    "updatedAt": "2026-09-14T13:09:31Z",
+    "url": "https://github.com/jalalhaider550/Law-OSS"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "sau163/Indian-Legal-AI-Assistant",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-10-06T17:43:11Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-05-21T07:10:19Z",
+    "url": "https://github.com/sau163/Indian-Legal-AI-Assistant"
+  },
+  {
+    "description": "legal Ai assistant",
+    "forksCount": 3,
+    "fullName": "tarunpokhariya2007-svg/legal-ai",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-10-30T18:05:42Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-10-30T18:05:47Z",
+    "url": "https://github.com/tarunpokhariya2007-svg/legal-ai"
+  },
+  {
+    "description": "",
+    "forksCount": 4,
+    "fullName": "fuseai-fellowship/MyPocketLawyer-AI-Powered-Legal-Aid-Assistant",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-11-27T06:59:34Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-01-12T07:55:37Z",
+    "url": "https://github.com/fuseai-fellowship/MyPocketLawyer-AI-Powered-Legal-Aid-Assistant"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "samvaadi/legalAI-assistant",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-18T11:24:10Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-04-17T21:10:27Z",
+    "url": "https://github.com/samvaadi/legalAI-assistant"
+  },
+  {
+    "description": "hackathon project legal ai assistant",
+    "forksCount": 3,
+    "fullName": "markharsh7/studio",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-03-22T17:59:18Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-03-22T17:59:22Z",
+    "url": "https://github.com/markharsh7/studio"
+  },
+  {
+    "description": "cLawyer is a local-first legal AI assistant for law firms with matter isolation, citation discipline, and max-lockdown hardening",
+    "forksCount": 3,
+    "fullName": "lawyered0/cLawyer",
+    "isArchived": false,
+    "language": "Rust",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2026-03-08T17:13:48Z",
+    "stargazersCount": 20,
+    "updatedAt": "2026-11-28T05:11:25Z",
+    "url": "https://github.com/lawyered0/cLawyer"
+  },
+  {
+    "description": "An AI-powered chatbot to assist users in legal queries and document processing, with user-tiered access and secure verification.",
+    "forksCount": 0,
+    "fullName": "Tejasglitch/JasperAI_legalAI_assistant_-A-",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-04-13T16:58:22Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-02-08T07:41:51Z",
+    "url": "https://github.com/Tejasglitch/JasperAI_legalAI_assistant_-A-"
+  },
+  {
+    "description": "\u6cd5\u5f8b\u5075\u63a2 Dr.Legal \u7684\u53f0\u7063\u6cd5\u5f8b MCP \u4f3a\u670d\u5668\u8207 CLI\uff1a\u6aa2\u7d22 2,289 \u842c\u7b46\u88c1\u5224\u66f8\u3001\u73fe\u884c\u6cd5\u689d\u3001\u884c\u653f\u51fd\u91cb\u53ca\u52de\u52d5\u88c1\u6c7a\uff0c\u652f\u63f4\u5168\u6587\u8abf\u95b1\u3001\u5be9\u7d1a\u95dc\u806f\u8207\u5f15\u7528\u67e5\u6838\u3002\u53ef\u9023\u63a5 Claude\u3001ChatGPT\u3001Gemini CLI\u3001Codex \u7b49 AI \u5de5\u5177\uff1b\u514d\u8cbb\u4f7f\u7528\uff0c\u9700\u767b\u5165\u5e33\u865f\u3002Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
+    "forksCount": 50,
+    "fullName": "aa0101181514/tw-legal-rag",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-12-05T00:44:32Z",
+    "stargazersCount": 387,
+    "updatedAt": "2026-12-05T00:44:42Z",
+    "url": "https://github.com/aa0101181514/tw-legal-rag"
+  },
+  {
+    "description": "Create a knowledge graph out of unstructed legal text - use said knowledge graph in a graph augmented retrieval augmented generation pipeline",
+    "forksCount": 12,
+    "fullName": "TilmanLudewigtHaufe/GraphAugmented-Legal-RAG",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-09-22T12:25:46Z",
+    "stargazersCount": 84,
+    "updatedAt": "2026-11-20T19:09:07Z",
+    "url": "https://github.com/TilmanLudewigtHaufe/GraphAugmented-Legal-RAG"
+  },
+  {
+    "description": "CaseCite is an open-source, self-hosted legal RAG caselaw research & document analysis platform.",
+    "forksCount": 32,
+    "fullName": "thomasunise/casecite",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2026-11-05T02:31:35Z",
+    "stargazersCount": 353,
+    "updatedAt": "2026-12-04T22:48:40Z",
+    "url": "https://github.com/thomasunise/casecite"
+  },
+  {
+    "description": "\u9762\u5411\u4e2d\u56fd\u6cd5\u5f8b\u9886\u57df\u7684\u8f7b\u91cf\u5316\u672c\u5730 RAG \u7cfb\u7edf\uff0c\u57fa\u4e8e LangChain\u3001Qwen3\u3001BGE-M3 \u4e0e ChromaDB\uff0c\u652f\u6301\u53ef\u63d2\u62d4\u68c0\u7d22\u3001\u91cd\u6392\u4e0e\u751f\u6210\u7b56\u7565",
+    "forksCount": 5,
+    "fullName": "Teeeeen/legal_rag",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-27T08:55:38Z",
+    "stargazersCount": 40,
+    "updatedAt": "2026-12-04T07:53:46Z",
+    "url": "https://github.com/Teeeeen/legal_rag"
+  },
+  {
+    "description": "A FastAPI-based Retrieval-Augmented Generation (RAG) system for legal document analysis, powered by Pinecone, LangChain, and Llama 3.3",
+    "forksCount": 4,
+    "fullName": "arulkumarann/legalRAG",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2025-04-08T08:18:57Z",
+    "stargazersCount": 14,
+    "updatedAt": "2026-09-02T02:23:52Z",
+    "url": "https://github.com/arulkumarann/legalRAG"
+  },
+  {
+    "description": "",
+    "forksCount": 7,
+    "fullName": "rgu-iit-bt/cbr-for-legal-rag",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-02-20T14:52:13Z",
+    "stargazersCount": 21,
+    "updatedAt": "2026-07-31T05:34:02Z",
+    "url": "https://github.com/rgu-iit-bt/cbr-for-legal-rag"
+  },
+  {
+    "description": "A RAG-based (Retrieval-Augmented Generation) pipeline designed to streamline legal processes.",
+    "forksCount": 4,
+    "fullName": "Irwindeep/LegalRAG",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-11-26T08:38:24Z",
+    "stargazersCount": 3,
+    "updatedAt": "2025-10-08T13:30:41Z",
+    "url": "https://github.com/Irwindeep/LegalRAG"
+  },
+  {
+    "description": "LegalRAG \u662f\u4e00\u6b3e\u57fa\u4e8e RAG\uff08\u68c0\u7d22\u589e\u5f3a\u751f\u6210\uff09\u6280\u672f\u7684\u6cd5\u5f8b\u9886\u57df\u667a\u80fd\u54a8\u8be2\u52a9\u624b\uff0c\u4e13\u6ce8\u4e8e\u4e3a\u6c11\u4e8b\u7ea0\u7eb7\u3001\u5408\u540c\u5ba1\u67e5\u3001\u52b3\u52a8\u6743\u76ca\u7b49\u65e5\u5e38\u6cd5\u5f8b\u8bae\u9898\u63d0\u4f9b\u51c6\u786e\u3001\u53ef\u9760\u7684\u77e5\u8bc6\u652f\u6301\u3002\u9879\u76ee\u901a\u8fc7\u722c\u53d6\u6743\u5a01\u6cd5\u5f8b\u7f51\u7ad9\u6784\u5efa\u5411\u91cf\u5316\u77e5\u8bc6\u5e93\uff0c\u7ed3\u5408\u6d41\u5f0f\u5bf9\u8bdd\u4e0e\u6cd5\u5f8b\u6761\u6587\u7cbe\u51c6\u5f15\u7528\uff0c\u4e3a\u7528\u6237\u63d0\u4f9b\u4e13\u4e1a\u3001\u5b89\u5fc3\u7684\u6cd5\u5f8b\u54a8\u8be2\u4f53\u9a8c",
+    "forksCount": 3,
+    "fullName": "lhlhlhlhl/legal_rag",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-01-05T07:28:13Z",
+    "stargazersCount": 10,
+    "updatedAt": "2026-11-06T15:52:20Z",
+    "url": "https://github.com/lhlhlhlhl/legal_rag"
+  },
+  {
+    "description": "IAttorney is an intelligent legal assistant built using Flask, LangChain, FAISS, OpenAI, and a RAG (Retrieval-Augmented Generation) pipeline.",
+    "forksCount": 2,
+    "fullName": "gaeldatascience/iattorney-french-legal-rag",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2025-08-06T21:14:46Z",
+    "stargazersCount": 21,
+    "updatedAt": "2026-08-02T04:01:28Z",
+    "url": "https://github.com/gaeldatascience/iattorney-french-legal-rag"
+  },
+  {
+    "description": "",
+    "forksCount": 3,
+    "fullName": "Kareamahmed/arabic-legal-rag",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-10-14T12:47:55Z",
+    "stargazersCount": 6,
+    "updatedAt": "2026-10-25T03:45:11Z",
+    "url": "https://github.com/Kareamahmed/arabic-legal-rag"
+  },
+  {
+    "description": "Open-source prototype for deterministic, evidence-grounded screening under the EU AI Act, GDPR, and EU Data Act, with bilingual workflows, versioned rules, and traceable legal evidence.",
+    "forksCount": 1,
+    "fullName": "miles2005-web/eu-ai-act-legal-rag-prototype",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-08-02T06:20:31Z",
+    "stargazersCount": 33,
+    "updatedAt": "2026-08-02T06:20:48Z",
+    "url": "https://github.com/miles2005-web/eu-ai-act-legal-rag-prototype"
+  },
+  {
+    "description": "Legal-RAG \u2014 A law-grounded, graph-aware retrieval-augmented generation system, featuring statute-centric hybrid retrieval, task-aware routing, and LLM  provider-agnostic generation.",
+    "forksCount": 1,
+    "fullName": "Fan-Luo/Legal-RAG",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-02-16T11:53:01Z",
+    "stargazersCount": 14,
+    "updatedAt": "2026-11-28T12:46:32Z",
+    "url": "https://github.com/Fan-Luo/Legal-RAG"
+  },
+  {
+    "description": "Large Language Models (LLMs) and Generative Pre-trained Transformers (GPTs) for Legal",
+    "forksCount": 7,
+    "fullName": "Liquid-Legal-Institute/Legal-LLMs-GPTs",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "cc-by-sa-4.0",
+      "name": "Creative Commons Attribution Share Alike 4.0 International",
+      "url": "https://api.github.com/licenses/cc-by-sa-4.0"
+    },
+    "pushedAt": "2023-04-13T07:40:45Z",
+    "stargazersCount": 102,
+    "updatedAt": "2026-10-25T20:28:50Z",
+    "url": "https://github.com/Liquid-Legal-Institute/Legal-LLMs-GPTs"
+  },
+  {
+    "description": "Legal LLM Evaluation Framework",
+    "forksCount": 2,
+    "fullName": "Legalcomplex/S3-Framework",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-09-02T05:18:23Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-09-02T05:18:29Z",
+    "url": "https://github.com/Legalcomplex/S3-Framework"
+  },
+  {
+    "description": "LegalLLM: A Multi-Task Large Language Model for US Legal Analytics.",
+    "forksCount": 3,
+    "fullName": "anthonysandesh/LegalLLM",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-12-18T03:43:13Z",
+    "stargazersCount": 1,
+    "updatedAt": "2025-04-11T17:02:44Z",
+    "url": "https://github.com/anthonysandesh/LegalLLM"
+  },
+  {
+    "description": "This project is an AI-powered Legal Assistant designed to help with Business and Corporate Law in Sri Lanka. ",
+    "forksCount": 3,
+    "fullName": "Saza-dev/Legal-LLM-for-Business-Corporate-Law",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-08-26T17:25:50Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-11-18T23:16:33Z",
+    "url": "https://github.com/Saza-dev/Legal-LLM-for-Business-Corporate-Law"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "OpenNyAI/aalap_legal_llm",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2024-02-06T06:29:46Z",
+    "stargazersCount": 19,
+    "updatedAt": "2026-09-24T19:24:08Z",
+    "url": "https://github.com/OpenNyAI/aalap_legal_llm"
+  },
+  {
+    "description": "Legal LLM assistant for EU Artificial Intelligence laws",
+    "forksCount": 4,
+    "fullName": "makov3c/legal-AI",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2024-10-31T14:41:58Z",
+    "stargazersCount": 2,
+    "updatedAt": "2025-06-03T09:42:38Z",
+    "url": "https://github.com/makov3c/legal-AI"
+  },
+  {
+    "description": "Law-optimized, multi-agent WikiLLM setup for Obsidian + Zotero (German/English)",
+    "forksCount": 0,
+    "fullName": "markusoermann/LegalLLMWiki",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-11-23T19:50:02Z",
+    "stargazersCount": 5,
+    "updatedAt": "2026-10-30T17:12:30Z",
+    "url": "https://github.com/markusoermann/LegalLLMWiki"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "Hetan07/LegalLLM-Heathens",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-04-19T10:26:14Z",
+    "stargazersCount": 1,
+    "updatedAt": "2025-10-03T04:10:10Z",
+    "url": "https://github.com/Hetan07/LegalLLM-Heathens"
+  },
+  {
+    "description": "RAG\u6cd5\u5f8b\u5927\u6a21\u578b\u9879\u76ee",
+    "forksCount": 1,
+    "fullName": "Pdx247/Legal_LLM",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-02-27T14:35:46Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-06-27T06:25:49Z",
+    "url": "https://github.com/Pdx247/Legal_LLM"
+  },
+  {
+    "description": "LegaleseLLM is one of the worlds first lang-chain based legal document lookups powered by freetext.",
+    "forksCount": 0,
+    "fullName": "vishal-parameswaran/LegaleseLLM",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2023-05-30T05:52:23Z",
+    "stargazersCount": 4,
+    "updatedAt": "2024-04-14T00:43:41Z",
+    "url": "https://github.com/vishal-parameswaran/LegaleseLLM"
+  },
+  {
+    "description": "LLM for Legal advisory",
+    "forksCount": 0,
+    "fullName": "wabbajack1/LegalLLM",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2024-01-29T18:55:07Z",
+    "stargazersCount": 4,
+    "updatedAt": "2025-01-28T09:28:39Z",
+    "url": "https://github.com/wabbajack1/LegalLLM"
+  },
+  {
+    "description": "Develop a Romanian legal domain Large Language Model (LLM) using pre-trained model and fine-tuning on legal texts. The fine-tuned model is available on Hugging Face.",
+    "forksCount": 0,
+    "fullName": "DianaDorobantu/legal-llm",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-01-19T14:47:32Z",
+    "stargazersCount": 6,
+    "updatedAt": "2026-11-05T15:45:03Z",
+    "url": "https://github.com/DianaDorobantu/legal-llm"
+  },
+  {
+    "description": "An LLM-powered tool using LangChain for extracting contract terms and analyzing task compliance.",
+    "forksCount": 0,
+    "fullName": "Iddo77/ContractAnalysisLLM",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-09-16T09:54:56Z",
+    "stargazersCount": 1,
+    "updatedAt": "2024-09-19T02:07:04Z",
+    "url": "https://github.com/Iddo77/ContractAnalysisLLM"
+  },
+  {
+    "description": "AI-powered contract analysis system using Large Language Models for clause extraction, summarization, and risk identification.",
+    "forksCount": 0,
+    "fullName": "sushmitanaganur/contract_analysis_llm",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-08-19T10:32:16Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-08-19T10:34:52Z",
+    "url": "https://github.com/sushmitanaganur/contract_analysis_llm"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "Runguine/Contract_analysis_llm",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-03-04T03:58:28Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-03-04T03:58:31Z",
+    "url": "https://github.com/Runguine/Contract_analysis_llm"
+  },
+  {
+    "description": "AI-powered procurement contract analysis: LLM clause extraction, compliance gap detection, and RAG Q&A over CUAD contracts",
+    "forksCount": 0,
+    "fullName": "victorgvc-hes/ai-procurement-contract-intelligence",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-06-07T21:19:19Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-06-07T21:19:23Z",
+    "url": "https://github.com/victorgvc-hes/ai-procurement-contract-intelligence"
+  },
+  {
+    "description": "\u722c\u53d6\u88c1\u5224\u6587\u4e66\u7f51\u4e0a\u7684\u6587\u4e66\u5e76\u8fdb\u884c\u7279\u5f81\u5206\u6790\u548c\u7f6a\u540d\u9884\u6d4b",
+    "forksCount": 6,
+    "fullName": "SeaEagleI/legal_document_analysis",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2022-07-02T11:55:00Z",
+    "stargazersCount": 33,
+    "updatedAt": "2026-07-02T14:05:45Z",
+    "url": "https://github.com/SeaEagleI/legal_document_analysis"
+  },
+  {
+    "description": "A comprehensive legal document analysis platform that combines AI-powered document processing, chatbot assistance, and user-friendly interfaces.",
+    "forksCount": 63,
+    "fullName": "AnuranjanJain/LegalEase",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-08-28T14:18:49Z",
+    "stargazersCount": 15,
+    "updatedAt": "2026-09-14T02:55:03Z",
+    "url": "https://github.com/AnuranjanJain/LegalEase"
+  },
+  {
+    "description": "",
+    "forksCount": 6,
+    "fullName": "Ilampoornan/LegalDocumentAnalysisSystem",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-05-21T00:25:47Z",
+    "stargazersCount": 1,
+    "updatedAt": "2025-08-26T15:21:24Z",
+    "url": "https://github.com/Ilampoornan/LegalDocumentAnalysisSystem"
+  },
+  {
+    "description": "AI-Powered Chatbot for Financial Legal Document Analysis",
+    "forksCount": 0,
+    "fullName": "Ali-Marandi/FinLegal-Chat",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-26T04:39:19Z",
+    "stargazersCount": 107,
+    "updatedAt": "2026-08-26T04:41:19Z",
+    "url": "https://github.com/Ali-Marandi/FinLegal-Chat"
+  },
+  {
+    "description": "Legal document analysis using BERT and FlanT5",
+    "forksCount": 1,
+    "fullName": "shresthasingh1501/legal_document_analysis",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-08-21T16:35:41Z",
+    "stargazersCount": 16,
+    "updatedAt": "2025-12-27T08:19:02Z",
+    "url": "https://github.com/shresthasingh1501/legal_document_analysis"
+  },
+  {
+    "description": "The Automated Legal Document Analysis Platform is a powerful web application that automates the laborious process of analyzing legal documents. By leveraging cutting-edge technologies such as Next.js, NLP, and machine learning models, our platform extracts relevant information and identifies potential risks from legal documents.",
+    "forksCount": 24,
+    "fullName": "OssamaLouati/Legal-AI_Project",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-03-15T16:46:06Z",
+    "stargazersCount": 81,
+    "updatedAt": "2026-11-02T14:32:12Z",
+    "url": "https://github.com/OssamaLouati/Legal-AI_Project"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "Saikrishna-Paila/Legal_Document_Analysis_using_LLM",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2025-04-03T05:02:10Z",
+    "stargazersCount": 2,
+    "updatedAt": "2025-09-09T12:08:10Z",
+    "url": "https://github.com/Saikrishna-Paila/Legal_Document_Analysis_using_LLM"
+  },
+  {
+    "description": "Contract  Review and Legal  Document Analysis Using  NLP",
+    "forksCount": 3,
+    "fullName": "Saky27sp/Legal_Doc_NLP",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-04-17T09:06:43Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-04-17T09:06:46Z",
+    "url": "https://github.com/Saky27sp/Legal_Doc_NLP"
+  },
+  {
+    "description": "",
+    "forksCount": 1,
+    "fullName": "Team-NLP-Legal-Document/Legal_Document_Analysis_and_Classification_Using_NLP_and_Deep_Learning",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2023-12-06T21:08:05Z",
+    "stargazersCount": 9,
+    "updatedAt": "2026-06-07T13:03:21Z",
+    "url": "https://github.com/Team-NLP-Legal-Document/Legal_Document_Analysis_and_Classification_Using_NLP_and_Deep_Learning"
+  },
+  {
+    "description": "AI-powered chatbot designed specifically for legal professionals. It aims to streamline client interactions, provide preliminary legal guidance, and enhance law firm efficiency. The chatbot offers features such as legal document analysis, client intake automation, legal research assistance, appointment scheduling, multi-language support,.",
+    "forksCount": 5,
+    "fullName": "theaifutureguy/AI-Chatbot-for-Lawyer",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-06-23T16:40:29Z",
+    "stargazersCount": 41,
+    "updatedAt": "2026-10-10T02:56:56Z",
+    "url": "https://github.com/theaifutureguy/AI-Chatbot-for-Lawyer"
+  },
+  {
+    "description": "AI-powered legal document analysis tool",
+    "forksCount": 0,
+    "fullName": "klam55108-oss/AI-powered-legal-document-analysis-tool",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-03-23T19:01:58Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-09-09T18:32:05Z",
+    "url": "https://github.com/klam55108-oss/AI-powered-legal-document-analysis-tool"
+  },
+  {
+    "description": "Employment Law",
+    "forksCount": 0,
+    "fullName": "bigjake-droid/X-HR",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-29T10:57:39Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-07-21T06:17:17Z",
+    "url": "https://github.com/bigjake-droid/X-HR"
+  },
+  {
+    "description": "NZ Employment Law Assistant - RAG-powered chatbot",
+    "forksCount": 0,
+    "fullName": "LauraHFC/rag-app-nz-law",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-01T21:54:31Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-07-21T06:17:08Z",
+    "url": "https://github.com/LauraHFC/rag-app-nz-law"
+  },
+  {
+    "description": "Course website for Employment Law at Elon Law School",
+    "forksCount": 0,
+    "fullName": "EricMFink/EmploymentLaw",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-11-23T23:15:21Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-11-02T02:10:00Z",
+    "url": "https://github.com/EricMFink/EmploymentLaw"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "jasmineyao1112/employment-law-offline-exam-kit",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-09-30T17:17:28Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-10-19T17:10:29Z",
+    "url": "https://github.com/jasmineyao1112/employment-law-offline-exam-kit"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "DlawarKareem/EmploymentLawsforManagers",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2022-07-13T04:37:24Z",
+    "stargazersCount": 0,
+    "updatedAt": "2022-07-13T04:50:02Z",
+    "url": "https://github.com/DlawarKareem/EmploymentLawsforManagers"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "MiaSimsNZ/EmploymentLawNZ",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-18T22:30:59Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-08-18T22:34:51Z",
+    "url": "https://github.com/MiaSimsNZ/EmploymentLawNZ"
+  },
+  {
+    "description": "Employment Law",
+    "forksCount": 0,
+    "fullName": "baconmfr/EmpAI01",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-12-01T17:24:38Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-11-15T19:48:28Z",
+    "url": "https://github.com/baconmfr/EmpAI01"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "yizimio/EmploymentLawsBusinessToolkit",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2022-01-16T21:41:27Z",
+    "stargazersCount": 0,
+    "updatedAt": "2022-01-16T21:17:06Z",
+    "url": "https://github.com/yizimio/EmploymentLawsBusinessToolkit"
+  },
+  {
+    "description": "This RAG-based chatbot was built to answer queries on Hong Kong labor and employment laws using seven key legal ordinances. The approach involved PDF text extraction, structured parsing into sections/chunks with metadata, embedding, vector storage, retrieval with reranking, and answer generation with Ollama. ",
+    "forksCount": 0,
+    "fullName": "N200311/HongKong_EmploymentLaws_ChatBot_RAG",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-07-02T14:21:15Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-07-02T14:23:23Z",
+    "url": "https://github.com/N200311/HongKong_EmploymentLaws_ChatBot_RAG"
+  },
+  {
+    "description": "EmployerRules employment law calculators",
+    "forksCount": 0,
+    "fullName": "arehman267876-tech/employer-rules",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-09-24T11:46:49Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-09-24T11:46:53Z",
+    "url": "https://github.com/arehman267876-tech/employer-rules"
+  },
+  {
+    "description": "Educational Prerequisites Employment Law",
+    "forksCount": 0,
+    "fullName": "bijanp24/Educational-Prerequisites-Employment-Law",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-09-04T01:01:57Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-09-04T01:02:01Z",
+    "url": "https://github.com/bijanp24/Educational-Prerequisites-Employment-Law"
+  },
+  {
+    "description": "Employment Law Infraction Tracker - Modern web application for tracking employment law violations",
+    "forksCount": 0,
+    "fullName": "tsg2289/employment-law-infraction-tracker",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-09-05T19:55:47Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-10-25T20:24:58Z",
+    "url": "https://github.com/tsg2289/employment-law-infraction-tracker"
+  },
+  {
+    "description": "MCP server for Japanese labor & social insurance law \u2014 e-Gov API, MHLW \u901a\u9054, JAISH \u5b89\u885b\u901a\u9054",
+    "forksCount": 8,
+    "fullName": "kentaroajisaka/labor-law-mcp",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-09-14T06:06:12Z",
+    "stargazersCount": 67,
+    "updatedAt": "2026-11-07T11:02:25Z",
+    "url": "https://github.com/kentaroajisaka/labor-law-mcp"
+  },
+  {
+    "description": "German labor-law compliant time tracking for Nextcloud (ArbZG, DSGVO) (AGPL)",
+    "forksCount": 5,
+    "fullName": "aSoftwareByDesignRepository/nextcloud-arbeitszeitcheck",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0"
+    },
+    "pushedAt": "2026-12-04T09:24:55Z",
+    "stargazersCount": 10,
+    "updatedAt": "2026-11-29T16:33:35Z",
+    "url": "https://github.com/aSoftwareByDesignRepository/nextcloud-arbeitszeitcheck"
+  },
+  {
+    "description": "\u52b3\u52a8\u6cd5\u3001\u52b3\u52a8\u5408\u540c\u6cd5\u3001\u52b3\u52a8\u4e89\u8bae\u8c03\u89e3\u4ef2\u88c1\u6cd5\u3001\u793e\u4f1a\u4fdd\u9669\u6cd5",
+    "forksCount": 4,
+    "fullName": "FFMRyan/Chinese-Labor-Law",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2019-11-26T03:03:39Z",
+    "stargazersCount": 3,
+    "updatedAt": "2025-08-24T05:00:48Z",
+    "url": "https://github.com/FFMRyan/Chinese-Labor-Law"
+  },
+  {
+    "description": "Optima HR is an advanced Frappe HRMS app that ensures compliance with Saudi labor laws, streamlines HR operations, and offers full Arabic language support for businesses in Saudi Arabia.",
+    "forksCount": 21,
+    "fullName": "itsystematic/Optima-Hr",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0"
+    },
+    "pushedAt": "2026-11-13T14:14:26Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-11-07T06:11:26Z",
+    "url": "https://github.com/itsystematic/Optima-Hr"
+  },
+  {
+    "description": "",
+    "forksCount": 4,
+    "fullName": "tueeit/tw-labor-law-violation-statistics",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2017-12-16T08:58:27Z",
+    "stargazersCount": 1,
+    "updatedAt": "2018-01-28T13:54:02Z",
+    "url": "https://github.com/tueeit/tw-labor-law-violation-statistics"
+  },
+  {
+    "description": "Labor Law of the People's Republic of China Inquiry manual",
+    "forksCount": 0,
+    "fullName": "SmallTeddy/labor-law",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-08-15T10:04:43Z",
+    "stargazersCount": 6,
+    "updatedAt": "2024-09-06T03:46:44Z",
+    "url": "https://github.com/SmallTeddy/labor-law"
+  },
+  {
+    "description": "",
+    "forksCount": 1,
+    "fullName": "luzimo6-gif/LaborLaw-AI-Agent-AI-",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-11-02T13:02:24Z",
+    "stargazersCount": 6,
+    "updatedAt": "2026-11-27T02:26:48Z",
+    "url": "https://github.com/luzimo6-gif/LaborLaw-AI-Agent-AI-"
+  },
+  {
+    "description": "\u52b3\u52a8\u6cd5\u77e5\u8bc6\u5e93\u52a9\u624bOpenXLab demo\u4ed3\u5e93\u3002",
+    "forksCount": 1,
+    "fullName": "Boomerl/LaborLawAssistant",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2024-03-07T15:45:31Z",
+    "stargazersCount": 5,
+    "updatedAt": "2025-11-24T04:09:19Z",
+    "url": "https://github.com/Boomerl/LaborLawAssistant"
+  },
+  {
+    "description": "labor law assistant",
+    "forksCount": 0,
+    "fullName": "singyichen/labor-law-assistant",
+    "isArchived": false,
+    "language": "Shell",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-11-12T10:09:14Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-05-27T15:31:56Z",
+    "url": "https://github.com/singyichen/labor-law-assistant"
+  },
+  {
+    "description": "Korean Labor law",
+    "forksCount": 0,
+    "fullName": "taxwoong/labor-mcp",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-12-05T00:12:37Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-10-10T20:22:39Z",
+    "url": "https://github.com/taxwoong/labor-mcp"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "norasaleh1/Saudi-Labor-Law-Assistant",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-14T15:45:16Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-10-25T12:28:49Z",
+    "url": "https://github.com/norasaleh1/Saudi-Labor-Law-Assistant"
+  },
+  {
+    "description": "\u52b3\u52a8\u6cd5 RAG \u6a21\u578b\u8bc4\u4f30",
+    "forksCount": 1,
+    "fullName": "1Shuangjiang1/rag-labor-law-eval",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-08-26T09:19:26Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-04-08T11:26:39Z",
+    "url": "https://github.com/1Shuangjiang1/rag-labor-law-eval"
+  },
+  {
+    "description": "Curated list of AI HR Compliance Agents  \ud83c\udf1f Star if you like it!  \ud83c\udf1f ",
+    "forksCount": 7,
+    "fullName": "ishandutta2007/Awesome-AI-HR",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-06-14T12:32:35Z",
+    "stargazersCount": 19,
+    "updatedAt": "2026-11-01T10:53:40Z",
+    "url": "https://github.com/ishandutta2007/Awesome-AI-HR"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "bcncl/bcn_myanmar_hr_compliance",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0"
+    },
+    "pushedAt": "2026-06-24T06:23:23Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-02-12T13:50:33Z",
+    "url": "https://github.com/bcncl/bcn_myanmar_hr_compliance"
+  },
+  {
+    "description": "AI-powered HR compliance engine with human-in-the-loop oversight.",
+    "forksCount": 3,
+    "fullName": "Alexy-ak06/VerifAI",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-16T20:16:24Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-08-16T20:16:55Z",
+    "url": "https://github.com/Alexy-ak06/VerifAI"
+  },
+  {
+    "description": "Global HR Compliance Expert \u2014 A Claude Code Skill for generating employment compliance handbooks | \u5168\u7403\u4eba\u529b\u5408\u89c4\u4e0e\u8fd0\u8425\u4e13\u5bb6",
+    "forksCount": 0,
+    "fullName": "AlexDou-Y/global-hr-compliance-playbook",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-06-04T12:21:02Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-09-23T06:07:30Z",
+    "url": "https://github.com/AlexDou-Y/global-hr-compliance-playbook"
+  },
+  {
+    "description": "HR Compliance",
+    "forksCount": 0,
+    "fullName": "Vrauthan12/vrcompliance",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-21T09:50:30Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-08-21T09:51:46Z",
+    "url": "https://github.com/Vrauthan12/vrcompliance"
+  },
+  {
+    "description": "Agentic Indonesian labor law & HR compliance chatbot assistant",
+    "forksCount": 0,
+    "fullName": "zadaniam/legal-rag-assistant",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-11-22T16:37:24Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-11-18T22:16:05Z",
+    "url": "https://github.com/zadaniam/legal-rag-assistant"
+  },
+  {
+    "description": "HR + Compliance Bot",
+    "forksCount": 0,
+    "fullName": "BTRauch/POA-HR-Compliance",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-07-30T22:00:10Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-07-30T22:00:26Z",
+    "url": "https://github.com/BTRauch/POA-HR-Compliance"
+  },
+  {
+    "description": "HR Compliance Dashboard ",
+    "forksCount": 0,
+    "fullName": "Sajwan1508/hrnova-compliance-dashboard",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-28T14:52:45Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-06-28T14:52:49Z",
+    "url": "https://github.com/Sajwan1508/hrnova-compliance-dashboard"
+  },
+  {
+    "description": "HR Compliance Tool",
+    "forksCount": 0,
+    "fullName": "rishabyd96-lgtm/nutech-hr-tool",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-04T10:56:21Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-04-04T10:56:25Z",
+    "url": "https://github.com/rishabyd96-lgtm/nutech-hr-tool"
+  },
+  {
+    "description": "HR Compliance 360",
+    "forksCount": 0,
+    "fullName": "imranmik-source/HR-Compliance-360",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-11T09:06:03Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-08-11T09:06:39Z",
+    "url": "https://github.com/imranmik-source/HR-Compliance-360"
+  },
+  {
+    "description": "hr-compliance-dashboard",
+    "forksCount": 0,
+    "fullName": "Na0718/hr-compliance-dashboard",
+    "isArchived": false,
+    "language": "HTML",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-29T16:26:31Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-06-29T16:26:41Z",
+    "url": "https://github.com/Na0718/hr-compliance-dashboard"
+  },
+  {
+    "description": "HR/Compliance Agent",
+    "forksCount": 0,
+    "fullName": "BTRauch/POA_company-hr-documents",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-10T14:45:26Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-04-10T14:45:32Z",
+    "url": "https://github.com/BTRauch/POA_company-hr-documents"
+  },
+  {
+    "description": "An autonomous HR agent that can answer user queries using tools",
+    "forksCount": 110,
+    "fullName": "stepanogil/autonomous-hr-chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-04-29T06:34:58Z",
+    "stargazersCount": 463,
+    "updatedAt": "2026-12-01T13:00:35Z",
+    "url": "https://github.com/stepanogil/autonomous-hr-chatbot"
+  },
+  {
+    "description": "Simple HR Chatbot for Onepoint using Chainlit",
+    "forksCount": 5,
+    "fullName": "onepointconsulting/hr-chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2023-08-08T14:36:43Z",
+    "stargazersCount": 22,
+    "updatedAt": "2026-07-14T09:15:16Z",
+    "url": "https://github.com/onepointconsulting/hr-chatbot"
+  },
+  {
+    "description": "A small model of an HR chatbot with few functionalities of an HR like recruitment of new applicants, asking about policies and one internal function i.e. asking for leave.",
+    "forksCount": 4,
+    "fullName": "AnmolKankariya/HR-Chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2018-10-19T09:26:41Z",
+    "stargazersCount": 11,
+    "updatedAt": "2025-10-25T18:03:51Z",
+    "url": "https://github.com/AnmolKankariya/HR-Chatbot"
+  },
+  {
+    "description": "OpenAI LLM",
+    "forksCount": 5,
+    "fullName": "rajikudusadewale/HR-Chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2025-01-02T23:29:37Z",
+    "stargazersCount": 4,
+    "updatedAt": "2025-12-17T07:45:14Z",
+    "url": "https://github.com/rajikudusadewale/HR-Chatbot"
+  },
+  {
+    "description": "Internal HR chatbot that answers questions about company documents using a hosted LLM and RAG with LlamaIndex. Applies GenAIOps practices with MLflow 3: Prompt Registry, tracing and LLM judges. Bilingual repo (EN/ES).",
+    "forksCount": 73,
+    "fullName": "darkanita/GenAIOps_Pycon2025",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-11-25T17:50:00Z",
+    "stargazersCount": 10,
+    "updatedAt": "2026-11-28T18:34:32Z",
+    "url": "https://github.com/darkanita/GenAIOps_Pycon2025"
+  },
+  {
+    "description": "Intelligent HR chatbot for handling inquiries and grievances with advanced AI.",
+    "forksCount": 4,
+    "fullName": "Sajjad-Amjad/HR-Chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-07-28T16:26:11Z",
+    "stargazersCount": 1,
+    "updatedAt": "2025-07-09T10:54:20Z",
+    "url": "https://github.com/Sajjad-Amjad/HR-Chatbot"
+  },
+  {
+    "description": "Building an Rag-based HR chatbot for providing rules in workplace with MCP server",
+    "forksCount": 2,
+    "fullName": "ImVirtue/RagChatbot_MCPServer",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-04-14T02:51:34Z",
+    "stargazersCount": 7,
+    "updatedAt": "2026-05-06T07:17:20Z",
+    "url": "https://github.com/ImVirtue/RagChatbot_MCPServer"
+  },
+  {
+    "description": "Hierarchical recurrent encoder decoder for a conversational agent",
+    "forksCount": 0,
+    "fullName": "raff7/HRED-Chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2018-06-23T17:02:30Z",
+    "stargazersCount": 7,
+    "updatedAt": "2022-06-08T03:23:11Z",
+    "url": "https://github.com/raff7/HRED-Chatbot"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "INDL-AILOT/orientation-hr-chatbot",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-05-12T00:25:42Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-10-01T14:22:09Z",
+    "url": "https://github.com/INDL-AILOT/orientation-hr-chatbot"
+  },
+  {
+    "description": "A local-first Streamlit HR assistant for parsing PDF r\u00e9sum\u00e9s, answering candidate-related questions, and ranking applicants against job descriptions using explainable skill matching.",
+    "forksCount": 0,
+    "fullName": "younesgu/HR_ChatBot_Assistant_and_Jobs_matching",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-26T19:15:05Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-09-26T13:21:32Z",
+    "url": "https://github.com/younesgu/HR_ChatBot_Assistant_and_Jobs_matching"
+  },
+  {
+    "description": "HR Round Chatbot created as part of Omdena Hyderabad Local Chapter project",
+    "forksCount": 2,
+    "fullName": "abheeeshekdutta/omdena_hyd_hr_chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2023-12-22T14:41:32Z",
+    "stargazersCount": 0,
+    "updatedAt": "2023-12-19T00:59:12Z",
+    "url": "https://github.com/abheeeshekdutta/omdena_hyd_hr_chatbot"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "noh000/HR-chatbot-development-project",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-07-04T07:45:35Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-07-04T07:45:38Z",
+    "url": "https://github.com/noh000/HR-chatbot-development-project"
+  },
+  {
+    "description": "Compliance automation framework, focused on SOC2",
+    "forksCount": 286,
+    "fullName": "strongdm/comply",
+    "isArchived": false,
+    "language": "Go",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2022-07-21T08:02:53Z",
+    "stargazersCount": 1596,
+    "updatedAt": "2026-11-28T12:20:58Z",
+    "url": "https://github.com/strongdm/comply"
+  },
+  {
+    "description": "Open source compliance automation for SOC 2, GDPR, ISO27001, NIST 800-53, and more",
+    "forksCount": 60,
+    "fullName": "theopenlane/core",
+    "isArchived": false,
+    "language": "Go",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2026-12-05T01:11:09Z",
+    "stargazersCount": 343,
+    "updatedAt": "2026-12-03T13:32:11Z",
+    "url": "https://github.com/theopenlane/core"
+  },
+  {
+    "description": "Deutsche Telekom IT GmbH (DevSecOps Team): Project for Security & Compliance Automation",
+    "forksCount": 25,
+    "fullName": "telekom/tel-it-security-automation",
+    "isArchived": true,
+    "language": "Shell",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2022-02-14T14:39:36Z",
+    "stargazersCount": 56,
+    "updatedAt": "2026-06-14T01:16:15Z",
+    "url": "https://github.com/telekom/tel-it-security-automation"
+  },
+  {
+    "description": "A repository that aggregates policies from multiple OpenShift compliance products.",
+    "forksCount": 11,
+    "fullName": "openshift-4-compliance/openshift-4-compliance-automation",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2022-03-27T13:23:39Z",
+    "stargazersCount": 11,
+    "updatedAt": "2024-06-20T10:20:46Z",
+    "url": "https://github.com/openshift-4-compliance/openshift-4-compliance-automation"
+  },
+  {
+    "description": "CaPyCLI - Python scripts for software license compliance automation with SW360",
+    "forksCount": 21,
+    "fullName": "sw360/capycli",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-12-02T07:54:27Z",
+    "stargazersCount": 21,
+    "updatedAt": "2026-11-01T21:54:01Z",
+    "url": "https://github.com/sw360/capycli"
+  },
+  {
+    "description": "",
+    "forksCount": 6,
+    "fullName": "GenAIGator/AWS-SecurityHub-CIS-Compliance-Automation",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2021-09-14T00:36:35Z",
+    "stargazersCount": 39,
+    "updatedAt": "2026-12-05T01:28:10Z",
+    "url": "https://github.com/GenAIGator/AWS-SecurityHub-CIS-Compliance-Automation"
+  },
+  {
+    "description": "SCAR - STIG Compliance Automation Repository",
+    "forksCount": 6,
+    "fullName": "microsoft/SCAR",
+    "isArchived": true,
+    "language": "PowerShell",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2021-06-04T15:47:36Z",
+    "stargazersCount": 18,
+    "updatedAt": "2026-10-07T16:51:11Z",
+    "url": "https://github.com/microsoft/SCAR"
+  },
+  {
+    "description": "ROSA Seaplane compliance automation",
+    "forksCount": 7,
+    "fullName": "openshift-online/rosa-seaplane-compliance",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-12-04T07:42:18Z",
+    "stargazersCount": 6,
+    "updatedAt": "2026-12-02T18:02:42Z",
+    "url": "https://github.com/openshift-online/rosa-seaplane-compliance"
+  },
+  {
+    "description": "Ansible scripts for automated deployment of Deutsche Telekom AG security requirements",
+    "forksCount": 5,
+    "fullName": "telekomsecurity/TelekomSecurity.Compliance.Automation",
+    "isArchived": true,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2020-08-24T16:38:34Z",
+    "stargazersCount": 9,
+    "updatedAt": "2025-03-07T12:27:49Z",
+    "url": "https://github.com/telekomsecurity/TelekomSecurity.Compliance.Automation"
+  },
+  {
+    "description": "Automation scripts to help customer to do some actions automatically instead manual operations.",
+    "forksCount": 5,
+    "fullName": "IBM/security-compliance-automation",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2025-09-18T01:12:32Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-11-11T17:10:52Z",
+    "url": "https://github.com/IBM/security-compliance-automation"
+  },
+  {
+    "description": "-OFFICIAL REPO - DISA STIG Compliance Automation leveraging Puppet, Ansible, and Bash",
+    "forksCount": 8,
+    "fullName": "BuddhaLabs/Aqueduct",
+    "isArchived": false,
+    "language": "Shell",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2014-11-18T22:29:46Z",
+    "stargazersCount": 12,
+    "updatedAt": "2026-05-12T18:51:35Z",
+    "url": "https://github.com/BuddhaLabs/Aqueduct"
+  },
+  {
+    "description": "A curated list of Compliance Automation Tools: SOC 2 automation tools, HIPAA compliance software, GDPR, Privacy Automation, etc.",
+    "forksCount": 8,
+    "fullName": "ever-works/awesome-compliance-automation",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "cc-by-sa-4.0",
+      "name": "Creative Commons Attribution Share Alike 4.0 International",
+      "url": "https://api.github.com/licenses/cc-by-sa-4.0"
+    },
+    "pushedAt": "2026-08-04T21:54:14Z",
+    "stargazersCount": 5,
+    "updatedAt": "2026-08-06T11:47:05Z",
+    "url": "https://github.com/ever-works/awesome-compliance-automation"
+  },
+  {
+    "fullName": "freelawproject/eyecite",
+    "description": "Find legal citations in any block of text",
+    "stargazersCount": 307,
+    "language": "Python",
+    "license": {
+      "key": "bsd-2-clause",
+      "name": "BSD 2-Clause \"Simplified\" License",
+      "spdx_id": "BSD-2-Clause",
+      "url": "https://api.github.com/licenses/bsd-2-clause",
+      "node_id": "MDc6TGljZW5zZTQ="
+    },
+    "updatedAt": "2026-12-01T14:09:29Z",
+    "isArchived": false,
+    "url": "https://github.com/freelawproject/eyecite",
+    "forksCount": 98,
+    "pushedAt": "2026-12-01T08:43:41Z"
+  },
+  {
+    "description": "A legal citation resolver.",
+    "forksCount": 28,
+    "fullName": "unitedstates/uslaw.link",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "cc0-1.0",
+      "name": "Creative Commons Zero v1.0 Universal",
+      "url": "https://api.github.com/licenses/cc0-1.0"
+    },
+    "pushedAt": "2022-12-11T01:36:54Z",
+    "stargazersCount": 84,
+    "updatedAt": "2026-09-05T10:35:53Z",
+    "url": "https://github.com/unitedstates/uslaw.link"
+  },
+  {
+    "description": "Legal citation extractor, via command line, JavaScript, or HTTP. See a live example at:",
+    "forksCount": 46,
+    "fullName": "unitedstates/citation",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "cc0-1.0",
+      "name": "Creative Commons Zero v1.0 Universal",
+      "url": "https://api.github.com/licenses/cc0-1.0"
+    },
+    "pushedAt": "2020-06-07T14:21:04Z",
+    "stargazersCount": 255,
+    "updatedAt": "2026-10-11T03:08:47Z",
+    "url": "https://github.com/unitedstates/citation"
+  },
+  {
+    "description": "Turns legal citations in the DOM into links",
+    "forksCount": 17,
+    "fullName": "18F/linkify-citations",
+    "isArchived": true,
+    "language": "HTML",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2017-03-15T11:37:48Z",
+    "stargazersCount": 20,
+    "updatedAt": "2023-01-28T21:23:27Z",
+    "url": "https://github.com/18F/linkify-citations"
+  },
+  {
+    "description": "code to analyze the legal citation network",
+    "forksCount": 9,
+    "fullName": "idc9/law-net",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2017-09-16T02:00:31Z",
+    "stargazersCount": 25,
+    "updatedAt": "2025-07-29T09:38:06Z",
+    "url": "https://github.com/idc9/law-net"
+  },
+  {
+    "description": "an extensible tool to generate hyperlinks from legal citations",
+    "forksCount": 6,
+    "fullName": "raindrum/citeurl",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-09-25T17:07:32Z",
+    "stargazersCount": 45,
+    "updatedAt": "2026-09-25T17:07:37Z",
+    "url": "https://github.com/raindrum/citeurl"
+  },
+  {
+    "description": "\u6309\u7167\u300a\u6cd5\u5b66\u5f15\u6ce8\u624b\u518c\u300b\u89c4\u5219\uff0c\u81ea\u52a8\u4ee5\u4fee\u8ba2\u6a21\u5f0f\u4fee\u6539\u6cd5\u5b66\u8bba\u6587\u811a\u6ce8\uff08\u6682\u65f6\u4e0d\u652f\u6301\u5c3e\u6ce8\u3001\u6682\u65f6\u4e0d\u652f\u6301\u5c0f\u8bed\u79cd\uff09",
+    "forksCount": 2,
+    "fullName": "StefanCHEN2026/Chinese-Legal-Citation-skill",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-06-25T02:19:49Z",
+    "stargazersCount": 36,
+    "updatedAt": "2026-12-01T10:03:21Z",
+    "url": "https://github.com/StefanCHEN2026/Chinese-Legal-Citation-skill"
+  },
+  {
+    "description": "Bluebook legal citation helpers for Ruby",
+    "forksCount": 4,
+    "fullName": "BlackacreLabs/bluebook",
+    "isArchived": true,
+    "language": "Ruby",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2014-06-29T06:33:03Z",
+    "stargazersCount": 13,
+    "updatedAt": "2025-10-15T21:45:38Z",
+    "url": "https://github.com/BlackacreLabs/bluebook"
+  },
+  {
+    "description": "Resolves plain text legal citations to URLs from various providers",
+    "forksCount": 5,
+    "fullName": "adelevie/citation-linker",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2015-01-31T14:40:59Z",
+    "stargazersCount": 13,
+    "updatedAt": "2025-08-01T01:00:00Z",
+    "url": "https://github.com/adelevie/citation-linker"
+  },
+  {
+    "description": "Write markdown with legal citations on the left, get rendered markdown on the right. Oh, and the legal citations become links.",
+    "forksCount": 3,
+    "fullName": "adelevie/downlaw",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2014-05-04T22:17:10Z",
+    "stargazersCount": 20,
+    "updatedAt": "2025-09-15T15:34:58Z",
+    "url": "https://github.com/adelevie/downlaw"
+  },
+  {
+    "description": "Eine Umsetzung der Abk\u00fcrzungs- und Zitierregeln in citation style Language (CSL).",
+    "forksCount": 3,
+    "fullName": "PhilippTh/austrian-legal-citation-style",
+    "isArchived": false,
+    "language": "TeX",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-02-14T23:13:29Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-07-23T12:10:33Z",
+    "url": "https://github.com/PhilippTh/austrian-legal-citation-style"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "gracewu42/Chinese-legal-citation-style",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2021-08-18T20:20:43Z",
+    "stargazersCount": 6,
+    "updatedAt": "2024-10-02T17:35:22Z",
+    "url": "https://github.com/gracewu42/Chinese-legal-citation-style"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "neelguha/legal-benchmark-dashboard",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-08T00:57:02Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-11-15T07:39:22Z",
+    "url": "https://github.com/neelguha/legal-benchmark-dashboard"
+  },
+  {
+    "description": "Evidence-first catalog of legal AI benchmarks, datasets, eval frameworks, metrics, and verified primary resources.",
+    "forksCount": 2,
+    "fullName": "narcolepticchicken/awesome-legal-benchmarks",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "url": ""
+    },
+    "pushedAt": "2026-08-06T00:44:50Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-10-22T11:01:46Z",
+    "url": "https://github.com/narcolepticchicken/awesome-legal-benchmarks"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "fujinochan/LegalBenchmark",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-11-01T05:05:24Z",
+    "stargazersCount": 0,
+    "updatedAt": "2024-11-01T05:05:28Z",
+    "url": "https://github.com/fujinochan/LegalBenchmark"
+  },
+  {
+    "description": "Evaluating language models on Swiss legal benchmarks using lighteval",
+    "forksCount": 0,
+    "fullName": "JoelNiklaus/SwissLegalEvals",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-08-04T09:14:29Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-08-11T11:34:43Z",
+    "url": "https://github.com/JoelNiklaus/SwissLegalEvals"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "k3tikvats/legalbrain-benchmark",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-05-07T12:32:17Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-05-07T12:32:21Z",
+    "url": "https://github.com/k3tikvats/legalbrain-benchmark"
+  },
+  {
+    "description": "USIAgent\u3067\u306e\u5408\u6cd5\u624b\u751f\u6210\u306e\u30d9\u30f3\u30c1\u30de\u30fc\u30af",
+    "forksCount": 1,
+    "fullName": "j6k1/legalmoves_benchmark",
+    "isArchived": false,
+    "language": "Rust",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2021-12-31T02:33:05Z",
+    "stargazersCount": 0,
+    "updatedAt": "2018-11-29T13:04:04Z",
+    "url": "https://github.com/j6k1/legalmoves_benchmark"
+  },
+  {
+    "description": "Public benchmark for German legal research agents",
+    "forksCount": 0,
+    "fullName": "sr-networks/legal-benchmark",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-09-29T19:18:13Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-06-20T19:20:48Z",
+    "url": "https://github.com/sr-networks/legal-benchmark"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "Advaith-Srinivas05/Indian-legal-benchmark",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-09-24T14:52:14Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-09-24T14:52:18Z",
+    "url": "https://github.com/Advaith-Srinivas05/Indian-legal-benchmark"
+  },
+  {
+    "description": "A new open-source multilingual dataset and benchmark for evaluating LLM-based systems in the EU legal domain.",
+    "forksCount": 0,
+    "fullName": "LegalAIgroup/OpenLegalBenchmark",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2025-07-31T08:57:13Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-07-31T08:57:17Z",
+    "url": "https://github.com/LegalAIgroup/OpenLegalBenchmark"
+  },
+  {
+    "description": "MVP benchmark prototype for evaluating legal AI agent harness designs in equity transaction scenarios (China-listed cross-border M&A). Companion to v3 evaluation plan. Testset materials are kept local until dataset freeze; this repo ships design docs only.",
+    "forksCount": 0,
+    "fullName": "JoshuaLI-AI/legal-benchmark-prototype",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-09-01T14:31:06Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-09-01T15:16:17Z",
+    "url": "https://github.com/JoshuaLI-AI/legal-benchmark-prototype"
+  },
+  {
+    "description": "Legal benchmarks from the ALEA Institute",
+    "forksCount": 0,
+    "fullName": "alea-institute/alea-legal-benchmark",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2025-11-18T14:06:44Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-11-18T14:06:48Z",
+    "url": "https://github.com/alea-institute/alea-legal-benchmark"
+  },
+  {
+    "description": "",
+    "forksCount": 1,
+    "fullName": "MercorEUplatform/EU-Legal-Benchmark",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-05-13T10:36:27Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-05-13T10:36:42Z",
+    "url": "https://github.com/MercorEUplatform/EU-Legal-Benchmark"
+  },
+  {
+    "description": "",
+    "forksCount": 44,
+    "fullName": "YSCHOI-github/kcs_law_chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-13T01:38:37Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-04-14T08:34:58Z",
+    "url": "https://github.com/YSCHOI-github/kcs_law_chatbot"
+  },
+  {
+    "description": "A chatbot designed to assist users with legal queries. It uses Retrieval-Augmented Generation (RAG) architecture to retrieve context from legal documents and answer queries.",
+    "forksCount": 2,
+    "fullName": "Ashish-D20/Indian-LawChatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0"
+    },
+    "pushedAt": "2024-11-17T16:04:16Z",
+    "stargazersCount": 6,
+    "updatedAt": "2026-06-11T18:16:58Z",
+    "url": "https://github.com/Ashish-D20/Indian-LawChatbot"
+  },
+  {
+    "description": "AI Law Chatbot is an AI-powered legal assistant that provides instant, accurate, and citation-based answers to legal queries. Using NLP, RAG, FAISS, and TinyLlama, it retrieves relevant information from Indian legal documents and delivers easy-to-understand legal guidance through a user-friendly conversational interface.",
+    "forksCount": 3,
+    "fullName": "Pratik45ro/AI-Law-Chatbot",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-13T03:33:15Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-06-17T15:26:35Z",
+    "url": "https://github.com/Pratik45ro/AI-Law-Chatbot"
+  },
+  {
+    "description": "Meet Llama 3 8b, your dedicated legal assistant powered by cutting-edge AI technology. Llama 3 8b is a state-of-the-art chatbot designed to revolutionize the way you interact with legal information.",
+    "forksCount": 0,
+    "fullName": "azazjhony1/LawChatbot_llama3",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-07-08T06:08:16Z",
+    "stargazersCount": 5,
+    "updatedAt": "2026-10-16T20:49:58Z",
+    "url": "https://github.com/azazjhony1/LawChatbot_llama3"
+  },
+  {
+    "description": "Proof of concept for a law chatbot at Techcrunch Disrupt 2017",
+    "forksCount": 2,
+    "fullName": "Froren/LawBuddy",
+    "isArchived": false,
+    "language": "CSS",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2017-05-14T13:26:59Z",
+    "stargazersCount": 4,
+    "updatedAt": "2024-08-29T13:17:10Z",
+    "url": "https://github.com/Froren/LawBuddy"
+  },
+  {
+    "description": "\ubc95\uc6d0\ud310\ub840 \ucc57\ubd07 \uc11c\ube44\uc2a4",
+    "forksCount": 2,
+    "fullName": "anpigon/law-chatbot",
+    "isArchived": true,
+    "language": "TypeScript",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2024-07-10T14:42:13Z",
+    "stargazersCount": 1,
+    "updatedAt": "2025-11-08T10:10:43Z",
+    "url": "https://github.com/anpigon/law-chatbot"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "HTKUDTeam2/iLawChatbot",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-01-24T16:03:12Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-04-20T09:20:21Z",
+    "url": "https://github.com/HTKUDTeam2/iLawChatbot"
+  },
+  {
+    "description": "LawGPT is a Streamlit app that leverages OpenAI's GPT model for legal question answering. Upload multiple PDFs, ask your legal questions, and receive detailed answers based on the document content. With a user-friendly interface, LawGPT simplifies legal research and analysis. Run the script to start using the app in your browser.",
+    "forksCount": 0,
+    "fullName": "Saieiei/LAW-CHATBOT",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-09-05T16:23:01Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-11-05T09:07:58Z",
+    "url": "https://github.com/Saieiei/LAW-CHATBOT"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "HuyOnic/Vietnamese-Law-Chatbot",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "mpl-2.0",
+      "name": "Mozilla Public License 2.0",
+      "url": "https://api.github.com/licenses/mpl-2.0"
+    },
+    "pushedAt": "2024-05-11T08:39:12Z",
+    "stargazersCount": 4,
+    "updatedAt": "2025-03-08T09:41:30Z",
+    "url": "https://github.com/HuyOnic/Vietnamese-Law-Chatbot"
+  },
+  {
+    "description": "\ud83e\udd16 AI Chatbot providing answers on German traffic laws. Ask questions in natural language about rules, signs, and procedures.",
+    "forksCount": 0,
+    "fullName": "rownakdeb/traffic-law-chatbot",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-07-21T20:20:04Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-09-22T08:54:38Z",
+    "url": "https://github.com/rownakdeb/traffic-law-chatbot"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "pminhtaiii/Vietnamese-Law-Chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-05T11:42:34Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-09-29T10:27:45Z",
+    "url": "https://github.com/pminhtaiii/Vietnamese-Law-Chatbot"
+  },
+  {
+    "description": "A Rag base lawyer chatbot ,especially on constitution and human right",
+    "forksCount": 0,
+    "fullName": "ArProvat/Lawyer_chatbot",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-09-28T15:47:22Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-03-29T16:12:31Z",
+    "url": "https://github.com/ArProvat/Lawyer_chatbot"
+  },
+  {
+    "description": "",
+    "forksCount": 0,
+    "fullName": "Giulia0022/xacml-policy-generation-llm",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-07-16T15:31:02Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-09-15T13:42:23Z",
+    "url": "https://github.com/Giulia0022/xacml-policy-generation-llm"
+  },
+  {
+    "description": "Recruit Ai your XM8 - costs one beef part.",
+    "forksCount": 7,
+    "fullName": "aussie-battler/Salty-Dog-Exile-Recruit-Ai-V2",
+    "isArchived": false,
+    "language": "SQF",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2021-03-05T11:01:47Z",
+    "stargazersCount": 3,
+    "updatedAt": "2022-02-26T04:12:06Z",
+    "url": "https://github.com/aussie-battler/Salty-Dog-Exile-Recruit-Ai-V2"
+  },
+  {
+    "description": "A recruit ai agent which can used by candidates and hunters",
+    "forksCount": 2,
+    "fullName": "dugubuyan/airecruit",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-07-31T07:29:00Z",
+    "stargazersCount": 2,
+    "updatedAt": "2025-08-07T04:03:50Z",
+    "url": "https://github.com/dugubuyan/airecruit"
+  },
+  {
+    "description": "Recruitment AI MVP - Job Recommendation System",
+    "forksCount": 0,
+    "fullName": "manireddy11/JRS",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-11-29T17:00:52Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-11-30T10:34:51Z",
+    "url": "https://github.com/manireddy11/JRS"
+  },
+  {
+    "description": "recruiting Ai agent",
+    "forksCount": 0,
+    "fullName": "Deanelee/recruitingAI",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-03-18T12:46:54Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-03-18T12:47:44Z",
+    "url": "https://github.com/Deanelee/recruitingAI"
+  },
+  {
+    "description": "Recruiting AI \u2014 multi-agent HR",
+    "forksCount": 0,
+    "fullName": "Sujant-h/ai-hr-project",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-10-23T21:28:48Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-10-23T16:32:02Z",
+    "url": "https://github.com/Sujant-h/ai-hr-project"
+  },
+  {
+    "description": "Test run of a recruiting AI",
+    "forksCount": 0,
+    "fullName": "TemptedSaint/Test-AI",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2021-05-12T01:31:27Z",
+    "stargazersCount": 0,
+    "updatedAt": "2021-05-12T01:44:17Z",
+    "url": "https://github.com/TemptedSaint/Test-AI"
+  },
+  {
+    "description": "Technical recruiting, AI, sourcing & hiring systems",
+    "forksCount": 0,
+    "fullName": "solara1/solara1",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-11-02T15:53:20Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-11-02T15:53:25Z",
+    "url": "https://github.com/solara1/solara1"
+  },
+  {
+    "description": "Lead Magnet for Recruiting AI Work",
+    "forksCount": 0,
+    "fullName": "brianlisi/soranorecruting",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-28T17:09:53Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-06-27T23:04:52Z",
+    "url": "https://github.com/brianlisi/soranorecruting"
+  },
+  {
+    "description": "Johnny Shelby \u2014 Recruiting \u00d7 AI Builder \u00b7 GitHub Profile",
+    "forksCount": 0,
+    "fullName": "892069773-stack/892069773-stack",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-11-27T08:03:27Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-11-27T07:58:05Z",
+    "url": "https://github.com/892069773-stack/892069773-stack"
+  },
+  {
+    "description": "Recruit AI",
+    "forksCount": 0,
+    "fullName": "kkandregula-AI/recruit_ai_backend",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-22T14:58:18Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-04-22T14:58:23Z",
+    "url": "https://github.com/kkandregula-AI/recruit_ai_backend"
+  },
+  {
+    "description": "Recruit AI",
+    "forksCount": 0,
+    "fullName": "gvarshith95/Capstone_Project",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-12-07T09:32:19Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-12-07T09:32:23Z",
+    "url": "https://github.com/gvarshith95/Capstone_Project"
+  },
+  {
+    "description": "recruitment-ai",
+    "forksCount": 0,
+    "fullName": "Gajarla/recruitment-ai",
+    "isArchived": false,
+    "language": "TypeScript",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-08-16T11:52:30Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-08-16T11:52:45Z",
+    "url": "https://github.com/Gajarla/recruitment-ai"
+  },
+  {
+    "description": "A Legal Research LLM Project",
+    "forksCount": 0,
+    "fullName": "anantha-nr/legalllm",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-05-20T00:09:44Z",
+    "stargazersCount": 0,
+    "updatedAt": "2025-05-20T00:38:45Z",
+    "url": "https://github.com/anantha-nr/legalllm"
+  },
+  {
+    "description": "Court Judgment Extraction Pipeline is a Python project that extracts structured fields\u2014case title, date, parties, and legal sections\u2014from Indian court judgments. Outputs validated CSVs, enabling accurate legal research, LLM data verification, and streamlined text analysis",
+    "forksCount": 0,
+    "fullName": "AmalBajpayee09/Court-Judgment-Extraction-Pipeline",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-09-16T19:01:54Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-06-22T11:19:32Z",
+    "url": "https://github.com/AmalBajpayee09/Court-Judgment-Extraction-Pipeline"
+  },
+  {
+    "description": "Evaluation harness for an Arabic Saudi regulatory-compliance LLM advisor \u2014 deterministic checks, LLM-as-judge, and hallucination detection with CI-gateable reports.",
+    "forksCount": 0,
+    "fullName": "9sultan9/bawwab-eval",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-07-12T01:39:07Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-07-12T01:39:07Z",
+    "url": "https://github.com/9sultan9/bawwab-eval"
+  },
+  {
+    "description": "Code for building an AI legal agent using Muse Code and Muse Spark",
+    "forksCount": 38,
+    "fullName": "meta-models/legal-agent-workshop",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-11-06T00:21:06Z",
+    "stargazersCount": 76,
+    "updatedAt": "2026-12-03T07:37:45Z",
+    "url": "https://github.com/meta-models/legal-agent-workshop"
+  },
+  {
+    "description": "The official repo for our paper: LegalAgentBench: Evaluating LLM Agents in Legal Domainl",
+    "forksCount": 6,
+    "fullName": "CSHaitao/LegalAgentBench",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-04-10T10:03:56Z",
+    "stargazersCount": 55,
+    "updatedAt": "2026-12-02T15:24:51Z",
+    "url": "https://github.com/CSHaitao/LegalAgentBench"
+  },
+  {
+    "description": "60 Chinese legal AI skills and 33 expert workflows, with Python tools, evaluations and deployable packages. MIT licensed.",
+    "forksCount": 7,
+    "fullName": "Decikingship/legal-agent-skills",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-10-14T15:32:20Z",
+    "stargazersCount": 27,
+    "updatedAt": "2026-12-03T08:18:56Z",
+    "url": "https://github.com/Decikingship/legal-agent-skills"
+  },
+  {
+    "description": "",
+    "forksCount": 8,
+    "fullName": "Pythonation/ai-legal-agent-arabic",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-01-26T18:52:07Z",
+    "stargazersCount": 27,
+    "updatedAt": "2026-12-04T14:23:16Z",
+    "url": "https://github.com/Pythonation/ai-legal-agent-arabic"
+  },
+  {
+    "description": "Reproducible harness for calibrating legal information extraction agents on expert-reviewed sessions",
+    "forksCount": 20,
+    "fullName": "lawful-good-project/legal-agent-harness",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-11-29T18:18:06Z",
+    "stargazersCount": 0,
+    "updatedAt": "2026-11-24T13:14:49Z",
+    "url": "https://github.com/lawful-good-project/legal-agent-harness"
+  },
+  {
+    "description": "AI Legal Agent Team project files and documentation",
+    "forksCount": 8,
+    "fullName": "free2107/ai-legal-agent-team",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2024-12-16T02:17:26Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-07-29T04:29:08Z",
+    "url": "https://github.com/free2107/ai-legal-agent-team"
+  },
+  {
+    "description": "MCP database Legal Agent",
+    "forksCount": 7,
+    "fullName": "harshal-96/mcp_db_agent",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "pushedAt": "2025-06-25T13:43:18Z",
+    "stargazersCount": 8,
+    "updatedAt": "2026-07-31T18:51:09Z",
+    "url": "https://github.com/harshal-96/mcp_db_agent"
+  },
+  {
+    "description": "Answer Questions on GDPR, using a requirement management system",
+    "forksCount": 3,
+    "fullName": "rifaterdemsahin/legal-agent",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2025-12-27T11:24:19Z",
+    "stargazersCount": 7,
+    "updatedAt": "2025-12-27T13:38:52Z",
+    "url": "https://github.com/rifaterdemsahin/legal-agent"
+  },
+  {
+    "description": "Per-task rubric-blind skills for the Parthenon self-evolving legal-agent framework (Harvey LAB).",
+    "forksCount": 7,
+    "fullName": "TapnTell-AI/awesome-legal-aiagent-skills",
+    "isArchived": false,
+    "language": "",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-06-10T17:34:47Z",
+    "stargazersCount": 44,
+    "updatedAt": "2026-11-11T16:14:23Z",
+    "url": "https://github.com/TapnTell-AI/awesome-legal-aiagent-skills"
+  },
+  {
+    "description": "Legal SkillHub \u00b7 2049 legal Agent Skills \u76ee\u5f55\u3001\u8bf4\u660e\u4e66\u4e0e\u90e8\u7f72\u5165\u53e3",
+    "forksCount": 8,
+    "fullName": "CSlawyer1985/legal-skillhub",
+    "isArchived": false,
+    "language": "Python",
+    "license": {
+      "key": "",
+      "name": "",
+      "url": ""
+    },
+    "pushedAt": "2026-09-23T00:54:36Z",
+    "stargazersCount": 45,
+    "updatedAt": "2026-12-02T07:55:51Z",
+    "url": "https://github.com/CSlawyer1985/legal-skillhub"
+  },
+  {
+    "description": "",
+    "forksCount": 2,
+    "fullName": "judicialmind/legal-agents",
+    "isArchived": false,
+    "language": "JavaScript",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2026-03-20T09:28:53Z",
+    "stargazersCount": 10,
+    "updatedAt": "2026-11-16T17:54:08Z",
+    "url": "https://github.com/judicialmind/legal-agents"
+  },
+  {
+    "description": "Repo for talk \"Learnings of Building Legal Agents\" at AI Engineering Stockholm 23/4 2025",
+    "forksCount": 3,
+    "fullName": "MarcusElwin/ai-eng-sto-learnings-legal-agents",
+    "isArchived": false,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "pushedAt": "2025-04-23T14:36:33Z",
+    "stargazersCount": 10,
+    "updatedAt": "2025-10-16T07:53:20Z",
+    "url": "https://github.com/MarcusElwin/ai-eng-sto-learnings-legal-agents"
+  },
+  {
+    "fullName": "Open-Source-Legal/OpenContracts",
+    "description": "The open document intelligence platform for builders and hackers - DMS for the agentic world",
+    "stargazersCount": 1572,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-05T00:59:30Z",
+    "isArchived": false,
+    "url": "https://github.com/Open-Source-Legal/OpenContracts",
+    "forksCount": 204,
+    "pushedAt": "2026-12-04T16:34:11Z"
+  },
+  {
+    "fullName": "lawglance/lawglance",
+    "description": "A free open source RAG based AI legal assistant.",
+    "stargazersCount": 344,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-01T16:46:08Z",
+    "isArchived": false,
+    "url": "https://github.com/lawglance/lawglance",
+    "forksCount": 91,
+    "pushedAt": "2026-09-21T18:37:58Z"
+  },
+  {
+    "fullName": "HazyResearch/legalbench",
+    "description": "An open science effort to benchmark legal reasoning in foundation models",
+    "stargazersCount": 663,
+    "language": "Python",
+    "license": null,
+    "updatedAt": "2026-12-04T13:58:28Z",
+    "isArchived": false,
+    "url": "https://github.com/HazyResearch/legalbench",
+    "forksCount": 102,
+    "pushedAt": "2026-03-30T05:23:35Z"
+  },
+  {
+    "fullName": "zeroentropy-ai/legalbenchrag",
+    "description": "This is the repo for the LegalBench-RAG Paper: https://arxiv.org/abs/2408.10343. ",
+    "stargazersCount": 221,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-11-27T12:33:30Z",
+    "isArchived": false,
+    "url": "https://github.com/zeroentropy-ai/legalbenchrag",
+    "forksCount": 26,
+    "pushedAt": "2025-05-30T22:34:54Z"
+  },
+  {
+    "fullName": "LexPredict/lexpredict-lexnlp",
+    "description": "LexNLP by LexPredict",
+    "stargazersCount": 802,
+    "language": "Jupyter Notebook",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    },
+    "updatedAt": "2026-11-30T19:52:50Z",
+    "isArchived": false,
+    "url": "https://github.com/LexPredict/lexpredict-lexnlp",
+    "forksCount": 198,
+    "pushedAt": "2024-05-27T14:36:17Z"
+  },
+  {
+    "fullName": "The-Atticus-Project/cuad",
+    "description": "CUAD (NeurIPS 2021)",
+    "stargazersCount": 580,
+    "language": "Python",
+    "license": null,
+    "updatedAt": "2026-12-03T22:25:33Z",
+    "isArchived": false,
+    "url": "https://github.com/The-Atticus-Project/cuad",
+    "forksCount": 178,
+    "pushedAt": "2023-07-13T07:38:23Z"
+  },
+  {
+    "fullName": "PKU-YuanGroup/ChatLaw",
+    "description": "ChatLaw\uff1aA Powerful LLM Tailored for Chinese Legal. \u4e2d\u6587\u6cd5\u5f8b\u5927\u6a21\u578b",
+    "stargazersCount": 7641,
+    "language": null,
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    },
+    "updatedAt": "2026-12-04T03:59:50Z",
+    "isArchived": false,
+    "url": "https://github.com/PKU-YuanGroup/ChatLaw",
+    "forksCount": 624,
+    "pushedAt": "2025-01-04T15:29:26Z"
+  },
+  {
+    "fullName": "infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "stargazersCount": 95176,
+    "language": "Go",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-05T02:47:22Z",
+    "isArchived": false,
+    "url": "https://github.com/infiniflow/ragflow",
+    "forksCount": 11507,
+    "pushedAt": "2026-12-04T15:32:39Z"
+  },
+  {
+    "fullName": "onyx-dot-app/onyx",
+    "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+    "stargazersCount": 33668,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "updatedAt": "2026-12-05T01:18:55Z",
+    "isArchived": false,
+    "url": "https://github.com/onyx-dot-app/onyx",
+    "forksCount": 4795,
+    "pushedAt": "2026-12-05T02:51:37Z"
+  },
+  {
+    "fullName": "docling-project/docling",
+    "description": "Get your documents ready for gen AI",
+    "stargazersCount": 71455,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-05T01:47:44Z",
+    "isArchived": false,
+    "url": "https://github.com/docling-project/docling",
+    "forksCount": 5530,
+    "pushedAt": "2026-12-04T16:23:28Z"
+  },
+  {
+    "fullName": "Unstructured-IO/unstructured",
+    "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+    "stargazersCount": 15817,
+    "language": "HTML",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-03T23:15:33Z",
+    "isArchived": false,
+    "url": "https://github.com/Unstructured-IO/unstructured",
+    "forksCount": 1418,
+    "pushedAt": "2026-12-05T00:26:46Z"
+  },
+  {
+    "fullName": "datalab-to/marker",
+    "description": "Convert PDF to markdown + JSON quickly with high accuracy",
+    "stargazersCount": 41184,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-05T01:07:53Z",
+    "isArchived": false,
+    "url": "https://github.com/datalab-to/marker",
+    "forksCount": 2985,
+    "pushedAt": "2026-12-04T22:00:19Z"
+  },
+  {
+    "fullName": "langchain-ai/langgraph",
+    "description": "Build resilient agents.",
+    "stargazersCount": 45839,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-05T02:58:20Z",
+    "isArchived": false,
+    "url": "https://github.com/langchain-ai/langgraph",
+    "forksCount": 7942,
+    "pushedAt": "2026-12-04T22:46:06Z"
+  },
+  {
+    "fullName": "letta-ai/letta",
+    "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+    "stargazersCount": 25650,
+    "language": null,
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-05T01:24:30Z",
+    "isArchived": false,
+    "url": "https://github.com/letta-ai/letta",
+    "forksCount": 2702,
+    "pushedAt": "2026-10-18T22:28:04Z"
+  },
+  {
+    "fullName": "UKGovernmentBEIS/inspect_ai",
+    "description": "Inspect: A framework for large language model evaluations",
+    "stargazersCount": 3424,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-04T22:23:55Z",
+    "isArchived": false,
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "forksCount": 1020,
+    "pushedAt": "2026-12-05T00:47:23Z"
+  },
+  {
+    "fullName": "vibrantlabsai/ragas",
+    "description": "Supercharge Your LLM Application Evaluations \ud83d\ude80",
+    "stargazersCount": 16547,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-05T02:56:24Z",
+    "isArchived": false,
+    "url": "https://github.com/vibrantlabsai/ragas",
+    "forksCount": 1893,
+    "pushedAt": "2026-11-14T03:06:20Z"
+  },
+  {
+    "fullName": "promptfoo/promptfoo",
+    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+    "stargazersCount": 28009,
+    "language": "TypeScript",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-05T02:28:24Z",
+    "isArchived": false,
+    "url": "https://github.com/promptfoo/promptfoo",
+    "forksCount": 2928,
+    "pushedAt": "2026-12-05T02:57:54Z"
+  },
+  {
+    "fullName": "guardrails-ai/guardrails",
+    "description": "Adding guardrails to large language models.",
+    "stargazersCount": 7668,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-05T00:05:11Z",
+    "isArchived": false,
+    "url": "https://github.com/guardrails-ai/guardrails",
+    "forksCount": 754,
+    "pushedAt": "2026-12-01T22:04:48Z"
+  },
+  {
+    "fullName": "NVIDIA-NeMo/Guardrails",
+    "description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+    "stargazersCount": 7638,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "updatedAt": "2026-12-05T02:29:50Z",
+    "isArchived": false,
+    "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "forksCount": 930,
+    "pushedAt": "2026-12-04T16:17:19Z"
+  },
+  {
+    "fullName": "protectai/llm-guard",
+    "description": "The Security Toolkit for LLM Interactions",
+    "stargazersCount": 3223,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-05T01:58:07Z",
+    "isArchived": true,
+    "url": "https://github.com/protectai/llm-guard",
+    "forksCount": 479,
+    "pushedAt": "2026-07-08T23:58:40Z"
+  },
+  {
+    "fullName": "data-privacy-stack/presidio",
+    "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
+    "stargazersCount": 12196,
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-04T19:59:30Z",
+    "isArchived": false,
+    "url": "https://github.com/data-privacy-stack/presidio",
+    "forksCount": 1492,
+    "pushedAt": "2026-11-28T15:37:12Z"
+  },
+  {
+    "fullName": "BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "stargazersCount": 64510,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "updatedAt": "2026-12-05T02:23:11Z",
+    "isArchived": false,
+    "url": "https://github.com/BerriAI/litellm",
+    "forksCount": 13825,
+    "pushedAt": "2026-12-05T02:57:33Z"
+  },
+  {
+    "fullName": "vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "stargazersCount": 98226,
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "updatedAt": "2026-12-05T02:42:37Z",
+    "isArchived": false,
+    "url": "https://github.com/vllm-project/vllm",
+    "forksCount": 25745,
+    "pushedAt": "2026-12-05T02:46:28Z"
+  },
+  {
+    "fullName": "pgvector/pgvector",
+    "description": "Open-source vector similarity search for Postgres",
+    "stargazersCount": 23930,
+    "language": "C",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "updatedAt": "2026-12-04T23:56:37Z",
+    "isArchived": false,
+    "url": "https://github.com/pgvector/pgvector",
+    "forksCount": 1423,
+    "pushedAt": "2026-12-04T21:35:48Z"
+  },
+  {
+    "fullName": "temporalio/temporal",
+    "description": "Temporal service",
+    "stargazersCount": 24883,
+    "language": "Go",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "updatedAt": "2026-12-05T02:39:56Z",
+    "isArchived": false,
+    "url": "https://github.com/temporalio/temporal",
+    "forksCount": 2193,
+    "pushedAt": "2026-12-05T02:54:46Z"
+  },
+  {
+    "fullName": "frappe/hrms",
+    "description": "Open Source HR and Payroll Software",
+    "stargazersCount": 9197,
+    "language": "Python",
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    },
+    "updatedAt": "2026-12-05T01:00:49Z",
+    "isArchived": false,
+    "url": "https://github.com/frappe/hrms",
+    "forksCount": 2941,
+    "pushedAt": "2026-12-04T14:11:26Z"
+  },
+  {
+    "fullName": "orangehrm/orangehrm",
+    "description": "OrangeHRM is a comprehensive Human Resource Management (HRM) System that captures  all the essential functionalities required for any enterprise. ",
+    "stargazersCount": 1166,
+    "language": "PHP",
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    },
+    "updatedAt": "2026-12-01T15:19:39Z",
+    "isArchived": false,
+    "url": "https://github.com/orangehrm/orangehrm",
+    "forksCount": 774,
+    "pushedAt": "2026-11-20T18:00:09Z"
+  },
+  {
+    "fullName": "odoo/odoo",
+    "description": "Odoo. Open Source Apps To Grow Your Business.",
+    "stargazersCount": 56324,
+    "language": "Python",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "updatedAt": "2026-12-05T02:45:29Z",
+    "isArchived": false,
+    "url": "https://github.com/odoo/odoo",
+    "forksCount": 34491,
+    "pushedAt": "2026-12-05T02:39:49Z"
+  }
+]

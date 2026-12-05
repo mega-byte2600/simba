@@ -13,7 +13,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Unit tests
-        run: python3 -m unittest discover -s bench/tests -t . -v
+        run: |
+          python3 -m unittest discover -s bench/tests -t . -v
+          python3 -m unittest discover -s tests -t . -v
       - name: Credential scan
         run: python3 scripts/audit.py
       - name: Coverage report

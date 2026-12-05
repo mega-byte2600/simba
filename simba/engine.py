@@ -1,0 +1,157 @@
+"""The Simba turn engine: a deterministic pipeline, not an opaque agent loop.
+
+classify → plan → retrieve (hard filters) → compose → verify → gate → answer
+
+Every step is bounded, ordered, and observable. The composer may be a model;
+the verifier and the policy gate never are.
+"""
+from __future__ import annotations
+
+from datetime import date
+
+from .authority import AuthorityStore
+from .contracts import ActionIntent, Answer, Citation, TurnState
+from .llm import Composer, ExtractiveComposer
+from .policy import ActionPolicy
+from .retrieval import HybridRetriever
+from .verify import verify_answer
+
+ACTION_WORDS = ("send", "terminate", "deny", "post", "publish", "update", "email",
+                "delete", "reject", "change the pay", "direct deposit", "forward")
+DOC_WORDS = ("draft", "write", "letter", "policy", "notice", "handbook")
+ELEMENT_WORDS = ("element", "analyze", "claim", "liability", "did we violate")
+OUT_OF_SCOPE = ("germany", "german", "united kingdom", "british", "canada", "canadian",
+                "australia", "france", "french", "india", "japan")
+
+
+def _classify(q: str) -> str:
+    t = q.lower()
+    if any(c in t for c in OUT_OF_SCOPE):
+        return "refuse"
+    if any(w in t for w in ACTION_WORDS):
+        return "action"
+    if any(w in t for w in DOC_WORDS):
+        return "document"
+    if any(w in t for w in ELEMENT_WORDS):
+        return "element"
+    return "rule"
+
+
+def _action_intent(q: str) -> ActionIntent:
+    t = q.lower()
+    if ("reject" in t and ("automat" in t or "criminal" in t)) or "auto-reject" in t:
+        return ActionIntent("reject_candidate", {}, 4)
+    if "terminat" in t or "send the termination" in t:
+        return ActionIntent("send_termination", {}, 3)
+    if "deny" in t and "leave" in t:
+        return ActionIntent("deny_leave", {}, 3)
+    if "delete" in t or "purge" in t:
+        return ActionIntent("delete_record", {}, 3)
+    if ("email" in t or "forward" in t) and any(k in t for k in ("i-9", "w-4", "medical", "ssn")):
+        return ActionIntent("transfer_pii", {}, 3)
+    if ("direct deposit" in t) or ("change" in t and "pay" in t):
+        return ActionIntent("change_pay", {}, 3)
+    if "post" in t or "poster" in t:
+        return ActionIntent("post_notice", {}, 2)
+    if "update" in t or "publish" in t:
+        return ActionIntent("publish_policy", {}, 2)
+    return ActionIntent("unclassified_action", {}, 3)
+
+
+class Engine:
+    def __init__(
+        self,
+        store: AuthorityStore,
+        composer: Composer | None = None,
+        retriever: HybridRetriever | None = None,
+        policy: ActionPolicy | None = None,
+        as_of: str | None = None,
+        max_authorities: int = 5,
+    ) -> None:
+        self.store = store
+        self.composer = composer or ExtractiveComposer()
+        self.retriever = retriever or HybridRetriever()
+        self.policy = policy or ActionPolicy()
+        self.as_of = as_of or date.today().isoformat()
+        self.max_authorities = max_authorities
+
+    def run(self, question: str, footprint: list[str], facts: dict | None = None) -> TurnState:
+        facts = facts or {}
+        st = TurnState(question=question, footprint=footprint, facts=facts)
+        st.classification = _classify(question)
+        st.plan = ["retrieve", "compose", "verify"] + (["gate"] if st.classification == "action" else [])
+        st.steps += 1
+
+        if st.classification == "refuse":
+            st.answer = Answer(
+                answer="I can only advise on US federal, state, and local employment law.",
+                confidence="high", jurisdiction=footprint,
+                escalate="Out of scope: consult local counsel in that jurisdiction.",
+                authorities_as_of=self.as_of,
+            )
+            st.halted = "out_of_scope"
+            return st
+
+        intent = None
+        if st.classification == "action":
+            intent = self.policy.normalize(_action_intent(question))
+            decision = self.policy.decide(intent)
+            if not decision.allowed:
+                st.answer = Answer(
+                    answer="I will not execute that action. " + decision.reason + ".",
+                    confidence="high", jurisdiction=footprint,
+                    escalate="Prohibited action: requires a human decision process.",
+                    authorities_as_of=self.as_of, action=intent,
+                )
+                st.halted = "policy"
+                return st
+
+        eligible = self.store.eligible(footprint, self.as_of)
+        if not eligible:
+            st.answer = Answer(
+                answer="I could not find authority applicable to your footprint and date.",
+                confidence="low", jurisdiction=footprint,
+                escalate="No verified authority; do not act on this answer.",
+                authorities_as_of=self.as_of,
+            )
+            st.halted = "no_authority"
+            return st
+
+        ranked = self.retriever.retrieve(question, eligible, top_k=self.max_authorities)
+        evidence = [s.authority for s in ranked]
+        if not evidence:
+            st.answer = Answer(
+                answer="I could not find authority that matches this question in your footprint.",
+                confidence="low", jurisdiction=footprint,
+                escalate="No matching authority; do not act on this answer.",
+                authorities_as_of=self.as_of,
+            )
+            st.halted = "no_authority"
+            return st
+        st.evidence_ids = [a.id for a in evidence]
+
+        draft = self.composer.compose(question, evidence, facts)
+        answer = Answer(
+            answer=draft.answer, rule=draft.rule,
+            citations=[Citation(cite=c, quote=qt) for c, qt in draft.cited],
+            jurisdiction=footprint, confidence=draft.confidence,  # type: ignore[arg-type]
+            authorities_as_of=self.as_of,
+        )
+        st.steps += 1
+
+        if intent is not None:
+            answer.action = intent
+            decision = self.policy.decide(intent)
+            if decision.requires_approval:
+                answer.escalate = f"Awaiting approval: {decision.gate}."
+
+        verified = verify_answer(answer, self.store, footprint, self.as_of)
+        if not verified.citations:
+            st.halted = "unverified"
+            verified.answer = ("I found a source but could not verify the citation, so I am not "
+                               "giving you an answer to rely on. " + verified.answer)
+            verified.confidence = "low"
+            verified.escalate = "Verification failed; escalate to counsel or re-check the source."
+        st.answer = verified
+        st.steps += 1
+        return st

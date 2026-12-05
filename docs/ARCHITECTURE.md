@@ -1,6 +1,6 @@
 # Simba — Architecture Decision Record
 
-**Status:** proposed · **Date:** 2026-12-04 · **Scope:** US employment law, SMB 1–500 employees, conversational + agentic
+**Status:** accepted; engine skeleton implemented (7 tests) · **Date:** 2026-12-04 · **Scope:** US employment law, SMB 1–500 employees, conversational + agentic
 
 This document answers one question: *what is Simba actually built on, and why
 that and not something else?* It is a decision record, not a wish list. Where
@@ -13,7 +13,8 @@ something is not built yet, it says so.
 | Research dossier (market, law, curriculum, OSS, regulatory) | done |
 | ELAB benchmark harness, 64 items, scorers, citation checks | done |
 | Architecture decisions (this document) | proposed |
-| Application runtime — API, retrieval, agent, UI | **not built** |
+| Application runtime — engine core | **skeleton built** (`simba/`: contracts, authority store, BM25, verifier, policy, pipeline; 7 tests) |
+| Application runtime — API, UI, persistence, connectors | **not built** |
 | Content pipeline (attorney-authored authorities, templates) | **not started** |
 
 No user-facing product exists yet. That is deliberate: the benchmark and the
