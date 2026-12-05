@@ -58,7 +58,7 @@ class TestCli(unittest.TestCase):
         self.assertEqual(json.loads(out)["footprint"], ["US", "US-CA"])
 
     def test_human_output_names_evidence_and_source(self):
-        _, out, _ = run(["ask", "How long must someone work to be FMLA eligible?",
+        _, out, _ = run(["ask", "How many months must an employee work before leave eligibility?",
                          "--corpus", str(self.corpus), "--state", "OH", "--employees", "40"])
         self.assertIn("EVIDENCE", out)
         self.assertIn("[verified] 29 C.F.R. § 825.110", out)

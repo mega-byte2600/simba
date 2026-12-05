@@ -42,9 +42,9 @@ python3 -m simba ask "We have 40 employees in Ohio. Does the FMLA apply to us?" 
 - Benchmark harness: working; gold-oracle 1.000, refusal floor 0.054.
 - Citation verification: 45/45 checkable citations resolve, 3/3 quotes verbatim,
   28 state-code citations marked manual.
-- Authority ingest: eCFR, point-in-time, 10 federal regulations in the corpus.
-- Engine: cited answers from primary law; deterministic FMLA coverage check;
-  CLI with text and JSON output (45 tests).
+- Authority ingest: eCFR (point-in-time) and U.S. Code (GPO); 14 authorities.
+- Engine: cited answers from primary law; 5 deterministic coverage rules (FMLA,
+  Title VII, ADA, ADEA, WARN); CLI with text and JSON output (53 tests).
 - Model bake-off: blocked on API credentials by design (no credential-store reads).
 - SMB scope: fixed at 1–500 employees.
 

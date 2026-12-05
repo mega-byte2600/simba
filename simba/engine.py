@@ -13,7 +13,7 @@ from .authority import AuthorityStore
 from .contracts import ActionIntent, Answer, Citation, TurnState
 from .llm import Composer, ExtractiveComposer
 from .policy import ActionPolicy
-from .retrieval import HybridRetriever
+from .retrieval import HybridRetriever, tokenize
 from .verify import verify_answer
 import simba.coverage as coverage
 
@@ -23,6 +23,19 @@ DOC_WORDS = ("draft", "write", "letter", "policy", "notice", "handbook")
 ELEMENT_WORDS = ("element", "analyze", "claim", "liability", "did we violate")
 OUT_OF_SCOPE = ("germany", "german", "united kingdom", "british", "canada", "canadian",
                 "australia", "france", "french", "india", "japan")
+
+# Words that appear in almost every provision; sharing them is not topical relevance.
+GENERIC_TERMS = {"employer", "employee", "employees", "person", "persons", "act",
+                 "section", "means", "term", "terms", "require", "requires", "required",
+                 "provide", "provides", "applicable", "subchapter", "chapter", "give",
+                 "gives", "need", "needs", "have", "has", "many", "much", "get"}
+
+
+def _draft_on_topic(question: str, draft) -> bool:
+    """A retrieved paragraph may only join a verified threshold if it shares at
+    least two substantive terms with the question."""
+    q = {t for t in tokenize(question) if t not in GENERIC_TERMS and not t.isdigit()}
+    return len(q & set(tokenize(draft.rule))) >= 2
 
 
 def _classify(q: str) -> str:
@@ -129,10 +142,18 @@ class Engine:
             )
             st.halted = "no_authority"
             return st
-        st.evidence_ids = [a.id for a in evidence]
 
         findings = coverage.evaluate(question, facts, self.store, footprint, self.as_of)
         st.coverage = findings
+        # A threshold rule names the controlling provision; retrieval may rank it out.
+        have = {a.id for a in evidence}
+        for f in findings:
+            if f.authority_id and f.authority_id not in have:
+                a = self.store.get(f.authority_id)
+                if a is not None:
+                    evidence.insert(0, a)
+                    have.add(a.id)
+        st.evidence_ids = [a.id for a in evidence]
 
         draft = self.composer.compose(question, evidence, facts)
         answer = Answer(
@@ -142,24 +163,35 @@ class Engine:
             authorities_as_of=self.as_of,
         )
         if findings:
-            # A grounded threshold answer outranks a retrieved paragraph: say it first.
-            finding = findings[0]
+            # Grounded threshold answers outrank a retrieved paragraph: say them first.
             cov = [c for f in findings if (c := f.as_citation()) is not None]
             seen = {(c.cite, c.quote) for c in cov}
-            if finding.status == "not_covered":
-                # The entitlement does not apply to this employer; quoting it would mislead.
-                answer.answer = (finding.sentence + "\n\nNext step: this federal law does not "
-                                 "cover you, but state law or your own handbook may still give "
-                                 "a right. Check both before deciding.")
+            all_negative = all(f.status == "not_covered" for f in findings)
+            block = "\n".join(f.sentence for f in findings)
+            if all_negative:
+                # No quoted entitlement binds this employer; quoting it would mislead.
+                answer.answer = (block + "\n\nNext step: the federal law(s) above do not "
+                                 "cover you, but state law or your own handbook may still "
+                                 "give a right. Check both before deciding.")
                 answer.rule = ""
                 answer.citations = cov
                 answer.confidence = "high"
                 answer.escalate = answer.escalate or (
-                    "Confirm state and local leave law for your footprint.")
+                    "Confirm state and local law for your footprint.")
             else:
-                answer.answer = finding.sentence + "\n\n" + answer.answer
+                # Only append the retrieved paragraph when the extractor is confident it is
+                # on point; a medium-confidence guess next to a verified threshold misleads.
                 answer.citations = cov + [c for c in answer.citations
                                           if (c.cite, c.quote) not in seen]
+                if _draft_on_topic(question, draft):
+                    answer.answer = block + "\n\n" + answer.answer
+                else:
+                    answer.answer = block
+                    answer.rule = ""
+                    answer.citations = cov
+                    answer.escalate = answer.escalate or (
+                        "Coverage is confirmed. Ask about the specific duty (notice, "
+                        "certification, pay, reinstatement) for the operative rule.")
         st.steps += 1
 
         if intent is not None:

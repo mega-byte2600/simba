@@ -22,7 +22,12 @@ from datetime import date, timedelta
 from .authority import Authority
 
 ECFR_FULL = "https://www.ecfr.gov/api/versioner/v1/full/{as_of}/title-{title}.xml"
+USC_LINK = "https://www.govinfo.gov/link/uscode/{title}/{section}"
 USER_AGENT = "simba-corpus/0.1 (authority ingestion; contact: project owner)"
+
+# GPO wraps every section in the same navigation boilerplate; none of it is law.
+USC_BOILERPLATE = ("U.S.C. Title", "United States Code,", "CHAPTER ", "SUBCHAPTER ",
+                   "Sec. ", "From the U.S. Government Publishing Office", "www.gpo.gov")
 
 
 class IngestError(RuntimeError):
@@ -116,3 +121,89 @@ def build_authority(title: int, section: str, as_of: str | None = None,
                     timeout: int = 45) -> Authority:
     payload, served = fetch_ecfr_section(title, section, as_of, timeout)
     return parse_ecfr_section(payload, title, section, served)
+
+
+# --------------------------------------------------------------------------
+# U.S. Code via GPO (govinfo). The link service resolves an edition PDF; the
+# sibling HTML is the same section and keeps paragraph structure.
+# --------------------------------------------------------------------------
+
+def usc_citation(title: int, section: str) -> str:
+    return f"{title} U.S.C. § {section}"
+
+
+def usc_authority_id(title: int, section: str) -> str:
+    return f"usc-{title}-{section}"
+
+
+def _usc_html_url(title: int, section: str, timeout: int = 45) -> str:
+    req = urllib.request.Request(
+        USC_LINK.format(title=title, section=section),
+        headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/pdf"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            final = resp.geturl()
+    except Exception as exc:
+        raise IngestError(f"title {title} U.S.C. § {section}: link failed: {exc}") from exc
+    if "/pdf/" not in final:
+        raise IngestError(f"title {title} U.S.C. § {section}: unexpected target {final}")
+    return final.replace("/pdf/", "/html/").replace(".pdf", ".htm")
+
+
+def _paragraphs(html_text: str, statutory_only: bool = False) -> list[str]:
+    out = []
+    for match in re.finditer(r"<p([^>]*)>(.*?)</p>", html_text, re.S | re.I):
+        if statutory_only:
+            attrs = match.group(1)
+            cls = re.search(r'class="([^"]*)"', attrs)
+            if not cls or "statutory-body" not in cls.group(1):
+                continue
+        text = _clean(re.sub(r"<[^>]+>", "", match.group(2)))
+        if text:
+            out.append(text)
+    return out
+
+
+def parse_usc_section(html_text: bytes | str, title: int, section: str,
+                      source_url: str | None = None,
+                      retrieved_at: str | None = None) -> Authority:
+    if isinstance(html_text, bytes):
+        html_text = html_text.decode("utf-8", errors="ignore")
+    # GPO marks the operative text with statutory-body classes and puts amendment
+    # notes, editorial notes and source credits in note-body. Only the former is law.
+    paragraphs = _paragraphs(html_text, statutory_only=True)
+    if not paragraphs:
+        paragraphs = [p for p in _paragraphs(html_text)
+                      if not any(p.startswith(prefix) for prefix in USC_BOILERPLATE)]
+    body = " ".join(paragraphs)
+    if not body or len(body) < 40:
+        raise IngestError(f"title {title} U.S.C. § {section}: no statutory text found")
+    return Authority(
+        id=usc_authority_id(title, section),
+        citation=usc_citation(title, section),
+        text=body,
+        jurisdiction="US",
+        authority_type="statute",
+        status="in_force",
+        source_url=source_url or f"https://www.govinfo.gov/link/uscode/{title}/{section}",
+        retrieved_at=retrieved_at or date.today().isoformat(),
+    )
+
+
+def fetch_usc_section(title: int, section: str, timeout: int = 45) -> tuple[bytes, str]:
+    url = _usc_html_url(title, section, timeout)
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            payload = resp.read()
+            if resp.headers.get("Content-Encoding") == "gzip" or payload[:2] == b"\x1f\x8b":
+                payload = gzip.decompress(payload)
+            return payload, url
+    except Exception as exc:
+        raise IngestError(f"title {title} U.S.C. § {section}: fetch failed: {exc}") from exc
+
+
+def build_usc_authority(title: int, section: str, timeout: int = 45) -> Authority:
+    payload, url = fetch_usc_section(title, section, timeout)
+    return parse_usc_section(payload, title, section, url)

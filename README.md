@@ -10,12 +10,13 @@ a deterministic coverage check first, then the rule, then the quoted source.
 
 ## What works today
 
-- **Cited answers from primary law.** 10 federal regulations ingested from
-  eCFR at a point-in-time date; every quote is checked verbatim against the
+- **Cited answers from primary law.** 10 federal regulations from eCFR and 4
+  U.S. Code sections from GPO; every quote is checked verbatim against the
   source before it is shown.
-- **Coverage check before doctrine.** "We have 40 employees in Ohio. Does the
-  FMLA apply?" is answered from the 50-employee threshold, with 29 C.F.R.
-  § 825.104 quoted, not from a retrieved paragraph.
+- **Coverage check before doctrine.** Five threshold rules — FMLA, Title VII,
+  ADA, ADEA, WARN — answer "does this law apply to me" from the headcount, with
+  the controlling sentence quoted. Missing facts produce "unclear", never a
+  guess.
 - **Refusal is a designed outcome.** Out-of-scope questions, missing authority,
   and unverified citations end in "I can't verify that," with the reason.
 - **Action policy.** Typed actions carry risk tiers 0–4; tier 4 is refused by
@@ -29,7 +30,7 @@ the current baseline.
 
 ```bash
 make corpus    # fetch federal authorities from eCFR into data/authorities/
-make test      # 45 tests: engine, corpus, ingest, CLI, bench invariants
+make test      # 53 tests: engine, corpus, ingest, coverage, CLI, bench invariants
 make bench     # gold-oracle 1.000 + refusal floor
 make verify    # citation checks against eCFR / Cornell LII
 make audit     # fail on credential-like strings
@@ -83,9 +84,10 @@ docs/                  architecture, BML plan and loop logs, ecosystem scan
 
 ## Limits, stated plainly
 
-- The corpus is 10 federal regulations. State law is not ingested yet, so a
+- The corpus is 14 federal authorities. State law is not ingested yet, so a
   state-specific question will correctly refuse rather than guess.
 - No model is wired in. The extractive composer quotes real text and cannot
-  invent a citation, but it does not reason across authorities.
+  invent a citation, but it does not reason across authorities: it answers
+  coverage and single-span duty questions, not multi-step analysis.
 - All 64 benchmark items are `draft_unreviewed`. Nothing here is a legal opinion
   or a release gate until an employment attorney and an SHRM-SCP sign them off.

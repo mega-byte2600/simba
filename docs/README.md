@@ -11,6 +11,7 @@ Read in this order.
 | `lean/BML-PLAN.md` | Hypotheses, experiments, thresholds, kill criteria |
 | `lean/LOOP-2.md` | What loop 2 built, measured, learned |
 | `lean/LOOP-3.md` | Corpus ingest, CLI, coverage check; 3/3 FMLA threshold items |
+| `lean/LOOP-4.md` | U.S. Code ingest, 5 threshold rules; 5/5 statute items |
 | `lean/INTERVIEW-SCRIPT.md` | SMB interview script and scoring sheet |
 | `../research/` | Market, academic, MBA, OSS, regulatory, requirements dossier |
 | `../bench/README.md` | ELAB benchmark: items, metrics, citation verification |

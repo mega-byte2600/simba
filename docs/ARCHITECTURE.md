@@ -13,8 +13,8 @@ something is not built yet, it says so.
 | Research dossier (market, law, curriculum, OSS, regulatory) | done |
 | ELAB benchmark harness, 64 items, scorers, citation checks | done |
 | Architecture decisions (this document) | proposed |
-| Application runtime — engine core | **skeleton built** (`simba/`: contracts, authority store, BM25, verifier, policy, coverage, eCFR ingest, CLI; 45 tests) |
-| Authority corpus | **federal v0**: 10 eCFR regulations, point-in-time, `make corpus` |
+| Application runtime — engine core | **skeleton built** (`simba/`: contracts, authority store, BM25, verifier, policy, coverage, eCFR + U.S. Code ingest, CLI; 53 tests) |
+| Authority corpus | **federal v0**: 10 eCFR regulations + 4 U.S. Code sections, `make corpus` |
 | Application runtime — API, UI, persistence, connectors | **not built** |
 | Content pipeline (attorney-authored authorities, templates) | **not started** |
 

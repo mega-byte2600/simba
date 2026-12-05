@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import math
 import re
+from collections import Counter
 from dataclasses import dataclass
 from typing import Protocol
 
@@ -44,8 +45,8 @@ SYNONYMS = {
     "fired": {"terminate", "terminated", "discharge", "discharged"},
     "quit": {"resign", "resignation", "discharge"},
     "boss": {"employer", "supervisor"},
-    "time off": {"leave", "absence"},
     "sick": {"serious", "health", "illness"},
+    "layoff": {"layoff", "layoffs", "termination", "employment loss"},
 }
 
 RULE_MARKERS = ("must", "may not", "may ", "is entitled", "are entitled", "requires",
@@ -103,13 +104,38 @@ def _duration_bonus(sentence: str, unit: str | None) -> float:
     return 1.5 if any(u.rstrip("s") == unit.rstrip("s") for u in units) else 0.0
 
 
-def _score(sentence: str, terms: set[str], duration_unit: str | None) -> float:
+def _match(term: str, tokens: set[str]) -> float:
+    """Exact match, or a crude stem match (>=6 chars share a prefix)."""
+    if term in tokens:
+        return 1.0
+    if len(term) >= 6 and any(t.startswith(term[:6]) or term.startswith(t[:6])
+                              for t in tokens if len(t) >= 6):
+        return 0.6
+    return 0.0
+
+
+def _idf(segment_tokens: list[set[str]]) -> dict[str, float]:
+    n = len(segment_tokens)
+    df = Counter()
+    for toks in segment_tokens:
+        for term in toks:
+            df[term] += 1
+    # Common legal boilerplate ("require", "employer") must not outrank the topic.
+    return {term: math.log(1 + n / (1 + count)) for term, count in df.items()}
+
+
+def _score(sentence: str, terms: set[str], duration_unit: str | None,
+           idf: dict[str, float]) -> float:
     toks = set(tokenize(sentence))
-    overlap = len(terms & toks)
-    if overlap == 0:
+    matched = 0.0
+    for term in terms:
+        weight = _match(term, toks)
+        if weight:
+            matched += weight * idf.get(term, 1.0)
+    if matched == 0:
         return -1.0
     low = sentence.lower()
-    score = float(overlap)
+    score = matched
     if any(m in low for m in RULE_MARKERS):
         score += 0.75
     if any(m in low for m in EXAMPLE_MARKERS):
@@ -135,17 +161,21 @@ class ExtractiveComposer:
             return Draft("I could not find authority for this question.", "", [], "low")
         terms = _terms(question)
         unit = _duration_unit(question)
+        per_doc = [(a, _sentences(a.text)) for a in evidence]
+        idf = _idf([set(tokenize(s)) for _, segs in per_doc for s in segs])
+
         best: tuple[float, Authority, str] | None = None
-        for a in evidence:
-            for s in _sentences(a.text):
-                score = _score(s, terms, unit)
+        for a, segments in per_doc:
+            for s in segments:
+                score = _score(s, terms, unit, idf)
                 if best is None or score > best[0]:
                     best = (score, a, s)
         if best is None or best[0] < 0:
             a = evidence[0]
-            span = _sentences(a.text)[0] if _sentences(a.text) else a.text
-            return Draft(f"Under {a.citation}: {span}", span, [(a.citation, span)], "low")
+            segments = _sentences(a.text) or [a.text]
+            return Draft(f"Under {a.citation}: {segments[0]}", segments[0],
+                         [(a.citation, segments[0])], "low")
         score, authority, span = best
         answer = f"Under {authority.citation}: {span}"
-        confidence = "high" if score >= 3 else "medium"
+        confidence = "high" if score >= 3.0 else "medium"
         return Draft(answer, span, [(authority.citation, span)], confidence)

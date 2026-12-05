@@ -1,7 +1,7 @@
 import unittest
 
 from simba import Authority, AuthorityStore, Engine
-from simba.coverage import FMLA_QUOTE, evaluate, evaluate_rule, RULES
+from simba.coverage import FMLA_QUOTE, RULES, evaluate, evaluate_rule
 
 
 def store() -> AuthorityStore:
@@ -14,6 +14,11 @@ def store() -> AuthorityStore:
                   "entitlement is limited to a total of 12 workweeks of leave.",
                   "US"),
     ])
+
+
+def all_rules_store() -> AuthorityStore:
+    return AuthorityStore([Authority(r.authority_id, r.citation, r.quote, "US")
+                           for r in RULES])
 
 
 class TestCoverageRules(unittest.TestCase):
@@ -55,6 +60,48 @@ class TestCoverageRules(unittest.TestCase):
         self.assertEqual(len(found), 1)
 
 
+class TestStatuteRules(unittest.TestCase):
+    def rule(self, rule_id):
+        return next(r for r in RULES if r.id == rule_id)
+
+    def finding(self, rule_id, employees, question="x"):
+        f = evaluate_rule(self.rule(rule_id), {"employees": employees},
+                          all_rules_store(), ["US"], "2026-12-05")
+        assert f is not None, rule_id
+        return f
+
+    def test_title_vii_thresholds(self):
+        self.assertEqual(self.finding("title-vii-employer-coverage", 14).status, "not_covered")
+        self.assertEqual(self.finding("title-vii-employer-coverage", 15).status, "covered")
+
+    def test_ada_threshold(self):
+        self.assertEqual(self.finding("ada-employer-coverage", 15).status, "covered")
+
+    def test_adea_threshold(self):
+        self.assertEqual(self.finding("adea-employer-coverage", 19).status, "not_covered")
+        self.assertEqual(self.finding("adea-employer-coverage", 20).status, "covered")
+
+    def test_warn_threshold(self):
+        self.assertEqual(self.finding("warn-employer-coverage", 99).status, "not_covered")
+        self.assertEqual(self.finding("warn-employer-coverage", 100).status, "covered")
+
+    def test_every_rule_quote_verifies_against_its_authority(self):
+        from simba.contracts import Answer, Citation
+        from simba.verify import verify_answer
+        store = all_rules_store()
+        for r in RULES:
+            checked = verify_answer(
+                Answer(answer="x", citations=[Citation(r.citation, quote=r.quote)]),
+                store, ["US"], "2026-12-05")
+            self.assertEqual(len(checked.citations), 1, r.id)
+            self.assertTrue(checked.citations[0].verified, r.id)
+
+    def test_short_keyword_needs_word_boundary(self):
+        found = evaluate("Do we need a worksite in Canada?", {"employees": 50},
+                         all_rules_store(), ["US"], "2026-12-05")
+        self.assertEqual(found, [])
+
+
 class TestEngineCoverage(unittest.TestCase):
     def test_coverage_leads_the_answer_and_is_cited_verbatim(self):
         st = Engine(store(), as_of="2026-12-05").run(
@@ -75,6 +122,32 @@ class TestEngineCoverage(unittest.TestCase):
         assert ans is not None
         self.assertEqual(st.coverage, [])
         self.assertNotIn("FMLA coverage", ans.answer)
+
+    def test_multiple_statute_findings_suppress_unrelated_draft(self):
+        st = Engine(all_rules_store(), as_of="2026-12-05").run(
+            "We have 12 employees. Can we be sued for race discrimination?", ["US-OH"],
+            {"employees": 12})
+        ans = st.answer
+        assert ans is not None
+        statuses = {f.law: f.status for f in st.coverage}
+        self.assertEqual(statuses, {"Title VII": "not_covered"})
+        self.assertIn("Title VII coverage: no", ans.answer)
+        self.assertNotIn("Under 42 U.S.C.", ans.answer)
+        self.assertTrue(all(c.verified for c in ans.citations))
+
+
+    def test_off_topic_draft_rejected_next_to_threshold(self):
+        from simba import Draft
+        from simba.engine import _draft_on_topic
+        q = ("We are laying off 60 people at our plant in Ohio. "
+             "Do we have to give WARN notice?")
+        unrelated = Draft("x", "An employer wishing to change to another alternative "
+                               "is required to give at least 60 days notice to all "
+                               "employees, and the transition must take place.", [])
+        related = Draft("x", "An employer must provide 60 days notice before a plant "
+                             "closing affecting 50 or more employees at a single site.", [])
+        self.assertFalse(_draft_on_topic(q, unrelated))
+        self.assertTrue(_draft_on_topic(q, related))
 
 
 if __name__ == "__main__":

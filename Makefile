@@ -9,6 +9,7 @@ test:
 
 corpus:
 	python3 scripts/fetch_ecfr.py --defaults
+	python3 scripts/fetch_usc.py --defaults
 
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'
