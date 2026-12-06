@@ -8,3 +8,7 @@ bench/.cache/
 
 # generated: client bundle for the Pages demo (built by scripts/build_pages.py)
 web/engine/
+
+# local pilot database
+data/*.db
+data/*.db-journal

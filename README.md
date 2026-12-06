@@ -114,8 +114,10 @@ curl -s -X POST localhost:8000/v1/answers -H 'content-type: application/json' -d
     "states":["OH"],"employees":12}'
 ```
 
-`/v1/answers` returns the answer contract plus a `coverage` array. There is no
-authentication yet; it is a development surface, not a deployed service.
+`/v1/answers` returns the answer contract plus a `coverage` array. Without a key
+it is stateless. With a tenant key it persists answers, meters usage, and
+appends to a hash-chained audit log. Tenant creation, keys, and the audit
+endpoints are documented in `docs/API-TENANCY.md`.
 
 ## Model composer
 
