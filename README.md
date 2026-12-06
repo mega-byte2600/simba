@@ -92,6 +92,10 @@ The demo is static: Pyodide loads the same engine modules and corpus into the
 browser and answers questions locally. Nothing is sent to a server. It is a
 public copy of the engine; the source repository stays private.
 
+It is installable: `manifest.webmanifest` + `sw.js` cache the shell, engine and
+corpus, so it opens standalone from the home screen and works offline after the
+first load (iOS: Share → Add to Home Screen; web push needs that step too).
+
 GitHub Pages cannot run Python on the server, so this is a client-side build of
 the real engine, not the FastAPI service. When there is a customer, investor or
 funding for a dedicated URL, `render.yaml` / `simba/api.py` is the path.

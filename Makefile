@@ -18,16 +18,17 @@ serve:
 	.venv/bin/uvicorn simba.api:app --reload --port 8000
 
 SIMBA_DEMO_DIR ?= ../simba-demo
+GIT ?= $(shell test -x /opt/homebrew/bin/git && echo /opt/homebrew/bin/git || echo git)
 
 # Rebuild the client bundle and publish it to the public Pages repo.
 pages:
 	python3 scripts/build_pages.py
-	cp web/index.html web/app.js web/.nojekyll $(SIMBA_DEMO_DIR)/
-	rm -rf $(SIMBA_DEMO_DIR)/engine
-	cp -R web/engine $(SIMBA_DEMO_DIR)/engine
-	git -C $(SIMBA_DEMO_DIR) add -A
-	git -C $(SIMBA_DEMO_DIR) commit -m "Update demo bundle" || true
-	git -C $(SIMBA_DEMO_DIR) push
+	cp web/index.html web/app.js web/.nojekyll web/manifest.webmanifest web/sw.js $(SIMBA_DEMO_DIR)/
+	rm -rf $(SIMBA_DEMO_DIR)/engine $(SIMBA_DEMO_DIR)/icons
+	cp -R web/engine web/icons $(SIMBA_DEMO_DIR)/
+	$(GIT) -C $(SIMBA_DEMO_DIR) add -A
+	$(GIT) -C $(SIMBA_DEMO_DIR) commit -m "Update demo bundle" || true
+	$(GIT) -C $(SIMBA_DEMO_DIR) push
 
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'

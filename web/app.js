@@ -143,5 +143,45 @@ document.getElementById("ask").addEventListener("submit", (ev) => {
   }
 });
 
+// --- PWA: service worker, install prompt, offline state ---
+const installEl = document.getElementById("install");
+const offlineEl = document.getElementById("offline");
+let deferredPrompt = null;
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").then(() => {
+    document.documentElement.dataset.sw = "registered";
+    return navigator.serviceWorker.ready;
+  }).then(() => {
+    document.documentElement.dataset.sw = "ready";
+  }).catch((err) => {
+    document.documentElement.dataset.sw = "failed";
+    console.warn("service worker failed", err);
+  });
+}
+
+window.addEventListener("beforeinstallprompt", (ev) => {
+  ev.preventDefault();
+  deferredPrompt = ev;
+  if (installEl) installEl.hidden = false;
+});
+
+if (installEl) {
+  installEl.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    installEl.hidden = true;
+  });
+}
+
+function setOffline() {
+  if (offlineEl) offlineEl.hidden = navigator.onLine;
+}
+window.addEventListener("online", setOffline);
+window.addEventListener("offline", setOffline);
+setOffline();
+
 goEl.disabled = true;
 boot();
