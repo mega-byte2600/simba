@@ -5,3 +5,6 @@ __pycache__/
 research/sources/raw/*.html
 bench/results/nous-*
 bench/.cache/
+
+# generated: client bundle for the Pages demo (built by scripts/build_pages.py)
+web/engine/

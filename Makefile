@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit verify corpus ask coverage-check serve
+.PHONY: bench test build clean audit verify corpus ask coverage-check serve pages
 
 build:
 	python3 -m bench.build_items
@@ -16,6 +16,18 @@ coverage-check:
 
 serve:
 	.venv/bin/uvicorn simba.api:app --reload --port 8000
+
+SIMBA_DEMO_DIR ?= ../simba-demo
+
+# Rebuild the client bundle and publish it to the public Pages repo.
+pages:
+	python3 scripts/build_pages.py
+	cp web/index.html web/app.js web/.nojekyll $(SIMBA_DEMO_DIR)/
+	rm -rf $(SIMBA_DEMO_DIR)/engine
+	cp -R web/engine $(SIMBA_DEMO_DIR)/engine
+	git -C $(SIMBA_DEMO_DIR) add -A
+	git -C $(SIMBA_DEMO_DIR) commit -m "Update demo bundle" || true
+	git -C $(SIMBA_DEMO_DIR) push
 
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'

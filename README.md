@@ -84,6 +84,24 @@ docs/                  architecture, BML plan and loop logs, ecosystem scan
 6. Teach the analysis.
 7. Every action is reversible or approved.
 
+## Live demo (GitHub Pages)
+
+**https://mega-byte2600.github.io/simba-demo/**
+
+The demo is static: Pyodide loads the same engine modules and corpus into the
+browser and answers questions locally. Nothing is sent to a server. It is a
+public copy of the engine; the source repository stays private.
+
+GitHub Pages cannot run Python on the server, so this is a client-side build of
+the real engine, not the FastAPI service. When there is a customer, investor or
+funding for a dedicated URL, `render.yaml` / `simba/api.py` is the path.
+
+Rebuild and publish the demo:
+
+```bash
+make pages        # builds web/engine, syncs ../simba-demo, commits, pushes
+```
+
 ## HTTP API
 
 ```bash
