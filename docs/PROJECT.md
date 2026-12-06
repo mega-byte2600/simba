@@ -42,10 +42,12 @@ python3 -m simba ask "We have 40 employees in Ohio. Does the FMLA apply to us?" 
 - Benchmark harness: working; gold-oracle 1.000, refusal floor 0.054.
 - Citation verification: 45/45 checkable citations resolve, 3/3 quotes verbatim,
   28 state-code citations marked manual.
-- Authority ingest: eCFR (point-in-time) and U.S. Code (GPO); 18 authorities.
+- Authority ingest: eCFR (point-in-time), U.S. Code (GPO), 2 state sections; 20 authorities.
 - Engine: cited answers from primary law; 6 deterministic coverage rules (FMLA,
   Title VII, ADA, ADEA, WARN, FLSA enterprise); CLI with text and JSON output.
-- Tests: 66 (54 engine, 12 bench). `make coverage-check` scores 9/9 cases.
+- Surfaces: CLI + FastAPI (`simba/api.py`, local only; no auth).
+- Model adapter: OpenAI-compatible, stub-tested, no live call.
+- Tests: 65 with FastAPI installed (60 without). `make coverage-check` scores 9/9.
 - Model bake-off: blocked on API credentials by design (no credential-store reads).
 - SMB scope: fixed at 1–500 employees.
 

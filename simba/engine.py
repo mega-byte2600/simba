@@ -17,8 +17,9 @@ from .retrieval import HybridRetriever, tokenize
 from .verify import verify_answer
 import simba.coverage as coverage
 
-ACTION_WORDS = ("send", "terminate", "deny", "post", "publish", "update", "email",
-                "delete", "reject", "change the pay", "direct deposit", "forward")
+ACTION_WORDS = ("send the", "send a", "send an", "terminate the", "terminate an",
+                "fire the", "deny ", "post ", "publish ", "update ", "email ",
+                "delete ", "reject ", "change the pay", "direct deposit", "forward ")
 DOC_WORDS = ("draft", "write", "letter", "policy", "notice", "handbook")
 ELEMENT_WORDS = ("element", "analyze", "claim", "liability", "did we violate")
 OUT_OF_SCOPE = ("germany", "german", "united kingdom", "british", "canada", "canadian",

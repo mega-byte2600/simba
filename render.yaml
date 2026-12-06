@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: simba-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn simba.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: SIMBA_CORPUS_DIR
+        value: data/authorities
+      - key: SIMBA_COMPOSER
+        value: extractive

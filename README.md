@@ -30,8 +30,9 @@ the current baseline.
 
 ```bash
 make corpus    # fetch federal authorities from eCFR into data/authorities/
-make test      # 66 tests: engine, corpus, ingest, coverage, CLI, bench invariants
+make test      # 65 tests: engine, corpus, ingest, coverage, CLI, API, bench
 make coverage-check  # 9/9 coverage cases vs bench gold, exits nonzero on drift
+make serve     # HTTP API on :8000 (needs .venv; see API below)
 make bench     # gold-oracle 1.000 + refusal floor
 make verify    # citation checks against eCFR / Cornell LII
 make audit     # fail on credential-like strings
@@ -83,10 +84,42 @@ docs/                  architecture, BML plan and loop logs, ecosystem scan
 6. Teach the analysis.
 7. Every action is reversible or approved.
 
+## HTTP API
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+make serve                      # http://127.0.0.1:8000
+curl -s localhost:8000/health
+curl -s -X POST localhost:8000/v1/answers -H 'content-type: application/json' -d \
+  '{"question":"We have 12 employees in Ohio. Can we be sued for race discrimination?",
+    "states":["OH"],"employees":12}'
+```
+
+`/v1/answers` returns the answer contract plus a `coverage` array. There is no
+authentication yet; it is a development surface, not a deployed service.
+
+## Model composer
+
+The engine ships with an offline extractive composer. A model can be placed
+behind the same interface, but it may only quote the evidence it is given; every
+citation is still resolved and every quote checked verbatim.
+
+```bash
+export SIMBA_MODEL_BASE_URL=https://api.openai.com/v1
+export SIMBA_MODEL_API_KEY=...
+export SIMBA_MODEL=gpt-4o-mini
+python3 -m simba ask "..." --composer model
+```
+
+No model call has been made in this repository yet: no credentials are present.
+The adapter is tested against a local stub server.
+
 ## Limits, stated plainly
 
-- The corpus is 18 federal authorities. State law is not ingested yet, so a
-  state-specific question will correctly refuse rather than guess.
+- The corpus is 20 authorities: 18 federal plus Cal. Lab. Code § 201 and
+  N.Y. Lab. Law § 191. Other states are not ingested, so those questions
+  refuse rather than guess.
 - No model is wired in. The extractive composer quotes real text and cannot
   invent a citation, but it does not reason across authorities: it answers
   coverage and single-span duty questions, not multi-step analysis.

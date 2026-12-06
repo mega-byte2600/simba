@@ -56,11 +56,31 @@ RULE_MARKERS = ("must", "may not", "may ", "is entitled", "are entitled", "requi
                 "is required", "shall", "is prohibited", "is limited to", "allows")
 EXAMPLE_MARKERS = ("for example", "e.g.", "for instance", "suppose", "illustrat",
                    "hypothetical", "such as")
+# Subordinate clauses carve out, defer, or condition the rule; they are rarely the answer.
+SUBORDINATE_MARKERS = ("provided, however", "provided that", "notwithstanding",
+                       "shall be deemed", "except as", "before the conclusion",
+                       "does not apply", "shall not be required")
 DURATION_Q = re.compile(r"\bhow (long|many (months?|weeks?|days?|hours?|years?))\b", re.I)
 TIME_EXPR = re.compile(r"\b\d[\d,.]*\s*(months?|weeks?|days?|hours?|years?|workdays?)\b", re.I)
 ENUMERATOR = re.compile(r"\s+(?=\(\d+[a-z]?\)\s)")
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z(\u00a7])")
 MAX_QUOTE = 420
+
+# A named state is a scoping instruction, not a keyword. "In California" should
+# outrank a federal provision that happens to share vocabulary.
+STATE_NAMES = {
+    "US-AL": {"alabama"}, "US-AK": {"alaska"}, "US-AZ": {"arizona"},
+    "US-CA": {"california"}, "US-CO": {"colorado"}, "US-CT": {"connecticut"},
+    "US-DE": {"delaware"}, "US-DC": {"district of columbia", "washington dc"},
+    "US-FL": {"florida"}, "US-GA": {"georgia"}, "US-HI": {"hawaii"},
+    "US-IL": {"illinois"}, "US-IN": {"indiana"}, "US-MA": {"massachusetts"},
+    "US-MD": {"maryland"}, "US-MI": {"michigan"}, "US-MN": {"minnesota"},
+    "US-MO": {"missouri"}, "US-NJ": {"new jersey"}, "US-NV": {"nevada"},
+    "US-NY": {"new york"}, "US-NC": {"north carolina"}, "US-OH": {"ohio"},
+    "US-OR": {"oregon"}, "US-PA": {"pennsylvania"}, "US-SC": {"south carolina"},
+    "US-TN": {"tennessee"}, "US-TX": {"texas"}, "US-VA": {"virginia"},
+    "US-WA": {"washington"}, "US-WI": {"wisconsin"},
+}
 
 
 def _sentences(text: str) -> list[str]:
@@ -143,6 +163,9 @@ def _score(sentence: str, terms: set[str], duration_unit: str | None,
         score += 0.75
     if any(m in low for m in EXAMPLE_MARKERS):
         score -= 2.0
+    subordinate = sum(1 for m in SUBORDINATE_MARKERS if m in low)
+    if subordinate:
+        score -= min(4.5, 1.5 * subordinate)
     if sentence.rstrip().endswith(":"):
         score -= 1.0                      # a lead-in, not a rule
     if sentence.startswith("\u00a7"):
@@ -150,6 +173,14 @@ def _score(sentence: str, terms: set[str], duration_unit: str | None,
     score += _duration_bonus(sentence, duration_unit)
     score -= max(0.0, len(sentence) - MAX_QUOTE) / 400.0
     return score
+
+
+def _named_state_bonus(question: str, authority: Authority) -> float:
+    names = STATE_NAMES.get(authority.jurisdiction)
+    if not names:
+        return 0.0
+    q = " " + question.lower() + " "
+    return 2.5 if any(n in q for n in names) else 0.0
 
 
 class ExtractiveComposer:
@@ -169,8 +200,13 @@ class ExtractiveComposer:
 
         best: tuple[float, Authority, str] | None = None
         for a, segments in per_doc:
-            for s in segments:
-                score = _score(s, terms, unit, idf)
+            state_bonus = _named_state_bonus(question, a)
+            for i, s in enumerate(segments):
+                score = _score(s, terms, unit, idf) + state_bonus
+                if i == 0 and state_bonus:
+                    # A named state makes the section's lead sentence the operative rule;
+                    # later sentences are carve-outs and exceptions.
+                    score += 2.0
                 if best is None or score > best[0]:
                     best = (score, a, s)
         if best is None or best[0] < 0:

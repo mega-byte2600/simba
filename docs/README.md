@@ -13,6 +13,7 @@ Read in this order.
 | `lean/LOOP-3.md` | Corpus ingest, CLI, coverage check; 3/3 FMLA threshold items |
 | `lean/LOOP-4.md` | U.S. Code ingest, 5 threshold rules; 5/5 statute items |
 | `lean/LOOP-5.md` | Duty provisions, FLSA rule, automated coverage scorer; 9/9 |
+| `lean/LOOP-6.md` | Remote, API, state corpus, model adapter; what is live vs wired |
 | `lean/INTERVIEW-SCRIPT.md` | SMB interview script and scoring sheet |
 | `../research/` | Market, academic, MBA, OSS, regulatory, requirements dossier |
 | `../bench/README.md` | ELAB benchmark: items, metrics, citation verification |

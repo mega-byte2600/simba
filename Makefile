@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit verify corpus ask coverage-check
+.PHONY: bench test build clean audit verify corpus ask coverage-check serve
 
 build:
 	python3 -m bench.build_items
@@ -13,6 +13,9 @@ corpus:
 
 coverage-check:
 	python3 -m bench.coverage_eval
+
+serve:
+	.venv/bin/uvicorn simba.api:app --reload --port 8000
 
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'

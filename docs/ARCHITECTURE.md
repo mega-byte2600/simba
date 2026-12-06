@@ -15,7 +15,8 @@ something is not built yet, it says so.
 | Architecture decisions (this document) | proposed |
 | Application runtime — engine core | **skeleton built** (`simba/`: contracts, authority store, BM25, verifier, policy, coverage, eCFR + U.S. Code ingest, CLI; 54 tests) |
 | Authority corpus | **federal v0**: 10 eCFR regulations + 8 U.S. Code sections, `make corpus` |
-| Application runtime — API, UI, persistence, connectors | **not built** |
+| Application runtime — API | **dev only**: FastAPI + `/v1/answers`, no auth/tenancy |
+| Application runtime — UI, persistence, connectors | **not built** |
 | Content pipeline (attorney-authored authorities, templates) | **not started** |
 
 No user-facing product exists yet. That is deliberate: the benchmark and the

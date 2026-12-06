@@ -131,3 +131,22 @@ def save_authorities(path: str | Path, authorities: list[Authority]) -> int:
 
 def store_from_file(path: str | Path, strict: bool = True) -> AuthorityStore:
     return AuthorityStore(load_authorities(path, strict=strict))
+
+
+def load_dir(directory: str | Path, pattern: str = "*.jsonl",
+             strict: bool = True) -> list[Authority]:
+    """Load every corpus file in a directory, refusing duplicate ids across files."""
+    paths = sorted(Path(directory).glob(pattern))
+    out: list[Authority] = []
+    seen: dict[str, Path] = {}
+    for p in paths:
+        for a in load_authorities(p, strict=strict):
+            if a.id in seen:
+                raise ValueError(f"duplicate id {a.id!r}: {seen[a.id]} and {p}")
+            seen[a.id] = p
+            out.append(a)
+    return out
+
+
+def store_from_dir(directory: str | Path, strict: bool = True) -> AuthorityStore:
+    return AuthorityStore(load_dir(directory, strict=strict))

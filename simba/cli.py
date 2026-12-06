@@ -16,10 +16,25 @@ import sys
 from pathlib import Path
 
 from .authority import AuthorityStore
-from .corpus import load_authorities
+from .corpus import load_authorities, load_dir
 from .engine import Engine
+from .llm import ExtractiveComposer
+from .model import ModelError, OpenAICompatibleComposer
 
-DEFAULT_CORPUS = Path("data/authorities/federal.jsonl")
+DEFAULT_DIR = Path("data/authorities")
+DEFAULT_CORPUS = DEFAULT_DIR / "federal.jsonl"
+
+
+def _load(paths: list[str]) -> list:
+    if not paths:
+        if not DEFAULT_DIR.exists():
+            return []
+        return load_dir(DEFAULT_DIR)
+    out = []
+    for raw in paths:
+        p = Path(raw)
+        out.extend(load_dir(p) if p.is_dir() else load_authorities(p))
+    return out
 
 
 def _footprint(states: list[str]) -> list[str]:
@@ -100,9 +115,14 @@ def _wrap(text: str, width: int = 76, indent: str = "  ") -> list[str]:
 
 
 def _cmd_ask(args) -> int:
-    path = Path(args.corpus)
-    if not path.exists():
-        print(f"corpus not found: {path}\nGenerate it with: make corpus", file=sys.stderr)
+    try:
+        authority_list = _load(args.corpus)
+    except (OSError, ValueError) as exc:
+        print(f"corpus not found: {exc}", file=sys.stderr)
+        return 1
+    if not authority_list:
+        print(f"no corpus found under {DEFAULT_DIR}\nGenerate it with: make corpus",
+              file=sys.stderr)
         return 1
     try:
         facts = _facts(args.fact, args.employees)
@@ -112,7 +132,14 @@ def _cmd_ask(args) -> int:
     footprint = _footprint(args.state)
     facts.setdefault("states", [f[3:] for f in footprint if f.startswith("US-")])
 
-    engine = Engine(AuthorityStore(load_authorities(path)), as_of=args.as_of)
+    composer = ExtractiveComposer()
+    if args.composer == "model":
+        try:
+            composer = OpenAICompatibleComposer()
+        except ModelError as exc:
+            print(f"model composer unavailable: {exc}", file=sys.stderr)
+            return 1
+    engine = Engine(AuthorityStore(authority_list), composer=composer, as_of=args.as_of)
     st = engine.run(args.question, footprint, facts)
 
     if args.json:
@@ -142,7 +169,7 @@ def _cmd_corpus(args) -> int:
     if not path.exists():
         print(f"corpus not found: {path}\nGenerate it with: make corpus", file=sys.stderr)
         return 1
-    auths = load_authorities(path)
+    auths = load_dir(path) if path.is_dir() else load_authorities(path)
     print(f"{path}: {len(auths)} authorities")
     by_j: dict[str, int] = {}
     by_t: dict[str, int] = {}
@@ -163,19 +190,21 @@ def build_parser() -> argparse.ArgumentParser:
 
     ask = sub.add_parser("ask", help="ask one question and get a cited answer")
     ask.add_argument("question")
-    ask.add_argument("--corpus", default=str(DEFAULT_CORPUS),
-                     help=f"authority corpus JSONL (default {DEFAULT_CORPUS})")
+    ask.add_argument("--corpus", action="append", default=[], metavar="PATH",
+                     help=f"corpus file or directory, repeatable (default {DEFAULT_DIR})")
     ask.add_argument("--state", action="append", default=[],
                      help="work state, repeatable (CA or US-CA)")
     ask.add_argument("--employees", type=int, default=None, help="headcount (1-500)")
     ask.add_argument("--fact", action="append", default=[], metavar="KEY=VALUE",
                      help="extra matter fact, repeatable")
     ask.add_argument("--as-of", dest="as_of", default=None, help="YYYY-MM-DD (default today)")
+    ask.add_argument("--composer", choices=["extractive", "model"], default="extractive",
+                     help="extractive (offline, default) or model (OpenAI-compatible endpoint)")
     ask.add_argument("--json", action="store_true", help="emit the answer contract as JSON")
     ask.set_defaults(func=_cmd_ask)
 
     corpus = sub.add_parser("corpus", help="summarize an authority corpus")
-    corpus.add_argument("path", nargs="?", default=str(DEFAULT_CORPUS))
+    corpus.add_argument("path", nargs="?", default=str(DEFAULT_DIR))
     corpus.set_defaults(func=_cmd_corpus)
     return p
 
