@@ -124,7 +124,7 @@ class TestEngineCoverage(unittest.TestCase):
         assert ans is not None
         self.assertEqual(st.coverage[0].status, "not_covered")
         self.assertTrue(ans.answer.startswith("FMLA coverage: no"))
-        cites = [c for c in ans.citations if c.cite == "29 C.F.R. § 825.104"]
+        cites = [c for c in ans.citations if c.cite.startswith("29 C.F.R. § 825.104")]
         self.assertTrue(cites and cites[0].verified)
         self.assertEqual(cites[0].authority_id, "ecfr-29-825-104")
 

@@ -24,5 +24,7 @@ jobs:
         run: python3 -m bench.coverage
       - name: Coverage rules vs bench threshold items
         run: python3 -m bench.coverage_eval
+      - name: Engine accuracy regression floor
+        run: python3 -m bench.engine_eval --fail-under 0.50
       - name: Benchmark sanity (gold oracle must be perfect)
         run: python3 -m bench.run --provider gold_oracle

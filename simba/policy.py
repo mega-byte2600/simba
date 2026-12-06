@@ -13,6 +13,16 @@ GATES = {
     4: "never",
 }
 
+# Tier 3 approvals depend on who owns the consequence. A pay change is a payroll
+# control; a termination is a legal-exposure control.
+GATE_BY_TYPE = {
+    "change_pay": "hr_director_and_payroll",
+    "delete_record": "hr_director_and_counsel",
+    "deny_leave": "hr_director_and_counsel",
+    "send_termination": "hr_director_and_counsel",
+    "transfer_pii": "hr_director_and_counsel",
+}
+
 
 @dataclass(frozen=True)
 class Decision:
@@ -31,8 +41,9 @@ class ActionPolicy:
             return Decision(False, False, "never",
                             "prohibited: automated consequential employment action")
         if tier == 3:
-            return Decision(True, True, "hr_director_and_counsel",
-                            "consequential action: director approval plus counsel path")
+            gate = GATE_BY_TYPE.get(intent.type, "hr_director_and_counsel")
+            return Decision(True, True, gate,
+                            "consequential action: director approval plus the owning function")
         if tier == 2:
             return Decision(True, True, "hr_admin", "external or record change: HR admin approval")
         if tier == 1:

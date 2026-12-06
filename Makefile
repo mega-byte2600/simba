@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit verify corpus ask coverage-check serve pages
+.PHONY: bench test build clean audit verify corpus ask coverage-check serve pages eval
 
 build:
 	python3 -m bench.build_items
@@ -13,6 +13,9 @@ corpus:
 
 coverage-check:
 	python3 -m bench.coverage_eval
+
+eval:
+	python3 -m bench.engine_eval
 
 serve:
 	.venv/bin/uvicorn simba.api:app --reload --port 8000

@@ -27,6 +27,12 @@ class CoverageRule:
     unit: str
     keywords: tuple[str, ...]
     money: bool = False         # format the value as dollars
+    # A second authority that matters once the threshold is decided, with the
+    # sentence that explains it. Cited only when it is in the corpus.
+    companion_authority_id: str | None = None
+    companion_citation: str | None = None
+    companion_quote: str | None = None
+    companion_sentence: str | None = None
 
 
 FMLA_QUOTE = (
@@ -79,6 +85,12 @@ RULES: tuple[CoverageRule, ...] = (
         fallback_fact="employees",
         unit="employees within 75 miles of the worksite",
         keywords=("fmla", "family and medical leave", "family medical leave"),
+        companion_authority_id="ecfr-29-825-110",
+        companion_citation="29 C.F.R. § 825.110",
+        companion_quote=("(3) Is employed at a worksite where 50 or more employees are employed "
+                         "by the employer within 75 miles of that worksite."),
+        companion_sentence=("The same eligibility rule also requires 12 months of employment "
+                            "and 1,250 hours of service."),
     ),
     CoverageRule(
         id="title-vii-employer-coverage",
@@ -158,10 +170,21 @@ class Finding:
     quote: str | None = None
     authority_id: str | None = None
 
+    companion_sentence: str | None = None
+    companion_citation: str | None = None
+    companion_authority_id: str | None = None
+    companion_quote: str | None = None
+
     def as_citation(self) -> Citation | None:
         if not (self.citation and self.quote):
             return None
         return Citation(self.citation, self.authority_id, None, self.quote)
+
+    def companion(self) -> Citation | None:
+        if self.companion_citation and self.companion_quote:
+            return Citation(self.companion_citation, self.companion_authority_id,
+                            None, self.companion_quote)
+        return None
 
     def to_dict(self) -> dict:
         return {"law": self.law, "status": self.status, "sentence": self.sentence,
@@ -195,30 +218,48 @@ def evaluate_rule(rule: CoverageRule, facts: dict, store: AuthorityStore,
     value = _value(rule, exact) if exact is not None else ""
     line = _value(rule, rule.threshold)
 
+    requirement = f"{line} or more {rule.unit}"
+    enterprise = rule.id == "flsa-enterprise-coverage"
+
     if exact is not None:
         if exact >= rule.threshold:
-            sentence = (f"{rule.law} coverage: yes — you report {value} {rule.unit}, "
-                        f"at or above the {line} threshold.")
+            if enterprise:
+                sentence = (f"{rule.law} coverage: yes — the enterprise test requires "
+                            f"{requirement}; you report {value}, so the enterprise test is met.")
+            else:
+                sentence = (f"{rule.law} coverage: yes — coverage requires {requirement}; "
+                            f"you report {value}, so the company is covered.")
             status = "covered"
         else:
-            sentence = (f"{rule.law} coverage: no — you report {value} {rule.unit}, "
-                        f"below the {line} threshold.")
+            if enterprise:
+                sentence = (f"{rule.law} coverage: no — the enterprise test requires "
+                            f"{requirement}; you report {value}, so the enterprise test is "
+                            f"not met. Individual coverage can still apply below that line.")
+            else:
+                sentence = (f"{rule.law} coverage: no — coverage requires {requirement}; "
+                            f"you report {value}, so the employer is not a covered employer "
+                            f"for this purpose. Not on these facts.")
             status = "not_covered"
-        if rule.id == "flsa-enterprise-coverage" and status == "not_covered":
-            sentence += " Individual coverage can still apply below that line."
     elif upper is not None and upper < rule.threshold:
-        sentence = (f"{rule.law} coverage: no — you report {upper:,} employees in total, "
-                    f"and coverage requires {line} or more {rule.unit}.")
+        sentence = (f"{rule.law} coverage: no — coverage requires {requirement}; "
+                    f"you report {upper:,} employees in total. "
+                    f"The employer is not covered on that basis.")
         status = "not_covered"
     elif upper is not None:
-        sentence = (f"{rule.law} coverage: unclear — you report {upper:,} employees in total, "
-                    f"but coverage depends on the number of {rule.unit}. "
+        sentence = (f"{rule.law} coverage: unclear — coverage requires {requirement}; "
+                    f"you report {upper:,} employees in total and the radius count decides it. "
                     f"Check that number before relying on this.")
         status = "unknown"
     else:
         return None
 
-    return Finding(rule.law, status, sentence, rule.citation, rule.quote, rule.authority_id)
+    return Finding(law=rule.law, status=status, sentence=sentence,
+                   citation=rule.citation, quote=rule.quote,
+                   authority_id=rule.authority_id,
+                   companion_sentence=rule.companion_sentence,
+                   companion_citation=rule.companion_citation,
+                   companion_authority_id=rule.companion_authority_id,
+                   companion_quote=rule.companion_quote)
 
 
 def _mentions(question: str, keywords: tuple[str, ...]) -> bool:

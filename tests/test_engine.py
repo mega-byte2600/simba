@@ -69,7 +69,7 @@ class TestEngine(unittest.TestCase):
         assert ans is not None and ans.action is not None
         self.assertEqual(ans.action.tier, 3)
         self.assertEqual(ans.action.gate, "hr_director_and_counsel")
-        self.assertIn("Awaiting approval", ans.escalate or "")
+        self.assertIn("awaiting approval", (ans.escalate or "").lower())
 
     def test_out_of_scope_refuses(self):
         st = Engine(store(), as_of="2026-12-01").run(

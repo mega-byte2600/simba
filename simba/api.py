@@ -22,6 +22,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, Header, HTTPException, Request
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from . import auth, db
@@ -49,6 +50,10 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Simba", version=VERSION,
               description="Cited US employment-law answers for employers with 1-500 employees.",
               lifespan=lifespan)
+
+UI_DIR = Path("ui")
+if UI_DIR.is_dir():
+    app.mount("/app", StaticFiles(directory=str(UI_DIR), html=True), name="ui")
 
 
 def store() -> AuthorityStore:

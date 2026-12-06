@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simba — workspace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div>
+      <div class="brand">Simba<span>.</span></div>
+      <div class="muted">Cited employment-law answers · pilot workspace</div>
+    </div>
+    <div class="status" id="conn">not connected</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <aside>
+      <section class="card" id="setup">
+        <h1 style="font-size:18px">Connect</h1>
+        <p class="sub" style="margin-bottom:6px">Paste a tenant key from the API.</p>
+        <label for="base">API base</label>
+        <input id="base" value="http://127.0.0.1:8000">
+        <label for="key">Tenant API key</label>
+        <input id="key" type="password" placeholder="sk_simba_…" autocomplete="off">
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <button id="save">Save</button>
+          <button id="clear" class="ghost">Clear</button>
+        </div>
+        <p class="muted" id="setupMsg" style="margin-top:10px"></p>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="history">History</button>
+          <button role="tab" aria-selected="false" data-tab="usage">Usage</button>
+          <button role="tab" aria-selected="false" data-tab="audit">Audit</button>
+        </div>
+        <div id="tab-history"><ul class="history" id="history"></ul><p class="muted" id="historyMsg"></p></div>
+        <div id="tab-usage" hidden><table id="usage"><tbody></tbody></table></div>
+        <div id="tab-audit" hidden><p class="muted" id="auditMsg"></p><pre id="audit" hidden></pre></div>
+      </section>
+    </aside>
+
+    <section>
+      <div class="card">
+        <h1>Does this law apply to us?</h1>
+        <p class="sub">Threshold first, then the rule, then the sentence it came from.</p>
+        <label for="q">Question</label>
+        <textarea id="q">We have 40 employees in Ohio. An employee asked for 12 weeks of leave after the birth of a child. Does the FMLA apply to us?</textarea>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px">
+          <div><label for="state">State</label>
+            <select id="state"><option value="">Federal only</option><option>CA</option><option>NY</option>
+            <option selected>OH</option><option>TX</option><option>PA</option><option>IL</option>
+            <option>FL</option><option>GA</option><option>MO</option></select></div>
+          <div><label for="employees">Employees</label><input id="employees" type="number" value="40" min="0"></div>
+          <div><label for="radius">Within 75 mi</label><input id="radius" type="number" min="0" placeholder="optional"></div>
+          <div><label for="volume">Gross volume</label><input id="volume" type="number" min="0" placeholder="optional"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;margin-top:12px">
+          <button id="ask">Get answer</button>
+          <span class="muted" id="status"></span>
+        </div>
+      </div>
+      <section id="result" style="margin-top:16px" hidden></section>
+    </section>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

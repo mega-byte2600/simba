@@ -65,6 +65,40 @@ def quote_present(quote: str, authority: Authority) -> bool:
     return bool(q) and q in norm(authority.text)
 
 
+_MARKER = re.compile(r"\(([a-z])\)|\((\d+)\)|\(([ivxlc]+)\)")
+
+
+def precise_citation(cite: str, quote: str | None, authority: Authority) -> str:
+    """Append the enclosing subsection markers to a section-level citation.
+
+    A quote taken from 825.110(a)(3) should be cited as 825.110(a)(3), not
+    825.110. Markers are read from the text before the quote, so the label
+    always matches the sentence actually quoted. Returns the input unchanged
+    when the quote cannot be located or the citation already has a subsection.
+    """
+    if not quote or "(" in cite:
+        return cite
+    idx = authority.text.find(quote.strip())
+    if idx < 0:
+        return cite
+    letter = number = roman = None
+    for m in _MARKER.finditer(authority.text[:idx]):
+        if m.group(1):
+            letter, number, roman = m.group(1), None, None
+        elif m.group(2):
+            number, roman = m.group(2), None
+        elif m.group(3):
+            roman = m.group(3)
+    if not letter:
+        return cite
+    suffix = f"({letter})"
+    if number:
+        suffix += f"({number})"
+    if roman:
+        suffix += f"({roman})"
+    return cite + suffix
+
+
 def verify_answer(answer: Answer, store: AuthorityStore, footprint: list[str], as_of: str) -> Answer:
     kept: list[Citation] = []
     for c in answer.citations:
@@ -75,7 +109,8 @@ def verify_answer(answer: Answer, store: AuthorityStore, footprint: list[str], a
         if c.quote and not quote_present(c.quote, auth):
             kept.append(Citation(c.cite, auth.id, c.pin, c.quote, False, "quote_not_in_source"))
             continue
-        kept.append(Citation(c.cite, auth.id, c.pin, c.quote, True, None))
+        kept.append(Citation(precise_citation(c.cite, c.quote, auth), auth.id,
+                             c.pin, c.quote, True, None))
     verified = [c for c in kept if c.verified]
     dropped = [c for c in kept if not c.verified]
     conf = answer.confidence

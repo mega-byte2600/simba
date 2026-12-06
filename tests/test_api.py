@@ -49,6 +49,12 @@ class TestApi(unittest.TestCase):
         self.assertEqual(body["coverage"][0]["law"], "Title VII")
         self.assertEqual(body["coverage"][0]["status"], "not_covered")
 
+    def test_workspace_ui_is_served(self):
+        r = self.client.get("/app/")
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("Simba", r.text)
+        self.assertEqual(self.client.get("/app/app.js").status_code, 200)
+
     def test_short_question_is_rejected(self):
         r = self.client.post("/v1/answers", json={"question": "hi"})
         self.assertEqual(r.status_code, 422)

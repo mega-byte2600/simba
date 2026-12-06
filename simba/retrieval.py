@@ -70,6 +70,32 @@ class BM25:
         return scored[:top_k]
 
 
+# HR terms with the same root but different surface forms. BM25 is exact-token,
+# so a question saying "harassed" misses a document saying "harassment".
+STEM_GROUPS = (
+    ("harass", "harassed", "harassment", "harassing", "harasser"),
+    ("discriminat", "discriminate", "discriminated", "discrimination", "discriminatory"),
+    ("terminat", "terminate", "terminated", "termination", "terminating"),
+    ("retaliat", "retaliate", "retaliated", "retaliation", "retaliatory"),
+    ("accommodat", "accommodate", "accommodated", "accommodation", "accommodations"),
+    ("compensat", "compensate", "compensated", "compensation"),
+    ("eligib", "eligible", "eligibility", "ineligible"),
+)
+_EXPANSION: dict[str, tuple[str, ...]] = {
+    word: group for group in STEM_GROUPS for word in group
+}
+
+
+def expand_query(query: str) -> str:
+    tokens = tokenize(query)
+    extra: list[str] = []
+    for token in tokens:
+        group = _EXPANSION.get(token)
+        if group:
+            extra.extend(w for w in group if w not in tokens)
+    return query + (" " + " ".join(dict.fromkeys(extra)) if extra else "")
+
+
 class HybridRetriever:
     """BM25 + optional reranker. Dense retrieval slots in as a second ranker."""
 
@@ -78,7 +104,7 @@ class HybridRetriever:
         self.reranker = reranker
 
     def retrieve(self, query: str, docs: list[Authority], top_k: int = 5) -> list[Scored]:
-        ranked = self.bm25.rank(query, docs, top_k=max(top_k * 3, top_k))
+        ranked = self.bm25.rank(expand_query(query), docs, top_k=max(top_k * 3, top_k))
         if self.reranker:
             ranked = self.reranker.rerank(query, ranked)
         return ranked[:top_k]

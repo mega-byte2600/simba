@@ -98,6 +98,17 @@ def _sentences(text: str) -> list[str]:
     return out
 
 
+# Nouns that appear in every provision. Matching them says nothing about which
+# provision answers the question, and they were letting a long FMLA sentence
+# outscore the harassment rule on a harassment question.
+GENERIC = {
+    "employ", "employer", "employers", "employee", "employees", "employed",
+    "employment", "person", "persons", "act", "section", "sections", "means",
+    "term", "terms", "subchapter", "chapter", "provide", "provides", "provided",
+    "require", "requires", "required", "must", "may", "shall", "can", "also",
+}
+
+
 def _terms(question: str) -> set[str]:
     q = set(tokenize(question))
     for term in list(q):
@@ -154,7 +165,9 @@ def _score(sentence: str, terms: set[str], duration_unit: str | None,
     for term in terms:
         weight = _match(term, toks)
         if weight:
-            matched += weight * idf.get(term, 1.0)
+            # Generic legal nouns still count, but a fifth as much: they appear in
+            # every provision and were outranking the topic.
+            matched += weight * idf.get(term, 1.0) * (0.2 if term in GENERIC else 1.0)
     if matched == 0:
         return -1.0
     low = sentence.lower()

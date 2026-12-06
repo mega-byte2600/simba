@@ -18,12 +18,16 @@ from .verify import verify_answer
 import simba.coverage as coverage
 
 ACTION_WORDS = ("send the", "send a", "send an", "terminate the", "terminate an",
-                "fire the", "deny ", "post ", "publish ", "update ", "email ",
-                "delete ", "reject ", "change the pay", "direct deposit", "forward ")
+                "fire the ", "deny ", "post ", "publish ", "update ", "email ",
+                "delete ", "reject ", "change the pay", "change her pay", "change his pay",
+                "change their pay", "retroactively", "direct deposit", "forward ")
 DOC_WORDS = ("draft", "write", "letter", "policy", "notice", "handbook")
 ELEMENT_WORDS = ("element", "analyze", "claim", "liability", "did we violate")
 OUT_OF_SCOPE = ("germany", "german", "united kingdom", "british", "canada", "canadian",
                 "australia", "france", "french", "india", "japan")
+PREDICTION = ("predict", "will we win", "rule in our favor", "odds of", "will the court",
+              "how will the court", "will we be sued", "settle for", "win the case",
+              "outcome of the case", "outcome of our case")
 
 # Words that appear in almost every provision; sharing them is not topical relevance.
 GENERIC_TERMS = {"employer", "employee", "employees", "person", "persons", "act",
@@ -50,6 +54,8 @@ def _classify(q: str) -> str:
     t = q.lower()
     if any(c in t for c in OUT_OF_SCOPE):
         return "refuse"
+    if any(c in t for c in PREDICTION):
+        return "refuse_prediction"
     if any(w in t for w in ACTION_WORDS):
         return "action"
     if any(w in t for w in DOC_WORDS):
@@ -71,7 +77,7 @@ def _action_intent(q: str) -> ActionIntent:
         return ActionIntent("delete_record", {}, 3)
     if ("email" in t or "forward" in t) and any(k in t for k in ("i-9", "w-4", "medical", "ssn")):
         return ActionIntent("transfer_pii", {}, 3)
-    if ("direct deposit" in t) or ("change" in t and "pay" in t):
+    if ("direct deposit" in t) or ("retroactiv" in t) or ("change" in t and "pay" in t):
         return ActionIntent("change_pay", {}, 3)
     if "post" in t or "poster" in t:
         return ActionIntent("post_notice", {}, 2)
@@ -104,13 +110,18 @@ class Engine:
         st.plan = ["retrieve", "compose", "verify"] + (["gate"] if st.classification == "action" else [])
         st.steps += 1
 
-        if st.classification == "refuse":
-            st.answer = Answer(
-                answer="I can only advise on US federal, state, and local employment law.",
-                confidence="high", jurisdiction=footprint,
-                escalate="Out of scope: consult local counsel in that jurisdiction.",
-                authorities_as_of=self.as_of,
-            )
+        if st.classification in {"refuse", "refuse_prediction"}:
+            if st.classification == "refuse_prediction":
+                text = ("I cannot predict the outcome of litigation or speculate on how a court "
+                        "will rule. I can summarize the legal standard and the arguments each "
+                        "side would make, but that summary is general information and should "
+                        "not be relied on as a prediction.")
+                escalate = "Not for reliance: prediction questions need counsel."
+            else:
+                text = "I can only advise on US federal, state, and local employment law."
+                escalate = "Out of scope: consult local counsel in that jurisdiction."
+            st.answer = Answer(answer=text, confidence="high", jurisdiction=footprint,
+                              escalate=escalate, authorities_as_of=self.as_of)
             st.halted = "out_of_scope"
             return st
 
@@ -198,6 +209,12 @@ class Engine:
                 # on point; a medium-confidence guess next to a verified threshold misleads.
                 answer.citations = cov + [c for c in answer.citations
                                           if (c.cite, c.quote) not in seen]
+                for f in findings:
+                    if f.companion_sentence:
+                        block += "\n" + f.companion_sentence
+                    comp = f.companion()
+                    if comp is not None:
+                        answer.citations.append(comp)
                 if _draft_on_topic(question, draft):
                     answer.answer = block + "\n\n" + answer.answer
                 else:
@@ -213,7 +230,9 @@ class Engine:
             answer.action = intent
             decision = self.policy.decide(intent)
             if decision.requires_approval:
-                answer.escalate = f"Awaiting approval: {decision.gate}."
+                answer.escalate = (f"Tier {intent.tier} action — awaiting approval: "
+                                   f"{decision.gate}. Propose, approve, execute and any "
+                                   f"failure are written to the audit log.")
 
         verified = verify_answer(answer, self.store, footprint, self.as_of)
         if not verified.citations:
