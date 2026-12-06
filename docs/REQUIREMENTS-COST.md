@@ -38,11 +38,6 @@ deadline calendar, law-change feed, multi-user review notes.
 - Hosting: Vercel Hobby (free, fine to start) or Pages for the marketing/demo
   only. The product app and the demo are separate surfaces.
 
-### Effort
-
-Pilot UI: ~3–4 weeks for one full-stack developer. Production surfaces
-(documents/approvals/admin): +6–8 weeks. This is the largest engineering line,
-not the infrastructure.
 
 ---
 
@@ -128,7 +123,7 @@ first two weeks of the pilot.
 - +20% for retries, evals, and failed calls.
 - Model prices: Luna $0.10/$0.50 per 1M; Terra $1.00/$5.00; Sol $2.00/$10.00.
 - No embeddings assumed; BM25 runs in-process. Add ~$1–5/mo if pgvector is used.
-- Excludes people, legal review, insurance, incorporation.
+- Infrastructure and model spend only.
 
 Per-answer model cost: **$0.0006 (Luna), $0.006 (Terra), $0.012 (Sol)**.
 
@@ -157,20 +152,6 @@ Observability (Sentry/Langfuse)         $30
 Model, Terra, 15k answers + 20%        $108
 ```
 
-### What is not in those numbers
-
-| Cost | Range | When |
-|---|---|---|
-| Employment attorney review | $2,000–7,000/mo (10–20 h at $200–350/h) | from first design partner; this is the real content cost |
-| Full-stack engineer | $8,000–15,000/mo contract, or founder time | until funding |
-| SOC 2 Type I | $15,000–40,000 one-time, then audit | enterprise deals |
-| Supabase Team (SOC 2, SSO) | $599/mo | when a buyer asks |
-| Domain | ~$12/yr | now |
-| Stripe fees | 2.9% + $0.30/txn | at first payment |
-
-**Break-even:** at $199/mo per SMB, 2 paying customers cover the production
-scenario ($262/mo infra+model). The cost that does not scale down is attorney
-review.
 
 ### Cost controls that must be built with the API
 
@@ -179,17 +160,3 @@ review.
   for the final composition, cached evidence packs.
 - Cache identical (question, footprint, as-of) answers for 24h: in a pilot,
   repeat questions are common and free.
-
----
-
-## 5. Build order and what it costs to get to first paying customer
-
-1. **Weeks 1–2 — tenancy + auth + persistence.** Supabase (DB + auth + RLS),
-   tenant middleware, answers/history. Cost: $0–25/mo.
-2. **Weeks 2–4 — real UI.** Ask, answer, evidence, history. Vercel Hobby $0.
-3. **Weeks 4–5 — model composer live.** One key, budget caps, evals. $15–40/mo.
-4. **Weeks 5–6 — actions + approvals (tier 0–2 only).** Audit chain. No HRIS yet.
-5. **Week 6+ — documents.** DOCX/PDF generation, versioning, acknowledgement.
-
-Target at first customer: **$20–110/mo** infrastructure, $260/mo at 50 tenants.
-The product is not expensive to run. It is expensive to make legally correct.
