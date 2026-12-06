@@ -8,6 +8,7 @@ Read in this order.
 | `PROJECT.md` | Name, repo plan, hygiene checklist |
 | `ARCHITECTURE.md` | Engine decision, component map, agentic design, infra, build slices |
 | `ECOSYSTEM-SCAN.md` | GitHub + literature scan, build-vs-borrow map, licensing |
+| `REQUIREMENTS-COST.md` | Frontend/backend/API middleware requirements and monthly cost |
 | `lean/BML-PLAN.md` | Hypotheses, experiments, thresholds, kill criteria |
 | `lean/LOOP-2.md` | What loop 2 built, measured, learned |
 | `lean/LOOP-3.md` | Corpus ingest, CLI, coverage check; 3/3 FMLA threshold items |
