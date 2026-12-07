@@ -29,6 +29,6 @@ jobs:
       - name: Static site is current
         run: |
           make pages
-          git diff --exit-code -- site/
+          git diff --exit-code -- docs/index.html docs/app.js docs/manifest.webmanifest docs/sw.js docs/icons docs/engine
       - name: Benchmark sanity (gold oracle must be perfect)
         run: python3 -m bench.run --provider gold_oracle

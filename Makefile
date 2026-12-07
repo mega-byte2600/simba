@@ -23,14 +23,14 @@ holdout:
 serve:
 	.venv/bin/uvicorn simba.api:app --reload --port 8000
 
-# Rebuild the static site served by GitHub Pages from /site.
+# Rebuild the static site served by GitHub Pages from /docs.
 pages:
 	python3 scripts/build_pages.py
-	rm -rf site/engine
-	cp web/index.html web/app.js web/manifest.webmanifest web/sw.js web/.nojekyll site/
-	rm -rf site/icons && cp -R web/icons site/icons
-	cp -R web/engine site/engine
-	@echo "site/ rebuilt - commit and push"
+	rm -rf docs/engine
+	cp web/index.html web/app.js web/manifest.webmanifest web/sw.js web/.nojekyll docs/
+	rm -rf docs/icons && cp -R web/icons docs/icons
+	cp -R web/engine docs/engine
+	@echo "docs/ site rebuilt - commit and push"
 
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'

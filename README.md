@@ -88,9 +88,9 @@ docs/                  architecture, BML plan and loop logs, ecosystem scan
 
 **https://mega-byte2600.github.io/simba/**
 
-One repository. Pages serves the built static site from `site/` — the engine and
+One repository. Pages serves the built static site from `docs/` — the engine and
 corpus compiled in, running client-side with Pyodide. Nothing is sent to a
-server. `make pages` rebuilds `site/`; CI fails if `site/` is stale, so the
+server. `make pages` rebuilds `docs/`; CI fails if the site is stale, so the
 deployed demo cannot drift from the source.
 
 It is installable: `manifest.webmanifest` + `sw.js` cache the shell, engine and
