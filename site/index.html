@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16181d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Simba">
+<title>Simba — cited employment-law answers</title>
+<style>
+  :root {
+    --ink: #16181d; --muted: #5b6270; --line: #e3e1da; --paper: #fbfaf6;
+    --card: #ffffff; --accent: #8a5a1f; --ok: #2f6b45; --warn: #8a5a1f; --bad: #8c2f2f;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  header { border-bottom: 1px solid var(--line); background: var(--card); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; padding: 18px 0; }
+  .brand { font-size: 22px; font-weight: 700; letter-spacing: .2px; }
+  .brand span { color: var(--accent); }
+  .tag { color: var(--muted); font-size: 13px; }
+  main { padding: 28px 0 60px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600;
+       font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 22px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+  label { display: block; font-size: 13px; font-weight: 600; color: var(--muted);
+          text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+  textarea, input, select { width: 100%; font: inherit; color: var(--ink); background: #fff;
+      border: 1px solid #cfccc3; border-radius: 7px; padding: 10px 12px; }
+  textarea { min-height: 88px; resize: vertical; }
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 14px; }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } .top { display: block; } }
+  button { margin-top: 16px; background: var(--ink); color: #fff; border: 0; border-radius: 7px;
+           padding: 11px 18px; font: inherit; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 10px; }
+  #result { margin-top: 26px; }
+  .answer { white-space: pre-wrap; }
+  .meta { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .chip { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 3px 10px; border: 1px solid; }
+  .chip.ok { color: var(--ok); border-color: #bcd8c7; background: #eef6f1; }
+  .chip.no { color: var(--bad); border-color: #e2c2c2; background: #faf0f0; }
+  .chip.unk { color: var(--warn); border-color: #e3d2b8; background: #fbf5e9; }
+  .coverage { margin: 0 0 14px; padding: 0; list-style: none; }
+  .coverage li { padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       margin: 22px 0 8px; }
+  .cite { border-left: 3px solid var(--accent); padding: 2px 0 2px 12px; margin: 0 0 14px; }
+  .cite .head { font-weight: 600; font-size: 14px; }
+  .cite .badge { font-size: 11px; color: var(--ok); font-weight: 700; margin-left: 6px; }
+  .cite blockquote { margin: 6px 0; color: #333; font-family: ui-monospace, Menlo, monospace;
+                     font-size: 12.5px; line-height: 1.5; }
+  .cite a { color: var(--accent); font-size: 12px; }
+  .err { color: var(--bad); }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; padding: 16px 0 40px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand">Simba<span>.</span></div>
+    <div class="tag">Cited answers · verbatim quotes · no legal advice</div>
+    <button id="install" type="button" hidden style="margin:0;padding:7px 12px;font-size:13px">Install app</button>
+  </div>
+</header>
+
+<div id="offline" hidden style="background:#fbf5e9;border-bottom:1px solid #e3d2b8;color:#8a5a1f;font-size:13px;padding:8px 20px;text-align:center">Offline — answers use the cached corpus and engine.</div>
+
+<main class="wrap">
+  <h1>Does this law apply to you?</h1>
+  <p class="sub">Threshold first, then the rule, then the sentence it came from. Runs entirely in your browser.</p>
+
+  <form class="card" id="ask">
+    <label for="q">Your question</label>
+    <textarea id="q">We have 40 employees in Ohio. An employee asked for 12 weeks of leave after the birth of a child. Does the FMLA apply to us?</textarea>
+    <div class="row">
+      <div>
+        <label for="state">Work state</label>
+        <select id="state">
+          <option value="">Federal only</option>
+          <option value="CA">California</option>
+          <option value="NY">New York</option>
+          <option value="OH" selected>Ohio</option>
+          <option value="TX">Texas</option>
+          <option value="PA">Pennsylvania</option>
+          <option value="IL">Illinois</option>
+          <option value="FL">Florida</option>
+          <option value="GA">Georgia</option>
+          <option value="MO">Missouri</option>
+        </select>
+      </div>
+      <div>
+        <label for="employees">Employees</label>
+        <input id="employees" type="number" min="0" step="1" value="40">
+      </div>
+      <div>
+        <label for="radius">Within 75 miles <span style="text-transform:none;font-weight:400">(optional)</span></label>
+        <input id="radius" type="number" min="0" step="1" placeholder="e.g. 30">
+      </div>
+    </div>
+    <button id="go" type="submit">Get answer</button>
+    <div class="hint" id="status">Loading the engine (about 10 MB, once)…</div>
+  </form>
+
+  <section id="result" hidden></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Corpus: 20 authorities — 10 federal regulations (eCFR), 8 U.S. Code sections (GPO),
+    Cal. Lab. Code § 201, N.Y. Lab. Law § 191. Every quote is checked verbatim before it is shown.
+    Nothing you type leaves this page. Simba is not a law firm and this is not legal advice.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.2/full/pyodide.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "files": [
+    "simba/__init__.py",
+    "simba/authority.py",
+    "simba/contracts.py",
+    "simba/engine.py",
+    "simba/llm.py",
+    "simba/policy.py",
+    "simba/retrieval.py",
+    "simba/verify.py",
+    "simba/coverage.py",
+    "simba/corpus.py",
+    "data/authorities/federal.jsonl",
+    "data/authorities/state.jsonl"
+  ]
+}

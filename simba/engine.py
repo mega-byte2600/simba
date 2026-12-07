@@ -17,6 +17,7 @@ from .retrieval import HybridRetriever, tokenize
 from .verify import verify_answer
 import simba.coverage as coverage
 from .elements import analyze as analyze_elements
+from .documents import draft as draft_document
 
 ACTION_WORDS = ("send the", "send a", "send an", "terminate the", "terminate an",
                 "fire the ", "deny ", "post ", "publish ", "update ", "email ",
@@ -183,6 +184,7 @@ class Engine:
         st.evidence_ids = [a.id for a in evidence]
 
         claim = analyze_elements(question)
+        document = draft_document(question)
 
         draft = self.composer.compose(question, evidence, facts)
         answer = Answer(
@@ -227,7 +229,12 @@ class Engine:
                     answer.escalate = answer.escalate or (
                         "Coverage is confirmed. The operative duty for this question is "
                         "not in the reviewed corpus yet, so I am not quoting one.")
-        if claim is not None:
+        if document is not None:
+            answer.answer = document.text.rstrip() + "\n\n" + document.sentence()
+            answer.rule = ""
+            answer.confidence = "high"
+            st.classification = "document"
+        elif claim is not None:
             answer.elements = claim.to_dicts()
             answer.answer = answer.answer.rstrip() + "\n\n" + claim.sentence()
 

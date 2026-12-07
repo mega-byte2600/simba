@@ -23,18 +23,14 @@ holdout:
 serve:
 	.venv/bin/uvicorn simba.api:app --reload --port 8000
 
-SIMBA_DEMO_DIR ?= ../simba-demo
-GIT ?= $(shell test -x /opt/homebrew/bin/git && echo /opt/homebrew/bin/git || echo git)
-
-# Rebuild the client bundle and publish it to the public Pages repo.
+# Rebuild the static site served by GitHub Pages from /site.
 pages:
 	python3 scripts/build_pages.py
-	cp web/index.html web/app.js web/.nojekyll web/manifest.webmanifest web/sw.js $(SIMBA_DEMO_DIR)/
-	rm -rf $(SIMBA_DEMO_DIR)/engine $(SIMBA_DEMO_DIR)/icons
-	cp -R web/engine web/icons $(SIMBA_DEMO_DIR)/
-	$(GIT) -C $(SIMBA_DEMO_DIR) add -A
-	$(GIT) -C $(SIMBA_DEMO_DIR) commit -m "Update demo bundle" || true
-	$(GIT) -C $(SIMBA_DEMO_DIR) push
+	rm -rf site/engine
+	cp web/index.html web/app.js web/manifest.webmanifest web/sw.js web/.nojekyll site/
+	rm -rf site/icons && cp -R web/icons site/icons
+	cp -R web/engine site/engine
+	@echo "site/ rebuilt - commit and push"
 
 ask:
 	@echo 'python3 -m simba ask "When must we pay final wages at discharge?" --state CA --employees 40'

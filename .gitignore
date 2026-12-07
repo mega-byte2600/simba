@@ -12,3 +12,5 @@ web/engine/
 # local pilot database
 data/*.db
 data/*.db-journal
+
+# built Pages site is committed (GitHub Pages serves /site)
