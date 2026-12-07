@@ -17,6 +17,9 @@ coverage-check:
 eval:
 	python3 -m bench.engine_eval
 
+holdout:
+	python3 -m bench.element_holdout --split final
+
 serve:
 	.venv/bin/uvicorn simba.api:app --reload --port 8000
 

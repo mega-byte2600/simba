@@ -13,7 +13,7 @@ class TestElementAnalysis(unittest.TestCase):
         self.assertTrue(all(e.status == "satisfied" for e in a.elements))
 
     def test_unknown_when_facts_do_not_say(self):
-        a = analyze("An employee had outpatient surgery on Friday.")
+        a = analyze("An employee had outpatient surgery and her doctor ordered rest.")
         assert a is not None
         statuses = {e.name: e.status for e in a.elements}
         self.assertIn("unknown", statuses.values())

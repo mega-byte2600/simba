@@ -29,6 +29,7 @@ class ClaimTemplate:
     cues: tuple[str, ...]              # any of these
     elements: tuple[ElementRule, ...]
     requires: tuple[str, ...] = ()     # all of these, if set
+    requires_any: tuple[str, ...] = () # at least one of these, if set
 
 
 @dataclass(frozen=True)
@@ -83,35 +84,40 @@ RETALIATION = (
 TEMPLATES: tuple[ClaimTemplate, ...] = (
     # Most specific first: a claim named in the question beats a law keyword.
     ClaimTemplate(
+        "fmla-serious-condition", "an FMLA serious health condition",
+        cues=("serious health", "surgery", "doctor"),
+        requires_any=("doctor", "physician", "cannot work", "days", "nights",
+                      "hospital", "incapacity", "weeks off"),
+        elements=(
+            ElementRule("Incapacity more than 3 calendar days",
+                        satisfied=("four days", "4 days", "cannot work for",
+                                   "more than three", "hospital",
+                                   "nights", "weeks off")),
+            ElementRule("Treatment by health care provider",
+                        satisfied=("doctor", "physician", "health care provider",
+                                   "nurse practitioner")),
+            ElementRule("Serious health condition",
+                        satisfied=("surgery", "serious health", "hospital")),
+        ),
+    ),
+    ClaimTemplate(
         "fmla-interference", "an FMLA interference claim",
-        cues=("interference",), requires=("fmla",),
+        cues=("interference", "denied", "refused", "request was refused"),
+        requires_any=("father", "mother", "child", "birth", "surgery", "family",
+                      "serious health", "illness", "medical", "fmla"),
         elements=(
             ElementRule("Eligible employee",
                         satisfied=("eligible employee", "worked here", "years")),
             ElementRule("Covered employer", satisfied=("covered employer",)),
             ElementRule("Entitlement to leave",
-                        satisfied=("fmla leave", "family", "mother", "child", "birth",
-                                   "serious health")),
+                        satisfied=("fmla leave", "family", "mother", "father", "parent",
+                                   "spouse", "child", "birth", "surgery", "serious health")),
             ElementRule("Adequate notice",
                         satisfied=("asked for", "gave the required notice", "notified",
                                    "request", "asked")),
             ElementRule("Denial or interference",
                         satisfied=("denied", "refused", "interfered", "disciplined",
                                    "terminated")),
-        ),
-    ),
-    ClaimTemplate(
-        "fmla-serious-condition", "an FMLA serious health condition",
-        cues=("serious health", "surgery", "doctor"),
-        elements=(
-            ElementRule("Incapacity more than 3 calendar days",
-                        satisfied=("outpatient surgery", "four days", "4 days",
-                                   "cannot work for", "more than three")),
-            ElementRule("Treatment by health care provider",
-                        satisfied=("doctor", "physician", "health care provider",
-                                   "nurse practitioner")),
-            ElementRule("Serious health condition",
-                        satisfied=("surgery", "serious health", "hospital")),
         ),
     ),
     ClaimTemplate(
@@ -124,10 +130,11 @@ TEMPLATES: tuple[ClaimTemplate, ...] = (
         cues=("disparate", "applicants over", "experience"),
         elements=(
             ElementRule("Facially neutral policy",
-                        satisfied=("require", "policy", "at least", "qualification")),
+                        satisfied=("require", "policy", "at least", "qualification",
+                                   "no more than", "posting", "must have")),
             ElementRule("Disparate impact",
                         satisfied=("most applicants over", "screened out", "disproportionate",
-                                   "adversely affect")),
+                                   "adversely affect", "higher rate", "rejected at")),
             ElementRule("Reasonable factor other than age"),
         ),
     ),
@@ -150,14 +157,16 @@ TEMPLATES: tuple[ClaimTemplate, ...] = (
         elements=(
             ElementRule("Disability",
                         satisfied=("wheelchair", "disability", "impairment", "bad back",
-                                   "back injury", "injury", "chronic", "blind", "deaf")),
+                                   "back injury", "injury", "chronic", "blind", "deaf",
+                                   "diabetes", "cancer", "asthma", "epilepsy",
+                                   "condition", "illness")),
             ElementRule("Qualified individual",
-                        satisfied=("employee", "qualified", "can perform")),
+                        satisfied=("qualified", "can perform", "able to perform")),
             ElementRule("Accommodation request",
                         satisfied=("asked for", "requested", "asked", "request")),
             ElementRule("Failure to accommodate",
                         satisfied=("not responded", "denied", "refused", "reassigned",
-                                   "ignored")),
+                                   "ignored", "nothing was done", "no action")),
         ),
     ),
     ClaimTemplate(
@@ -173,7 +182,8 @@ TEMPLATES: tuple[ClaimTemplate, ...] = (
                                    "national origin", "disability")),
             ElementRule("Severe or pervasive",
                         satisfied=("repeatedly", "pervasive", "severe", "ongoing",
-                                   "nothing changed", "continued")),
+                                   "nothing changed", "continued", "kept", "twice",
+                                   "multiple")),
             ElementRule("Employer liability",
                         satisfied=("reported it to hr", "reported to hr", "complained to hr",
                                    "told hr", "reported to")),
@@ -226,6 +236,8 @@ def analyze(question: str) -> ClaimAnalysis | None:
         if not any(cue in q for cue in template.cues):
             continue
         if template.requires and not all(cue in q for cue in template.requires):
+            continue
+        if template.requires_any and not any(cue in q for cue in template.requires_any):
             continue
         # A template needs at least one decisive element to be worth reporting.
         findings = tuple(_status(rule, q) for rule in template.elements)

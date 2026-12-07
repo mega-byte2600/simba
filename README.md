@@ -144,6 +144,10 @@ The adapter is tested against a local stub server.
 - The corpus is 20 authorities: 18 federal plus Cal. Lab. Code § 201 and
   N.Y. Lab. Law § 191. Other states are not ingested, so those questions
   refuse rather than guess.
+- Element analysis is **beta**. On a pre-registered held-out set of rephrased
+  fact patterns it detects the claim 2/6 times and gets 32% of element statuses
+  (`make holdout`). It stays silent rather than guessing, but do not rely on it
+  yet.
 - No model is wired in. The extractive composer quotes real text and cannot
   invent a citation, but it does not reason across authorities: it answers
   coverage and single-span duty questions, not multi-step analysis.
