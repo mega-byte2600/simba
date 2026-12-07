@@ -121,6 +121,7 @@ def verify_answer(answer: Answer, store: AuthorityStore, footprint: list[str], a
     return Answer(
         answer=answer.answer, rule=answer.rule, citations=verified,
         jurisdiction=answer.jurisdiction, confidence=conf,
-        assumptions=answer.assumptions, escalate=answer.escalate,
+        assumptions=answer.assumptions, elements=answer.elements,
+        escalate=answer.escalate,
         authorities_as_of=answer.authorities_as_of, action=answer.action,
     )

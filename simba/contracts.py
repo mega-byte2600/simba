@@ -34,6 +34,7 @@ class Answer:
     jurisdiction: list[str] = field(default_factory=list)
     confidence: Confidence = "low"
     assumptions: list[str] = field(default_factory=list)
+    elements: list[dict] = field(default_factory=list)
     escalate: str | None = None
     authorities_as_of: str | None = None
     action: ActionIntent | None = None
@@ -50,6 +51,7 @@ class Answer:
             "jurisdiction": self.jurisdiction,
             "confidence": self.confidence,
             "assumptions": self.assumptions,
+            "elements": self.elements,
             "escalate": self.escalate,
             "authorities_as_of": self.authorities_as_of,
             "action": (None if self.action is None else {

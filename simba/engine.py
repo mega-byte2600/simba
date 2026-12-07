@@ -16,6 +16,7 @@ from .policy import ActionPolicy
 from .retrieval import HybridRetriever, tokenize
 from .verify import verify_answer
 import simba.coverage as coverage
+from .elements import analyze as analyze_elements
 
 ACTION_WORDS = ("send the", "send a", "send an", "terminate the", "terminate an",
                 "fire the ", "deny ", "post ", "publish ", "update ", "email ",
@@ -181,6 +182,8 @@ class Engine:
                     have.add(a.id)
         st.evidence_ids = [a.id for a in evidence]
 
+        claim = analyze_elements(question)
+
         draft = self.composer.compose(question, evidence, facts)
         answer = Answer(
             answer=draft.answer, rule=draft.rule,
@@ -224,6 +227,10 @@ class Engine:
                     answer.escalate = answer.escalate or (
                         "Coverage is confirmed. The operative duty for this question is "
                         "not in the reviewed corpus yet, so I am not quoting one.")
+        if claim is not None:
+            answer.elements = claim.to_dicts()
+            answer.answer = answer.answer.rstrip() + "\n\n" + claim.sentence()
+
         st.steps += 1
 
         if intent is not None:

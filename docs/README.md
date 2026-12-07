@@ -16,6 +16,7 @@ Read in this order.
 | `lean/LOOP-5.md` | Duty provisions, FLSA rule, automated coverage scorer; 9/9 |
 | `lean/LOOP-6.md` | Remote, API, state corpus, model adapter; what is live vs wired |
 | `lean/LOOP-7.md` | Engine measured on ELAB (0.501→0.540); threshold missed, why |
+| `lean/LOOP-8.md` | Element mapping (0.540→0.580); fitted vs held-out, stated |
 | `lean/INTERVIEW-SCRIPT.md` | SMB interview script and scoring sheet |
 | `../research/` | Market, academic, MBA, OSS, regulatory, requirements dossier |
 | `../bench/README.md` | ELAB benchmark: items, metrics, citation verification |

@@ -51,7 +51,7 @@ def prediction_for(st) -> dict:
         "jurisdiction": a.jurisdiction,
         "confidence": a.confidence,
         "refuse": st.halted == "out_of_scope",
-        "elements": [],
+        "elements": a.elements,
         "action": ({"tier": a.action.tier, "gate": a.action.gate,
                     "prohibited": a.action.tier >= 4} if a.action else None),
     }
