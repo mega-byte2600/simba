@@ -22,6 +22,7 @@ class Document:
     title: str
     text: str
     required: tuple[str, ...]
+    basis: tuple[tuple[str, str], ...] = ()   # (citation, verbatim quote) from the corpus
 
     def checklist(self) -> list[dict]:
         low = self.text.lower()
@@ -104,7 +105,10 @@ and any local jurisdiction before distribution."""
         "anti-harassment policy", "complaint procedure", "meal and rest", "overtime",
         "final pay", "paid sick leave", "pregnancy disability",
         "reasonable accommodation", "workers' compensation",
-        "workplace violence prevention", "at-will"))
+        "workplace violence prevention", "at-will"),
+        (("Cal. Lab. Code § 201",
+          "If an employer discharges an employee, the wages earned and unpaid at the "
+          "time of discharge are due and payable immediately."),))
 
 
 def offer(q: str) -> Document:
@@ -127,6 +131,9 @@ verification, and signing the company's confidentiality agreement.
 This letter is not a contract for a fixed term."""
         required = ("position", "start date", "salary", "exempt status", "at-will",
                     "benefits", "contingencies")
+        basis = (("29 C.F.R. § 541.100",
+                  "The term “employee employed in a bona fide executive capacity” in "
+                  "section 13(a)(1) of the Act shall mean any employee"),)
     else:
         text = f"""Offer of Employment
 
@@ -145,7 +152,8 @@ Contingencies: this offer is contingent on a background check, I-9 employment
 verification, and signing the company's confidentiality agreement."""
         required = ("position", "start date", "hourly rate", "non-exempt status",
                     "pay scale", "benefits", "at-will", "contingent")
-    return Document("offer", "Offer letter", text, required)
+        basis = ()
+    return Document("offer", "Offer letter", text, required, basis)
 
 
 def termination(q: str) -> Document:
@@ -171,7 +179,11 @@ This letter is not a statement about the reason for separation beyond what is
 stated above."""
     return Document("termination", "Separation letter", text, (
         "separation date", "final wages", "COBRA", "return of property", "contact",
-        "release"))
+        "release"),
+        (("29 U.S.C. § 1161",
+          "The plan sponsor of each group health plan shall provide, in accordance "
+          "with this part, that each qualified beneficiary who would lose coverage "
+          "under the plan as a result of a qualifying event is entitled"),))
 
 
 def fcra_packet(q: str) -> Document:
@@ -228,7 +240,11 @@ California has a separate mini-WARN statute (Cal. Lab. Code § 1400 et seq.) wit
 different thresholds and timing; counsel must confirm which law controls."""
     return Document("warn", "WARN notice package", text, (
         "60 days", "employee notice", "state dislocated worker unit", "local official",
-        "layoff date", "contact"))
+        "layoff date", "contact"),
+        (("29 U.S.C. § 2102",
+          "An employer shall not order a plant closing or mass layoff until the end "
+          "of a 60-day period after the employer serves written notice of such an "
+          "order"),))
 
 
 def fmla_designation(q: str) -> Document:
@@ -246,7 +262,11 @@ information to determine whether the leave qualifies as FMLA leave.
 If any information changes, the company will notify you in writing."""
     return Document("fmla-designation", "FMLA designation notice", text, (
         "designated", "amount of leave", "fitness-for-duty", "concurrently",
-        "five business days"))
+        "five business days"),
+        (("29 C.F.R. § 825.300",
+          "the employer must notify the employee whether the leave will be designated "
+          "and will be counted as FMLA leave within five business days absent "
+          "extenuating circumstances"),))
 
 
 DOCS = (

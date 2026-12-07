@@ -234,6 +234,8 @@ class Engine:
             answer.rule = ""
             answer.confidence = "high"
             st.classification = "document"
+            for cite, quote in document.basis:
+                answer.citations.append(Citation(cite, quote=quote))
         elif claim is not None:
             answer.elements = claim.to_dicts()
             answer.answer = answer.answer.rstrip() + "\n\n" + claim.sentence()
