@@ -10,6 +10,8 @@
     "simba/verify.py",
     "simba/coverage.py",
     "simba/corpus.py",
+    "simba/elements.py",
+    "simba/documents.py",
     "data/authorities/federal.jsonl",
     "data/authorities/state.jsonl"
   ]

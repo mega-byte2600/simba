@@ -17,7 +17,8 @@ WEB = ROOT / "web"
 ENGINE = WEB / "engine"
 
 MODULES = ["__init__.py", "authority.py", "contracts.py", "engine.py", "llm.py",
-           "policy.py", "retrieval.py", "verify.py", "coverage.py", "corpus.py"]
+           "policy.py", "retrieval.py", "verify.py", "coverage.py", "corpus.py",
+           "elements.py", "documents.py"]
 CORPUS = ["federal.jsonl", "state.jsonl"]
 FORBIDDEN = ("import fastapi", "import uvicorn", "from fastapi", "from uvicorn")
 
