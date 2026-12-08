@@ -25,7 +25,7 @@ from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import auth, db
+from . import auth, db, workflows
 from .authority import AuthorityStore
 from .coverage import RULES
 from .corpus import load_dir
@@ -181,6 +181,21 @@ def corpus() -> dict:
     return {"authorities": len(st.all()), "jurisdiction": by_j, "type": by_t,
             "coverage_rules": [{"id": r.id, "law": r.law, "threshold": r.threshold,
                                 "citation": r.citation} for r in RULES]}
+
+
+@app.get("/v1/workflows")
+def workflow_catalog() -> dict:
+    """The ranked HR workflow catalog, in frequency order."""
+    items = [w.to_dict() for w in workflows.catalog()]
+    return {"count": len(items), "workflows": items}
+
+
+@app.get("/v1/workflows/{workflow_id}")
+def workflow_detail(workflow_id: str) -> dict:
+    item = workflows.get(workflow_id)
+    if item is None:
+        raise HTTPException(status_code=404, detail="unknown workflow")
+    return item.to_dict()
 
 
 @app.post("/v1/tenants", status_code=201)

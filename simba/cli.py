@@ -15,6 +15,7 @@ import json
 import sys
 from pathlib import Path
 
+from . import workflows
 from .authority import AuthorityStore
 from .corpus import load_authorities, load_dir
 from .engine import Engine
@@ -184,6 +185,41 @@ def _cmd_corpus(args) -> int:
     return 0
 
 
+def _cmd_workflows(args) -> int:
+    if args.workflow_id:
+        item = workflows.get(args.workflow_id)
+        if item is None:
+            print(f"unknown workflow: {args.workflow_id}", file=sys.stderr)
+            print("known: " + ", ".join(w.id for w in workflows.catalog()), file=sys.stderr)
+            return 1
+        if args.json:
+            print(json.dumps(item.to_dict(), indent=2, ensure_ascii=False))
+            return 0
+        print(f"{item.rank}. {item.name}  [{item.id}]")
+        print(f"   {item.annual_events_per_100} events/100 employees/yr ({item.basis}); "
+              f"build={item.build}; status={item.status}; priority={item.priority}")
+        print(f"   risk: {item.consequence}")
+        print("   steps:")
+        for i, step in enumerate(item.steps, 1):
+            print(f"     {i}. {step}")
+        if item.documents:
+            print("   documents: " + ", ".join(item.documents))
+        if item.authority_ids:
+            print("   authorities: " + ", ".join(item.authority_ids))
+        return 0
+
+    rows = workflows.catalog()
+    if args.json:
+        print(json.dumps([w.to_dict() for w in rows], indent=2, ensure_ascii=False))
+        return 0
+    print(f"{'#':>2}  {'EV/100':>6}  {'BUILD':<11} {'STATUS':<11} NAME")
+    for w in rows:
+        print(f"{w.rank:>2}  {w.annual_events_per_100:>6}  {w.build:<11} {w.status:<11} {w.name}")
+    print()
+    print("next build targets: " + ", ".join(w.id for w in workflows.build_targets()[:5]))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="simba", description="Simba employment-law engine (CLI).")
     sub = p.add_subparsers(dest="command", required=True)
@@ -206,6 +242,12 @@ def build_parser() -> argparse.ArgumentParser:
     corpus = sub.add_parser("corpus", help="summarize an authority corpus")
     corpus.add_argument("path", nargs="?", default=str(DEFAULT_DIR))
     corpus.set_defaults(func=_cmd_corpus)
+
+    flows = sub.add_parser("workflows", help="ranked HR workflows and their build status")
+    flows.add_argument("workflow_id", nargs="?", default=None,
+                       help="workflow id, e.g. termination (omit for the full table)")
+    flows.add_argument("--json", action="store_true", help="emit JSON")
+    flows.set_defaults(func=_cmd_workflows)
     return p
 
 
