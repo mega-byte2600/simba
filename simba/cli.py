@@ -13,9 +13,10 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
-from . import workflows
+from . import plan, workflows
 from .authority import AuthorityStore
 from .corpus import load_authorities, load_dir
 from .engine import Engine
@@ -220,6 +221,41 @@ def _cmd_workflows(args) -> int:
     return 0
 
 
+def _cmd_plan(args) -> int:
+    auths = _load(args.corpus)
+    if not auths:
+        print("corpus not found; run make corpus", file=sys.stderr)
+        return 1
+    store = AuthorityStore(auths)
+    try:
+        facts = _facts(args.fact, None)
+        if args.state:
+            facts["state"] = args.state
+        pl = plan.build(args.workflow_id, facts, store,
+                        as_of=date.fromisoformat(args.as_of) if args.as_of else None)
+    except (ValueError, KeyError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    if args.json:
+        print(json.dumps(pl.to_dict(), indent=2, ensure_ascii=False))
+        return 0
+    print(f"{pl.name}  [{pl.workflow}]  as of {pl.as_of}  status={pl.status}")
+    for s in pl.steps:
+        line = f"  {s.n:>2}. {s.title}"
+        if s.due:
+            line += f"   due {s.due}"
+        if s.status != "checklist":
+            line += f"   [{s.status}]"
+        print(line)
+        if s.citation:
+            print(f"      cite: {s.citation}")
+        if s.note:
+            print(f"      note: {s.note}")
+    if pl.documents:
+        print("  documents: " + ", ".join(pl.documents))
+    return 0 if pl.status in {"ready", "checklist"} else 2
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="simba", description="Simba employment-law engine (CLI).")
     sub = p.add_subparsers(dest="command", required=True)
@@ -248,6 +284,16 @@ def build_parser() -> argparse.ArgumentParser:
                        help="workflow id, e.g. termination (omit for the full table)")
     flows.add_argument("--json", action="store_true", help="emit JSON")
     flows.set_defaults(func=_cmd_workflows)
+
+    pl = sub.add_parser("plan", help="dated, cited action plan for a workflow")
+    pl.add_argument("workflow_id")
+    pl.add_argument("--state", default=None, help="work state (CA, NY, ...)")
+    pl.add_argument("--fact", action="append", default=[], metavar="KEY=VALUE",
+                    help="matter fact, repeatable (termination_date, separation_type, ...)")
+    pl.add_argument("--corpus", action="append", default=[], metavar="PATH")
+    pl.add_argument("--as-of", dest="as_of", default=None, help="YYYY-MM-DD")
+    pl.add_argument("--json", action="store_true", help="emit JSON")
+    pl.set_defaults(func=_cmd_plan)
     return p
 
 

@@ -19,13 +19,14 @@ import os
 import threading
 import time
 from contextlib import asynccontextmanager
+from datetime import date
 from pathlib import Path
 
 from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import auth, db, workflows
+from . import auth, db, plan, workflows
 from .authority import AuthorityStore
 from .coverage import RULES
 from .corpus import load_dir
@@ -196,6 +197,24 @@ def workflow_detail(workflow_id: str) -> dict:
     if item is None:
         raise HTTPException(status_code=404, detail="unknown workflow")
     return item.to_dict()
+
+
+class PlanRequest(BaseModel):
+    state: str | None = None
+    facts: dict = Field(default_factory=dict)
+    as_of: str | None = None
+
+
+@app.post("/v1/workflows/{workflow_id}/plan")
+def workflow_plan(workflow_id: str, body: PlanRequest) -> dict:
+    facts = dict(body.facts)
+    if body.state:
+        facts["state"] = body.state
+    as_of = date.fromisoformat(body.as_of) if body.as_of else None
+    try:
+        return plan.build(workflow_id, facts, store(), as_of=as_of).to_dict()
+    except ValueError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
 
 
 @app.post("/v1/tenants", status_code=201)

@@ -19,6 +19,7 @@ Read in this order.
 | `lean/LOOP-8.md` | Element mapping (0.540→0.580); fitted vs held-out, stated |
 | `lean/LOOP-9.md` | Held-out result: 32% element accuracy; matcher not viable |
 | `lean/LOOP-10.md` | Document drafting + checklist + cited basis (0.580→0.622) |
+| `lean/LOOP-11.md` | Workflow ranking + dated, cited plans; state gaps exposed |
 | `RESEARCH-HR-WORKFLOWS.md` | Workday/HR-service evidence, 15 workflows ranked by volume, build targets |
 | `lean/INTERVIEW-SCRIPT.md` | SMB interview script and scoring sheet |
 | `../research/` | Market, academic, MBA, OSS, regulatory, requirements dossier |
