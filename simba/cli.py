@@ -200,6 +200,8 @@ def _cmd_workflows(args) -> int:
         print(f"   {item.annual_events_per_100} events/100 employees/yr ({item.basis}); "
               f"build={item.build}; status={item.status}; priority={item.priority}")
         print(f"   risk: {item.consequence}")
+        if item.required_facts:
+            print("   required facts: " + ", ".join(item.required_facts))
         print("   steps:")
         for i, step in enumerate(item.steps, 1):
             print(f"     {i}. {step}")
@@ -207,6 +209,10 @@ def _cmd_workflows(args) -> int:
             print("   documents: " + ", ".join(item.documents))
         if item.authority_ids:
             print("   authorities: " + ", ".join(item.authority_ids))
+        if item.gaps:
+            print("   cannot yet decide (source not in corpus):")
+            for need, source in item.gaps:
+                print(f"     - {need}: {source}")
         return 0
 
     rows = workflows.catalog()
@@ -253,6 +259,10 @@ def _cmd_plan(args) -> int:
             print(f"      note: {s.note}")
     if pl.documents:
         print("  documents: " + ", ".join(pl.documents))
+    if pl.gaps:
+        print("  cannot yet decide (source not in corpus):")
+        for gap in pl.gaps:
+            print(f"    - {gap['item']}: {gap['needs']}")
     return 0 if pl.status in {"ready", "checklist"} else 2
 
 

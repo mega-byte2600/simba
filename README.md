@@ -21,6 +21,11 @@ a deterministic coverage check first, then the rule, then the quoted source.
   and unverified citations end in "I can't verify that," with the reason.
 - **Action policy.** Typed actions carry risk tiers 0–4; tier 4 is refused by
   the product, and tier 3 requires HR director plus counsel.
+- **A plan for all 15 ranked workflows.** Each plan dates the legal gates the
+  corpus can ground (final pay, WARN, FMLA notices, I-9, COBRA screening, salary
+  basis, ADA/Title VII coverage), marks scope gaps conditional, and blocks with
+  the named missing fact or authority instead of inventing a date. No `ready`
+  step exists without a resolved citation — enforced by `make workflow-check`.
 
 Not built yet: the API/UI, documents, HRIS connectors, and the model-backed
 composer (blocked on API credentials by design). The deterministic composer is
@@ -30,8 +35,9 @@ the current baseline.
 
 ```bash
 make corpus    # fetch federal authorities from eCFR into data/authorities/
-make test      # 65 tests: engine, corpus, ingest, coverage, CLI, API, bench
+make test      # 133 tests: engine, corpus, ingest, coverage, CLI, API, bench, workflows
 make coverage-check  # 9/9 coverage cases vs bench gold, exits nonzero on drift
+make workflow-check  # 56 workflow cases + invariants across all 15 workflows
 make serve     # HTTP API on :8000 (needs .venv; see API below)
 make bench     # gold-oracle 1.000 + refusal floor
 make verify    # citation checks against eCFR / Cornell LII
@@ -139,6 +145,10 @@ The adapter is tested against a local stub server.
   fact patterns it detects the claim 2/6 times and gets 32% of element statuses
   (`make holdout`). It stays silent rather than guessing, but do not rely on it
   yet.
+- Nine of fifteen workflow plans return `blocked` on an empty matter because a
+  required source is not ingested (state final pay, COBRA notice, I-9, FCRA,
+  EEO-1, OSHA). The blocker names the citation to add; it does not guess. The
+  workflow gate is a fitted regression suite, not accuracy evidence.
 - No model is wired in. The extractive composer quotes real text and cannot
   invent a citation, but it does not reason across authorities: it answers
   coverage and single-span duty questions, not multi-step analysis.

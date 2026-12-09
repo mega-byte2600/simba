@@ -1,4 +1,4 @@
-.PHONY: bench test build clean audit verify corpus ask coverage-check serve pages eval
+.PHONY: bench test build clean audit verify corpus ask coverage-check serve pages eval workflow-check
 
 build:
 	python3 -m bench.build_items
@@ -13,6 +13,9 @@ corpus:
 
 coverage-check:
 	python3 -m bench.coverage_eval
+
+workflow-check:
+	python3 -m bench.workflow_eval
 
 eval:
 	python3 -m bench.engine_eval

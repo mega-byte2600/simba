@@ -24,6 +24,8 @@ jobs:
         run: python3 -m bench.coverage
       - name: Coverage rules vs bench threshold items
         run: python3 -m bench.coverage_eval
+      - name: Workflow robustness gate (15 workflows, no fabricated dates)
+        run: python3 -m bench.workflow_eval
       - name: Engine accuracy regression floor
         run: python3 -m bench.engine_eval --fail-under 0.50
       - name: Static site is current

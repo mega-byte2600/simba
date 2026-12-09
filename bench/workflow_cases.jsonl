@@ -1,0 +1,56 @@
+{"id":"route-time-off","workflow":"time-off","question":"How do I correct a time off balance entry?","facts":{}}
+{"id":"route-pay-change","workflow":"pay-change","question":"The payslip shows a pay error after a merit increase","facts":{}}
+{"id":"route-policy","workflow":"policy-question","question":"Does our attendance policy need updating?","facts":{}}
+{"id":"route-records","workflow":"records-letters","question":"Can I send an employment verification letter?","facts":{}}
+{"id":"route-onboarding","workflow":"onboarding","question":"What paperwork is due on the first day for a new hire?","facts":{}}
+{"id":"route-termination","workflow":"termination","question":"We are doing a reduction in force; what is the final paycheck timing?","facts":{}}
+{"id":"route-benefits","workflow":"benefits","question":"Open enrollment window for a qualifying life event","facts":{}}
+{"id":"route-job-change","workflow":"job-change","question":"A promotion with a title change and salary increase","facts":{}}
+{"id":"route-recruiting","workflow":"recruiting","question":"Can we run a background check on an applicant?","facts":{}}
+{"id":"route-leave","workflow":"leave","question":"How fast must we designate FMLA leave after the request?","facts":{}}
+{"id":"route-compliance","workflow":"compliance-calendar","question":"When is the EEO-1 filing due?","facts":{}}
+{"id":"route-performance","workflow":"performance-docs","question":"Write-up for repeated lateness with a warning letter","facts":{}}
+{"id":"route-er","workflow":"employee-relations","question":"How do we investigate a harassment complaint?","facts":{}}
+{"id":"route-accommodation","workflow":"accommodation","question":"Reasonable accommodation request from an employee with a disability","facts":{}}
+{"id":"route-immigration","workflow":"immigration","question":"H-1B visa sponsorship deadline for a new hire","facts":{}}
+{"id":"term-ca-involuntary","workflow":"termination","facts":{"state":"CA","separation_type":"involuntary","termination_date":"2026-12-20"},"status":"ready","steps":[{"title":"final pay","status":"ready","due":"2026-12-20","citation":"Cal. Lab. Code § 201","authority_id":"ca-lab-201"}]}
+{"id":"term-ca-voluntary","workflow":"termination","facts":{"state":"CA","separation_type":"voluntary","termination_date":"2026-12-18"},"steps":[{"title":"final pay","status":"ready","due":"2026-12-21","authority_id":"ca-lab-201"}]}
+{"id":"term-warn-99","workflow":"termination","facts":{"state":"CA","termination_date":"2027-01-15","affected_employees":99},"status":"partial","steps":[{"title":"WARN","status":"conditional","due":null}]}
+{"id":"term-warn-120","workflow":"termination","facts":{"state":"CA","termination_date":"2027-01-15","affected_employees":120,"layoff_date":"2027-01-15"},"steps":[{"title":"WARN","status":"ready","due":"2026-11-16","authority_id":"usc-29-2102"}]}
+{"id":"term-cobra-25","workflow":"termination","facts":{"state":"CA","termination_date":"2026-12-20","employees":25,"offers_health_plan":true},"status":"blocked","steps":[{"title":"COBRA","status":"blocked"}],"notes_contain":["1166"]}
+{"id":"term-cobra-19","workflow":"termination","facts":{"state":"CA","termination_date":"2026-12-20","employees":19,"offers_health_plan":true},"status":"partial","steps":[{"title":"COBRA","status":"conditional"}],"notes_contain":["below the 20-employee"]}
+{"id":"term-ny-no-payday","workflow":"termination","facts":{"state":"NY","termination_date":"2026-12-18"},"status":"blocked","steps":[{"title":"final pay","status":"blocked"}],"blockers_contain":["next_payday"]}
+{"id":"term-tx","workflow":"termination","facts":{"state":"TX","termination_date":"2026-12-18"},"status":"blocked","steps":[{"title":"final pay","status":"blocked"}],"blockers_contain":["TX"]}
+{"id":"term-missing-date","workflow":"termination","facts":{"state":"CA"},"status":"blocked","steps":[{"title":"Time final pay","status":"blocked"}],"blockers_contain":["termination_date"]}
+{"id":"term-owbpa","workflow":"termination","facts":{"state":"CA","termination_date":"2026-12-20","severing":true,"employee_age":52},"notes_contain":["626(f)"]}
+{"id":"pay-missing-event","workflow":"pay-change","facts":{},"status":"blocked","blockers_contain":["pay_event"]}
+{"id":"pay-error","workflow":"pay-change","facts":{"pay_event":"pay_error"},"notes_contain":["deduction"]}
+{"id":"pay-merit-exempt","workflow":"pay-change","facts":{"pay_event":"merit","exempt":true,"weekly_salary":700},"steps":[{"title":"salary basis","status":"ready","citation":"29 C.F.R. § 541.600"}]}
+{"id":"policy-harassment","workflow":"policy-question","facts":{"policy_topic":"harassment"},"steps":[{"title":"Policy basis","status":"ready","authority_id":"ecfr-29-1604-11"}]}
+{"id":"policy-unknown","workflow":"policy-question","facts":{"policy_topic":"social media"},"notes_contain":["no controlling authority"]}
+{"id":"records-verification","workflow":"records-letters","facts":{"request_type":"verification"},"status":"blocked","blockers_contain":["274a.2"]}
+{"id":"records-name-change","workflow":"records-letters","facts":{"request_type":"name_change"},"status":"checklist"}
+{"id":"onboard-i9","workflow":"onboarding","facts":{"start_date":"2026-12-04"},"status":"blocked","steps":[{"title":"I-9","status":"blocked","due":"2026-12-09","authority_id":null}],"notes_contain":["274a.2"]}
+{"id":"onboard-exempt-low","workflow":"onboarding","facts":{"start_date":"2026-12-04","exempt":true,"weekly_salary":680},"notes_contain":["$684"]}
+{"id":"benefits-qle","workflow":"benefits","facts":{"event_date":"2027-01-10"},"status":"blocked","notes_contain":["54.9801-6"]}
+{"id":"benefits-missing-event","workflow":"benefits","facts":{},"status":"blocked","blockers_contain":["event_date"]}
+{"id":"benefits-cobra-12","workflow":"benefits","facts":{"event_date":"2027-01-10","employees":12,"offers_health_plan":true},"steps":[{"title":"COBRA","status":"conditional"}]}
+{"id":"job-exempt","workflow":"job-change","facts":{"exempt":true,"weekly_salary":700},"steps":[{"title":"salary basis","status":"ready"}],"notes_contain":["pay-range"]}
+{"id":"rec-below-threshold","workflow":"recruiting","facts":{"employees":12},"steps":[{"title":"Title VII coverage","status":"conditional","authority_id":"usc-42-2000e"}]}
+{"id":"rec-covered","workflow":"recruiting","facts":{"employees":40},"steps":[{"title":"Title VII coverage","status":"ready"}]}
+{"id":"rec-background","workflow":"recruiting","facts":{"employees":40,"background_check":true},"status":"blocked","notes_contain":["1681"]}
+{"id":"leave-eligible","workflow":"leave","facts":{"leave_request_date":"2026-12-04","tenure_months":24,"hours_12mo":1500},"steps":[{"title":"eligible-employee","status":"ready","authority_id":"ecfr-29-825-110"},{"title":"rights notice","due":"2026-12-11"},{"title":"certification","due":"2026-12-19"}]}
+{"id":"leave-ineligible","workflow":"leave","facts":{"leave_request_date":"2026-12-04","tenure_months":8,"hours_12mo":900},"steps":[{"title":"eligible-employee","status":"conditional"}],"notes_contain":["1,250"]}
+{"id":"leave-missing-request","workflow":"leave","facts":{},"status":"blocked","blockers_contain":["leave_request_date"]}
+{"id":"timeoff-fmla","workflow":"time-off","facts":{"fmla_qualifying":true,"leave_request_date":"2026-12-04"},"steps":[{"title":"designate","due":"2026-12-11"}]}
+{"id":"timeoff-not-fmla","workflow":"time-off","facts":{},"steps":[{"title":"FMLA screening","status":"conditional"}],"notes_contain":["fmla_qualifying"]}
+{"id":"compliance-eeo","workflow":"compliance-calendar","facts":{},"status":"blocked","steps":[{"title":"EEO-1","status":"blocked"}],"notes_contain":["1602.7"]}
+{"id":"perf-age","workflow":"performance-docs","facts":{"employee_age":57},"steps":[{"title":"Age-bias","status":"ready","authority_id":"ecfr-29-1625-2"}]}
+{"id":"perf-retaliation","workflow":"performance-docs","facts":{"on_leave":true},"status":"blocked","notes_contain":["2615"]}
+{"id":"er-harassment","workflow":"employee-relations","facts":{"complaint_type":"harassment","employees":40},"status":"ready","steps":[{"title":"Harassment standard","status":"ready","authority_id":"ecfr-29-1604-11"}]}
+{"id":"er-charge","workflow":"employee-relations","facts":{"charge_filed":true},"status":"blocked","notes_contain":["1601.13"]}
+{"id":"accom-below","workflow":"accommodation","facts":{"employees":10},"status":"partial","steps":[{"title":"ADA coverage","status":"conditional"},{"title":"Accommodation duty","status":"ready","authority_id":"usc-42-12112"}]}
+{"id":"accom-covered","workflow":"accommodation","facts":{"employees":20},"status":"ready","steps":[{"title":"ADA coverage","status":"ready"}]}
+{"id":"accom-missing","workflow":"accommodation","facts":{},"status":"blocked","blockers_contain":["employees"]}
+{"id":"imm-expiry","workflow":"immigration","facts":{"work_authorization_expiry":"2027-03-01"},"status":"blocked","steps":[{"title":"Reverify","status":"blocked","due":"2026-12-01"}],"notes_contain":["274a.2"]}
+{"id":"imm-missing","workflow":"immigration","facts":{},"status":"blocked","blockers_contain":["work_authorization_expiry"]}

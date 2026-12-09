@@ -20,6 +20,7 @@ Read in this order.
 | `lean/LOOP-9.md` | Held-out result: 32% element accuracy; matcher not viable |
 | `lean/LOOP-10.md` | Document drafting + checklist + cited basis (0.580→0.622) |
 | `lean/LOOP-11.md` | Workflow ranking + dated, cited plans; state gaps exposed |
+| `lean/LOOP-12.md` | Plans for all 15 workflows; 56-case gate; routing boundaries |
 | `RESEARCH-HR-WORKFLOWS.md` | Workday/HR-service evidence, 15 workflows ranked by volume, build targets |
 | `lean/INTERVIEW-SCRIPT.md` | SMB interview script and scoring sheet |
 | `../research/` | Market, academic, MBA, OSS, regulatory, requirements dossier |
@@ -36,6 +37,8 @@ Read in this order.
 4. Only typed actions execute; tier 4 never does.
 5. Every answer and action is reconstructible from the audit ledger.
 6. Customer data never trains a model and never crosses tenants.
+7. No plan step is `ready` without a citation that resolves in the corpus; an
+   uncited date may appear only in a blocked step that names the missing source.
 
 ## Where the code lives
 
