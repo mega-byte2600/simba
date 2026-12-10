@@ -64,6 +64,21 @@ python3 -m simba ask "We have 40 employees in Ohio. Does the FMLA apply to us?" 
 6. Teach the analysis.
 7. Every action is reversible or approved.
 
+## Scope contract (2026-12-09)
+
+In scope: the fifteen ranked HR workflows in `simba/workflows.py`, as a decision
+layer — applicability, cited rule, dated plan, refusal.
+
+Out of scope: finance, accounting, payroll calculation or processing, benefits
+administration, recruiting ATS, and any second vertical. The legal gates inside
+pay and leave workflows stay; moving money and holding balances does not.
+
+Out of scope until a paying design partner exists: agent scale-out, connector
+breadth beyond the one system that partner uses, browser automation, marketplace
+listings. Akai by Deel proves the agentic shape works at Deel's volume; it does
+not prove a 1-500 employer will buy it from us. Scale is earned by a customer,
+not built ahead of one.
+
 ## Repo hygiene before first push
 
 - [x] README, SECURITY, .gitignore, Makefile
